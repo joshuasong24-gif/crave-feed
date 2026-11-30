@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:23:29.396827+00:00",
+  "generatedAt": "2026-11-30T05:49:54.902712+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -4490,8 +4490,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:43.351521+00:00",
-      "validUntil": "2026-12-02T02:59:43.351521+00:00",
+      "checkedAt": "2026-11-30T05:39:00.780138+00:00",
+      "validUntil": "2026-12-07T05:39:00.780138+00:00",
       "sourceText": "https://rabbitholewrigley.com/\nHoppy Hour: Wednesday – Friday, 4pm – 7pm\n$3 Bud Light Cans, $5 Green Tea Shots, $5 Well Cocktails, $7 Vodka Red Bulls, $8 Moscow Mules, $9 Old Fashions, $9 Manhattans\n3474 N Clark St, Chicago, IL 60657\n3474 N CLARK ST 1, Chicago, IL 60657",
       "days": [
         3,
@@ -4542,8 +4542,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T03:00:15.207981+00:00",
-      "validUntil": "2026-12-02T03:00:15.207981+00:00",
+      "checkedAt": "2026-11-30T05:39:00.722600+00:00",
+      "validUntil": "2026-12-07T05:39:00.722600+00:00",
       "sourceText": "https://theparkbargrill.com/\n18% gratuity + taxes will be added\nPrices subject to change without notice. While we try to make sure prices are updated, inhouse pricing overrides website pricing.\n65 East Garfield Blvd. Chicago, IL 60637\nHappy Hour Specials Thurs. - Sat. 4PM - 7PM 20% Off Martinis and Appetizers\n65 E Garfield Blvd, Chicago, IL 60637, USA",
       "days": [
         4,
@@ -4559,7 +4559,8 @@
         "20% off martinis"
       ],
       "terms": [
-        "18% gratuity and tax are added. In-house prices take precedence."
+        "18% gratuity and taxes will be added.",
+        "Prices subject to change without notice. In-house pricing overrides website pricing."
       ],
       "budgetDrinks": [],
       "savings": {}
@@ -4574,24 +4575,20 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T03:00:00.211775+00:00",
-      "validUntil": "2026-12-02T03:00:00.211775+00:00",
+      "checkedAt": "2026-11-30T05:39:02.980529+00:00",
+      "validUntil": "2026-12-07T05:39:02.980529+00:00",
       "sourceText": "https://tortoisesupperclub.com/menus/happy-hour-specials\nOne dollar oysters and one dollar gulf shrimp served with craft cocktails. Settle into our swanky, River North, supper club vibe and enjoy Happy Hour specials in the lounge and on the patio.\nAfter Work Wednesdays 4:30-6:30pm 1/2-Price Signature Cocktails $1 Oysters & $1 Cocktail Shrimp\n4:30-6:30pm\n1/2-Price Signature Cocktails $1 Oysters & $1 Cocktail Shrimp\n$1 Oysters & $1 Cocktail Shrimp\nTuesday-Thursday 5:00-9:00pm\nTortoise Supper Club 350 N State St Chicago, IL 60654 View Google Map Call (312) 755-1700\n350 N State St, Chicago, IL 60654",
       "days": [
         3
       ],
       "startTime": "16:30",
       "endTime": "18:30",
-      "foodOffers": [
-        "$1 oysters",
-        "$1 cocktail shrimp"
-      ],
+      "foodOffers": [],
       "drinkOffers": [
         "Half-price signature cocktails"
       ],
       "terms": [
-        "Served in the lounge and on the patio. The happy-hour menu lists a 4:30 p.m. start. The restaurant lists Wednesday dinner service from 5 p.m.",
-        "The restaurant describes the $1 shellfish as served with craft cocktails."
+        "The After Work Wednesday happy hour is posted from 4:30 to 6:30 PM in the lounge and on the patio."
       ],
       "budgetDrinks": [],
       "savings": {
@@ -4766,8 +4763,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:10.352064+00:00",
-      "validUntil": "2026-12-02T02:59:10.352064+00:00",
+      "checkedAt": "2026-11-30T05:38:58.862267+00:00",
+      "validUntil": "2026-12-07T05:38:58.862267+00:00",
       "sourceText": "https://carolspub.com/\nTHURSDAY HAPPY HOUR (4PM - 7PM) House Margarita - $7 House Old Fashioned - $7\n4659 N CLARK ST 1ST, Chicago, IL 60640",
       "days": [
         4
@@ -4806,8 +4803,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:10.352064+00:00",
-      "validUntil": "2026-12-02T02:59:10.352064+00:00",
+      "checkedAt": "2026-11-30T05:38:58.862267+00:00",
+      "validUntil": "2026-12-07T05:38:58.862267+00:00",
       "sourceText": "https://carolspub.com/\nFRIDAY HAPPY HOUR (2PM - 6PM) House Margarita - $7 House Old Fashioned - $7\n4659 N CLARK ST 1ST, Chicago, IL 60640",
       "days": [
         5
@@ -5397,8 +5394,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:16.623814+00:00",
-      "validUntil": "2026-12-02T02:59:16.623814+00:00",
+      "checkedAt": "2026-11-30T05:38:58.517615+00:00",
+      "validUntil": "2026-12-07T05:38:58.517615+00:00",
       "sourceText": "https://www.centennialchicago.com/\n733 N La Salle Dr. Chicago, IL 60654 | Order Online or Call Us at (312) 284.5353\nWeekly Happy Hour\nWednesday - Friday: 4-6 pm\n$2 off draft beers | $10 Classic Cocktails\n$8 Select Wine | $7 House Mix Drinks\n$8 Bavarian Pretzel | $6 Chips & Beer Cheese\nhttps://www.centennialchicago.com/\nWelcome to Centennial A special pub in the heart of River North. 36 rotating craft draf ts. Chef-driven kitchen. Beer pairings. Always a good time! Barrel- Aged Tappings Watch for our special Barrel-Aged Stout tappings. Happy Hour Tuesday - Thursday: 4 - 6pm Friday: 4 - 6 pm (open at 11:30am) $2 off all Drafts. $7 House Mixed Drinks $10 Classic Cocktails, $8 Wine + Appetizer Specials Centennial Gift Cards Send an Instant Gift Cards Today Physical Gift Cards also available. New on Draft Anniversary Brew (Hop Butcher ) Dark Lord XXX (3 Floyds ) Pumpkin Beer for Cafes (Off Color) 30th Anniversay Ale (Firestone Walker) Centennial Fresh Hop (Noon Whistle) Poocha (Hopewell) Green City (Other Half)\n733 N La Salle Dr.",
       "days": [
         3,
@@ -5445,8 +5442,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:20.267124+00:00",
-      "validUntil": "2026-12-02T02:59:20.267124+00:00",
+      "checkedAt": "2026-11-30T05:38:59.348849+00:00",
+      "validUntil": "2026-12-07T05:38:59.348849+00:00",
       "sourceText": "https://celestedisco.com/happy-hour/\nRooftop Happy Hour in River North, Chicago\nIt’s Rooftop Season , and the garden is in full bloom. Join us at Celeste for an all-new Happy Hour on our lush rooftop. Sip signature cocktails, enjoy chef-curated bites, and unwind at our urban escape — all in the heart of River North. Wed – Fri | 5 – 8 PM\n111 W. Hubbard St. Chicago, IL 60654 (312) 828-9000\nhttps://celestedisco.com/menus/happy-hour\nBeer 6 MODELO Lager Cocktails 10 AGUA RANCHERA Gran Centanario Plata Tequila | Lime Cordial | Soda ESPRESSO MARTINI Absolut Elyx | Coffee Liqueur | Cold Brew CUCUMBER COLLINS Tito’s Vodka | St. Germain | Cucumber | Basil | Lime MELON MELON Honeydew Mint Grey Goose Vodka Clarified Watermelon Cordial | Lemon Happy Hour JUST ENJOY! Prosecco SABINE BIELER PÈRE & FILS Rosé LOVEBLOCK Sauvignon Blanc UNSHACKLED Cabernet Sauvignon Wine 8\nCACIO E PEPE ARANCINI 3 per piece Arborio Rice | Parmesan | Mozzarella | Truffle Aioli D, G, E, S STEAK TACO 4 per piece Skirt Steak | Cotija Cheese | Pico de Gallo Pickled Onion | Spicy Aioli | Lime D, G, E FRIES 6 Spicy Ketchup | Garlic Aioli D, G, E, S TRUFFLE FRIES 8 Parmesan | Parsley | Truffle Aioli D, G, E, S CRISPY CHICKEN BITES 10 Honey Mustard | Buffalo Sauce D, G, E, S FRICO BURGER 18 8oz Beef Patty | Cheddar Cheese | Caramelized Onion Bacon | Pickles | Brioche Bun D, G, SM, E DAIRY D | GLUTEN G | SESAME SM | EGG E | SOY S Happy Hour WEDNESDAY - FRIDAY | 5PM TO 7PM These items are served raw, undercooked, cooked to order or contain raw or under cooked ingredients. consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions. Please be advised that food prepared here may contain these ingredients: milk, eggs, wheat, soybean, peanuts, tree nuts, fish and shellfish. A 20% service charge will be automatically applied to groups of six or more. We are a cashless venue.\n111 W. Hubbard St., Chicago, IL 60654",
       "days": [
         3,
@@ -5465,7 +5462,8 @@
       "terms": [
         "Rooftop Garden only. Wednesday through Friday, 5–7 pm.",
         "Cashless venue. A 20% service charge automatically applies to groups of six or more.",
-        "Arancini, fries and truffle fries are marked dairy, gluten, egg and soy. The restaurant gives a raw/undercooked food advisory and warns that its food may contain milk, eggs, wheat, soybean, peanuts, tree nuts, fish or shellfish."
+        "Fries and truffle fries are marked dairy, gluten, egg and soy. The restaurant gives a raw/undercooked food advisory and warns that its food may contain milk, eggs, wheat, soybean, peanuts, tree nuts, fish or shellfish.",
+        "The priced Rooftop Garden menu ends at 7 PM. The venue’s general promotion page lists 8 PM."
       ],
       "budgetDrinks": [
         {
@@ -5531,9 +5529,9 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:34.339142+00:00",
-      "validUntil": "2026-12-02T02:59:34.339142+00:00",
-      "sourceText": "https://koinoodleschicago.com/specials\nSaturday November 28th\nSaturday Happy Hour! $7 specialty cocktails, $6 bites, $3 Sapporo draft, $7 Sake, 2 for $20 bottles of Soju 04:00 PM - 06:00 PM\nhttps://koinoodleschicago.com/\nDining Hours: 11:30-9pm 7 Days a Week - Fridays: Kitchen open until 2am - Weekly Events: Happy Hour: M-F 4-7, Sat & Sun 4-6 Friday Night Karaoke: 11pm-2am Saturday After Hours - Live DJs & Dancing: 11pm-2am\nLocation Koi Noodles 163 North Sangamon Street Chicago, IL 60607 Get Directions\n163 N SANGAMON ST 1ST, Chicago, IL 60607",
+      "checkedAt": "2026-11-30T05:38:58.553287+00:00",
+      "validUntil": "2026-12-07T05:38:58.553287+00:00",
+      "sourceText": "https://koinoodleschicago.com/specials\nSaturday December 5th\nSaturday Happy Hour! $7 specialty cocktails, $6 bites, $3 Sapporo draft, $7 Sake, 2 for $20 bottles of Soju 04:00 PM - 06:00 PM\nhttps://koinoodleschicago.com/\nDining Hours: 11:30-9pm 7 Days a Week - Fridays: Kitchen open until 2am - Weekly Events: Happy Hour: M-F 4-7, Sat & Sun 4-6 Friday Night Karaoke: 11pm-2am Saturday After Hours - Live DJs & Dancing: 11pm-2am\nLocation Koi Noodles 163 North Sangamon Street Chicago, IL 60607 Get Directions\n163 N SANGAMON ST 1ST, Chicago, IL 60607",
       "days": [
         6
       ],
@@ -5611,8 +5609,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T03:06:02.691852+00:00",
-      "validUntil": "2026-12-02T03:06:02.691852+00:00",
+      "checkedAt": "2026-11-30T05:39:04.037211+00:00",
+      "validUntil": "2026-12-07T05:39:04.037211+00:00",
       "sourceText": "https://pazzoschicago.com/happy-hour/\nHave a Midweek Break with Pazzo’s Happy Hour Specials! Spice up your midweek routine! Join us at Pazzo’s Chicago for our sizzling Wednesday and Thursday Happy Hour specials! Join us as we transform your hump day and thirsty Thursday evenings into a celebration of good times, great deals, and unbeatable vibes. Here’s What We’ve Got Brewing Wednesdays & Thursdays 4:00 PM – 6:00 PM Specials 1/2 Price Starters $6 house wine $4 domestic beers Cheers to making memories and raising glasses! We can’t wait to see you.\n311 South Wacker Drive Chicago, IL 60606 312-913-1600\n311 South Wacker Drive, Chicago, IL 60606",
       "days": [
         3,
@@ -5654,9 +5652,9 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:48.192523+00:00",
-      "validUntil": "2026-12-02T02:59:48.192523+00:00",
-      "sourceText": "https://myparrilla.com/specials\nWednesday November 25th Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nThursday November 26th Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nFriday November 27th Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nhttps://myparrilla.com/\nLocation La Parrilla Latin Food 5940 N Broadway Chicago, IL 60660 Get Directions\n5940 N Broadway, Chicago, IL 60660",
+      "checkedAt": "2026-11-30T05:38:58.544796+00:00",
+      "validUntil": "2026-12-07T05:38:58.544796+00:00",
+      "sourceText": "https://myparrilla.com/specials\nWednesday December 2nd Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nThursday December 3rd Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nFriday December 4th Happy Hour! Cocktails $5.99, Beers $3.99, small plates & appetizers $9.99 04:00 PM - 07:00 PM\nhttps://myparrilla.com/\nLocation La Parrilla Latin Food 5940 N Broadway Chicago, IL 60660 Get Directions\n5940 N Broadway, Chicago, IL 60660",
       "days": [
         3,
         4,
@@ -5854,8 +5852,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:15.784168+00:00",
-      "validUntil": "2026-12-02T02:59:15.784168+00:00",
+      "checkedAt": "2026-11-30T05:38:59.473625+00:00",
+      "validUntil": "2026-12-07T05:38:59.473625+00:00",
       "sourceText": "https://www.lettuce.com/blog/happy-hour-deals-near-you/\nOsteria Via Stato\nhttps://www.osteriaviastato.com/events/happy-hour/\nWe welcome you to one of the best Happy Hours in Chicago! Join us for a classic afternoon Italian aperitivo on the patio or in the dining room, every day of the week. Nosh on half-priced Roman-style thin crust pizzas and select wines by the glass. The full menu and bar is also available - Salutí!\nHappy Hour Order For Pick Up Order For Drop Off Download PDF HALF PRICED PIZZAS & SELECT WINES BY THE GLASS Sun-Thurs 5pm-6pm / Fri-Sat 4:30pm-5:30pm Classico Cheese mozzarella, tomato sauce Margherita crushed tomatoes, hand-pulled mozzarella, basil Mushroom vidalia onion, mozzarella, tomato sauce House-Made Fennel Sausage housemade sausage, mozzarella, tomato sauce Charred Pepperoni mozzarella, tomato sauce Wine by the Glass Valdo Prosecco, Le Manzane Rose Prosecco, Sant'Ana Pinot Grigio and Ca Donini Montepulciano. Surcharge As a way to offset rising costs, we have added a 3.5% surcharge to all checks. You may request to have this taken off your check should you choose. Please advise the restaurant of any dietary restrictions and allergies when dining in or placing a carry out order. Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness. All items are subject to availability. indicates gluten free menu item indicates vegan menu item indicates vegetarian menu item\n620 North State Street Chicago, Illinois 60654\nDining room and carryout hours may vary due to private events\n620 N State St, Chicago, IL 60654",
       "days": [
         5,
@@ -5871,7 +5869,8 @@
       ],
       "terms": [
         "Available on the patio or in the dining room. Items are subject to availability. Dining room and carryout hours may vary due to private events.",
-        "A 3.5% surcharge is added to checks and may be removed on request."
+        "A 3.5% surcharge is added to checks and may be removed on request.",
+        "The branch confirms the Friday and Saturday schedule on its own Happy Hour page at https://www.osteriaviastato.com/events/happy-hour/."
       ],
       "budgetDrinks": [],
       "savings": {
@@ -6230,8 +6229,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T03:01:59.311575+00:00",
-      "validUntil": "2026-12-02T03:01:59.311575+00:00",
+      "checkedAt": "2026-11-30T05:38:58.725331+00:00",
+      "validUntil": "2026-12-07T05:38:58.725331+00:00",
       "sourceText": "https://www.easydoes.it/happyhour\nHAPPY HOUR Menu First two hours 7 days a week, 2-6pm on fridays & all night monday\nHAPPY HOUR BEER $ 3 Miller High Life $ 3 WI, Champagne of Beers, 12oz Bottle, 4.6%\nHAPPY HOUR COCKTAIL $ 8 HAPPY NEGRONI $ 8 Letherbee Gin, Misoo Aperitivo, Antica Vermouth $ 8 Cafe Americano $ 8 Faccia Bruto Carciofo, Carpano Antica Vermouth, coffee, soda\n2354 N MILWAUKEE AVE CHICAGO, IL 60647 easydoesitchicago@gmail.com 773-420-wine\nhttps://www.easydoes.it/contact-and-hours\nMonday All Night Tuesday - Thursday 5-7pm Friday 2-6pm Saturday & Sunday 12-2pm\nMonday 5pm - 12am Tuesday 5pm - 12am Wednesday 5pm - 12am Thursday 5pm - 1am Friday 2pm - 2am Saturday 12pm - 2am Sunday 12pm - 12am\n2354 N Milwaukee Ave, Chicago, IL 60647",
       "days": [
         5
@@ -6360,9 +6359,9 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T03:00:52.226292+00:00",
-      "validUntil": "2026-12-02T03:00:52.226292+00:00",
-      "sourceText": "https://www.middlebrowbeer.com/menu-1\nWINE by middle brow. in chicago. farmed in michigan. $ 8 / gl white bubbles CRICK / chenin blanc / chasing the smell of recently-spent oyster shells / 2025 $ 8 / gl $ 8 / gl red bubbles PIZZA WINE / marechal foch + frontenac + noiret et al / red fruit, strawberry yogurt / 2025 $ 8 / gl $ 8 / $ 60 white BIG SEEDS / cayuga + seyval blanc/ crunchy lemon, granny smiths / 2025 $ 8 / $ 60 $ 8 / $ 60 rosé MARA DE BOIS / gewürztraminer + marquette / fruit flesh juice / 2024 $ 8 / $ 60 $ 8 / $ 60 rosé FLOWER BARK / chambourcin / a blueberry pie behind a dusty autumn window screen. in the middle of a sherwood forest. / 2024 $ 8 / $ 60 $ 8 / gl orange SEEDLING / seyval blanc / old paw paw buried under a pile of young island citrus / 2025 $ 8 / gl $ 8 / gl red BERRY BARK / chambourcin / neon violet + velvet stone / 2025 $ 8 / gl $ 8 / $ 68 red COUNTRY / semi-carbonic field blend of pinot noir + cab sauv + merlot / black pepper makes a melon-berry more mysterious / 2025 $ 8 / $ 68 BEER by middle brow. in chicago. $ 5 bungalow a bright american beer. a beer's beer. 4%. 10z. $ 5 $ 5 pith a kolsch brewed with grapefruit + dry hopped sabro. coconut, citrus + cream 4.5%. 12z. $ 5 $ 5 mackinac crush a little ipa with michigan grown mackinac and copper hops. strawcherry + pine.4.5%. 12z. $ 5 $ 5 bloc party passion a sour beer. with blackberry & passion fruit. 4%. 12z. $ 5 $ 9 oak forest no. 2 a french-oak-aged sour beer brewed with peruvian purple corn, with michigan-grown tart cherries. 4.5%. 7z. $ 9 COCKTAILS $ 10 lager spritz crisp lager + zissou aperitivo. $ 10 coming soon shrub highball housemade peach + rosemary shrub, supergay gin, fancy water. coming soon $ 15 gin supergay gin, apologue celery root liqueur, mulassano bianco, salers. $ 15 $ 14 spanish wine + coke alessio vino chinato + middle brow sparkling red wine. $ 14 $ 16 old fashioned judson & moore rye, el dorado 5yr rum, piloncillo bay leaf syrup, cherry bark + blackstrap bitters. $ 16 $ 14 mezcal yola mezcal, goofy bandit coffee liqueur, alma finca triple sec, licor 43. $ 14 WHISKEY + AMARO neat or rocky $ 10 judson & moore red corn bourbon OR single malt whiskey. $ 10 $ 10 buzzard's roost signature double oak bourbon $ 10 $ 14 buzzard's roost cigar blend bourbon $ 14 $ 4 zissou bitter aperitivo. $ 4 $ 5 letherbee besk $ 5 $ 8 faccia brutto centerbe giallo $ 8 $ 6 green key herbal liqueur $ 6 $ 6 fred jerbis fernet $ 6 N—A $ 15 MIDDLE BROW | dark and stormy lyre's n/a dark rum, pathfinder hemp root amaro, lime, ginger beer. $ 15 coming soon MIDDLE BROW | shrub + soda peach + rosemary. coming soon $ 7 MIDDLE BROW | kombucha table grape cheong $ 7 $ 8 revolution | anti-zero n/a ipa $ 8 $ 14 domaine montrose n/a sparkling rosé. fr. 5z. $ 14 $ 5 coca cola $ 5 agua de piedra salad + bread $ 8 marinated olives house marinated olive mix with sherry soaked tart cherries. $ 8 $ 14 fall kale salad kale, cran-cider vinaigrette with buddha’s hand, roasted squash, blakesville chevre, savory buckwheat granola, pomegranate seeds. $ 14 $ 18 big salad little gem, cucumbers, red onion, watermelon radish, parmesan, creamy basil-ferm'd pepper dressing. $ 18 coming soon middle brow seeded grape focaccia + whipped brie brie, rosemary, lemon juice. coming soon $ 9 middle brow bread + cultured butter sardines + 7. honey + 4. $ 9 $ 12 middle brow bread + white anchovies parmesan, herb oil. $ 12 $ 14 middle brow bread + market cheese apple jam. $ 14 $ 11 middle brow bread + jalapeno oil yuzu, ginger, lime, coriander, pink peppercorn. (vv) $ 11 $ 10 middle brow bread + feta + shishito dip calabrian chile + cranberry vinaigrette. $ 10 $ 10 middle brow bread + calabrian garlic butter calabrian peppers, roasted garlic, lime hot honey. $ 10 pizza $ 28 squash + nduja nduja, baby squash, feta, pesto, calabrian-cranberry vinaigrette, thai basil. $ 28 $ 27 squash + leek koginut + honeypatch squash, leeks, blakesville chevre, pickled ground cherries, spiced pecans. $ 27 $ 26 curry cauliflower roasted cauliflower, vegan makhani, dates, mint, cilantro, spiced chickpeas. (vv) $ 26 $ 28 soppressata + hot honey (or, sunday afternoon on a patio in bushwick in 2008) soppressata, mozzarella, ferm'd pepper honey, sbp. $ 28 $ 11 adult's cheese the best cheese pizza in the city. $ 11 $ 12 margherita fresh mozzarella, basil. $ 12 $ 13.50 pepperoni fresh mozzarella, pepperoni, tarragon. $ 13.50 $ 13.50 sausage + olive house made sausage, green olives. $ 13.50 $ 12.50 mushroom mushroom cream sauce, caramelized onions, fontina, oyster mushrooms, chives. $ 12.50 $ 8.50 kid's cheese just cheese! no green stuff! $ 8.50 $ 10.50 red sauce + yuzu oil shaved garlic, fresh oregano, omed. (vv) add anchovy + 6 $ 10.50\nhttps://www.middlebrowbeer.com/house\n2840 w armitage ave. logan square chicago, il (773) 318-0452\nhours: tues / 8a - 10p / pastries, tavern lunch & dinner wed-fri / 8a - 10p / pastries, lunch & dinner sat / 9a-10p / bagels, pastries, brunch & dinner sun / 9a - 9p / bagels, pastries, brunch & dinner closed mon happy hour wed—fri: 4—6p / sa—su: 3—4p\nhttps://communitysupportedgoods.com/\nall pick up orders @ 2840 w. armitage ave. chicago, il 60647\n2840 W Armitage Ave, Chicago, IL 60647",
+      "checkedAt": "2026-11-30T05:38:58.620426+00:00",
+      "validUntil": "2026-12-07T05:38:58.620426+00:00",
+      "sourceText": "https://www.middlebrowbeer.com/menu-1\nWINE by middle brow. in chicago. farmed in michigan. $ 8 / gl white bubbles CRICK / chenin blanc / chasing the smell of recently-spent oyster shells / 2025 $ 8 / gl $ 8 / gl red bubbles PIZZA WINE / marechal foch + frontenac + noiret et al / red fruit, strawberry yogurt / 2025 $ 8 / gl $ 8 / $ 60 white BIG SEEDS / cayuga + seyval blanc/ crunchy lemon, granny smiths / 2025 $ 8 / $ 60 $ 8 / $ 60 rosé MARA DE BOIS / gewürztraminer + marquette / fruit flesh juice / 2024 $ 8 / $ 60 $ 8 / $ 60 rosé FLOWER BARK / chambourcin / a blueberry pie behind a dusty autumn window screen. in the middle of a sherwood forest. / 2024 $ 8 / $ 60 $ 8 / gl orange SEEDLING / seyval blanc / old paw paw buried under a pile of young island citrus / 2025 $ 8 / gl $ 8 / gl red BERRY BARK / chambourcin / neon violet + velvet stone / 2025 $ 8 / gl $ 8 / gl red COUNTRY / semi-carbonic field blend of pinot noir + cab sauv + merlot / black pepper makes a melon-berry more mysterious / 2025 $ 8 / gl BEER by middle brow. in chicago. $ 5 bungalow a bright american beer. a beer's beer. 4%. 10z. $ 5 $ 5 mackinac crush a little ipa with michigan grown mackinac and copper hops. strawcherry + pine.4.5%. 12z. $ 5 $ 5 bloc party passion a sour beer. with blackberry & passion fruit. 4%. 12z. $ 5 $ 5 white lights a belgian witbier with apricots and spices. 5%. 12z $ 5 $ 9 oak forest no. 2 a french-oak-aged sour beer brewed with peruvian purple corn, with michigan-grown tart cherries. 4.5%. 7z. $ 9 $ 8 the milk-eyed mender an milk stout with cacao, vanilla, sweet orange peel, cinnamon, and peppers. 10%. 10oz $ 8 COCKTAILS $ 10 lager spritz crisp lager + zissou aperitivo. $ 10 $ 13 shrub highball housemade pear + yarrow shrub, supergay gin, fancy water. $ 13 $ 15 gin supergay gin, apologue celery root liqueur, mulassano bianco, salers. $ 15 $ 14 spanish wine + coke alessio vino chinato + middle brow sparkling red wine. $ 14 $ 16 old fashioned judson & moore rye, el dorado 5yr rum, piloncillo bay leaf syrup, cherry bark + blackstrap bitters. $ 16 $ 14 mezcal yola mezcal, goofy bandit coffee liqueur, alma finca triple sec, licor 43. $ 14 WHISKEY + AMARO neat or rocky $ 10 judson & moore red corn bourbon OR single malt whiskey. $ 10 $ 10 buzzard's roost signature double oak bourbon $ 10 $ 14 buzzard's roost cigar blend bourbon $ 14 $ 4 zissou bitter aperitivo. $ 4 $ 5 letherbee besk $ 5 $ 8 faccia brutto centerbe giallo $ 8 $ 6 green key herbal liqueur $ 6 $ 6 fred jerbis fernet $ 6 N—A $ 15 MIDDLE BROW | dark and stormy lyre's n/a dark rum, pathfinder hemp root amaro, lime, ginger beer. $ 15 $ 7 MIDDLE BROW | shrub + soda pear + yarrow. $ 7 $ 7 MIDDLE BROW | kombucha table grape cheong $ 7 $ 8 revolution | anti-zero n/a ipa $ 8 $ 14 domaine montrose n/a sparkling rosé. fr. 5z. $ 14 $ 5 coca cola $ 5 agua de piedra salad + bread $ 8 marinated olives house marinated olive mix with sherry soaked tart cherries. $ 8 $ 18 big salad little gem, cucumbers, red onion, watermelon radish, parmesan, creamy basil-ferm'd pepper dressing. $ 18 coming soon middle brow seeded grape focaccia + whipped brie brie, rosemary, lemon juice. coming soon $ 9 middle brow bread + cultured butter sardines + 7. honey + 4. $ 9 $ 12 middle brow bread + white anchovies parmesan, herb oil. $ 12 $ 14 middle brow bread + market cheese apple jam. $ 14 $ 11 middle brow bread + jalapeno oil yuzu, ginger, lime, coriander, pink peppercorn. (vv) $ 11 $ 10 middle brow bread + feta + shishito dip calabrian chile + cranberry vinaigrette. $ 10 $ 10 middle brow bread + calabrian garlic butter calabrian peppers, roasted garlic, lime hot honey. $ 10 pizza $ 28 squash + nduja nduja, baby squash, feta, pesto, calabrian-cranberry vinaigrette, thai basil. $ 28 $ 27 squash + leek koginut + honeypatch squash, leeks, blakesville chevre, pickled ground cherries, spiced pecans. $ 27 $ 26 curry cauliflower roasted cauliflower, vegan makhani, dates, mint, cilantro, spiced chickpeas. (vv) $ 26 $ 28 soppressata + hot honey (or, sunday afternoon on a patio in bushwick in 2008) soppressata, mozzarella, ferm'd pepper honey, sbp. $ 28 $ 11 adult's cheese the best cheese pizza in the city. $ 11 $ 12 margherita fresh mozzarella, basil. $ 12 $ 13.50 pepperoni fresh mozzarella, pepperoni, tarragon. $ 13.50 $ 13.50 sausage + olive house made sausage, green olives. $ 13.50 $ 12.50 mushroom mushroom cream sauce, caramelized onions, fontina, oyster mushrooms, chives. $ 12.50 $ 8.50 kid's cheese just cheese! no green stuff! $ 8.50 $ 10.50 red sauce + yuzu oil shaved garlic, fresh oregano, omed. (vv) add anchovy + 6 $ 10.50\nhttps://www.middlebrowbeer.com/house\n2840 w armitage ave. logan square chicago, il (773) 318-0452\nhours: tues / 8a - 10p / pastries, tavern lunch & dinner wed-fri / 8a - 10p / pastries, lunch & dinner sat / 9a-10p / bagels, pastries, brunch & dinner sun / 9a - 9p / bagels, pastries, brunch & dinner closed mon happy hour wed—fri: 4—6p / sa—su: 3—4p\nhttps://communitysupportedgoods.com/\nall pick up orders @ 2840 w. armitage ave. chicago, il 60647\n2840 W Armitage Ave, Chicago, IL 60647",
       "days": [
         3,
         4,
@@ -6727,8 +6726,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:12.411208+00:00",
-      "validUntil": "2026-12-02T02:59:12.411208+00:00",
+      "checkedAt": "2026-11-30T05:39:00.875812+00:00",
+      "validUntil": "2026-12-07T05:39:00.875812+00:00",
       "sourceText": "https://standardbarandgrill.com/happy-hour\nHAPPY HOUR Mon–Fri 5–7pm Call To Reserve: 773-904-8615\nWEDNESDAY $20 Girl Dinner + Martini Caesar Salad and any martini (French, Dirty, Espresso, Cosmo) $10 Standard Burger w/ Fries 8 oz Angus beef patty with cheese, lettuce, tomato, onion, and mayo served with seasoned fries DRINKS & SHOTS $5 Draft Miller Lite or Kona Big Wave $8 Combos Bottle: High Life + Jäger, Bud Light + Jameson shot, Old Style or Malört\n1332 North Milwaukee Ave Chicago, IL 60622 Wicker Park\n1332 N Milwaukee Ave, Chicago, IL 60622, USA",
       "days": [
         3
@@ -6763,8 +6762,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:12.411208+00:00",
-      "validUntil": "2026-12-02T02:59:12.411208+00:00",
+      "checkedAt": "2026-11-30T05:39:00.875812+00:00",
+      "validUntil": "2026-12-07T05:39:00.875812+00:00",
       "sourceText": "https://standardbarandgrill.com/happy-hour\nHAPPY HOUR Mon–Fri 5–7pm Call To Reserve: 773-904-8615\nTHURSDAY $10 Jumbo Wings Choice of Jameson Chipotle BBQ, Honey mustard, ranch, Blue cheese, or buffalo $8 Chicken Tenders Crispy tenders with your choice of dipping sauce DRINKS & SHOTS $30 Buckets (5 per bucket) NUTRL Seltzer or Surfside Teas $8 Combos 1 Draft & 1 Shot — Drafts: Miller, Kona, Michelob · Shots: Fireball, Chica Chida, Skrewball\n1332 North Milwaukee Ave Chicago, IL 60622 Wicker Park\n1332 N Milwaukee Ave, Chicago, IL 60622, USA",
       "days": [
         4
@@ -6792,8 +6791,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-11-25T02:59:12.411208+00:00",
-      "validUntil": "2026-12-02T02:59:12.411208+00:00",
+      "checkedAt": "2026-11-30T05:39:00.875812+00:00",
+      "validUntil": "2026-12-07T05:39:00.875812+00:00",
       "sourceText": "https://standardbarandgrill.com/happy-hour\nHAPPY HOUR Mon–Fri 5–7pm Call To Reserve: 773-904-8615\nFRIDAY $10 Smash Burger Two Angus patties with cheese, lettuce, tomato, onion, and mayo served with seasoned fries (Excellent Deal) $8 Chicken Tenders Crispy tenders with your choice of dipping sauce $7 XL Pretzel Warm Bavarian style pretzel served with ale fondue, homemade cheese sauce, and Guinness mustard DRINKS & SHOTS $6 Jameson Shots Smooth Irish whiskey $5 Kona Big Wave Draft Golden ale with a smooth, tropical finish $8 Standard Jalapeño Margarita A spicy twist on our classic margarita with fresh jalapeños 8PM - 12AM KARAOKE Night Book Table\n1332 North Milwaukee Ave Chicago, IL 60622 Wicker Park\n1332 N Milwaukee Ave, Chicago, IL 60622, USA",
       "days": [
         5
@@ -6864,6 +6863,403 @@
         "Dine-in only at the bar or patio. The oyster offer requires a minimum order of six."
       ],
       "budgetDrinks": [],
+      "savings": {}
+    },
+    {
+      "id": "loop-industry",
+      "venue": "Industry Ales",
+      "address": "230 S. Wabash",
+      "sourceURL": "https://www.industryales.com/daily-specials",
+      "neighborhood": "Loop",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:08.127354+00:00",
+      "validUntil": "2026-12-07T05:40:08.127354+00:00",
+      "sourceText": "https://www.industryales.com/daily-specials\nHAPPY HOUR Tuesday - Thursday | 3pm-6pm $5 Select Industry Ales Drafts | $10 Select Glasses of Wine\nDAILY SPECIALS TUESDAY $25 Burger, Beer, and Bourbon Combo THURSDAY Pints & Pierogies: $30 - Combo Order of Classic Pierogies and 2 IA Draft Beers FRIDAY + SATURDAY Curtain Call Happy Hour 8pm-11pm: $5 Party Shots $5 Select House Drafts | $10 Select Glasses of Wine We can accept a maximum of 4 payments per check. One reservation per group, please. Parties of more than 12 must book through our events department: events@industryales.com\n230 S. Wabash",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "startTime": "15:00",
+      "endTime": "18:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "$5 Select Industry Ales Drafts",
+        "$10 Select Glasses of Wine"
+      ],
+      "terms": [
+        "Maximum of 4 payments per check.",
+        "One reservation per group; parties of more than 12 must book through the events department."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$5 Select Industry Ales Drafts",
+          "price": 5.0,
+          "kind": "beer"
+        },
+        {
+          "label": "$10 Select Glasses of Wine",
+          "price": 10.0,
+          "kind": "wine"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-hopsmithhh",
+      "venue": "Hopsmith Tavern Chicago",
+      "address": "15 w division st",
+      "sourceURL": "https://hopsmithchicago.com/happy-hour-drink-deals-at-hopsmith/",
+      "neighborhood": "Gold Coast",
+      "regularPrices": {
+        "$5 You Call It call drinks (cash price)": 6.0
+      },
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:08.571855+00:00",
+      "validUntil": "2026-12-07T05:40:08.571855+00:00",
+      "sourceText": "https://hopsmithchicago.com/happy-hour-drink-deals-at-hopsmith/\nYou’ve had a long day. You deserve a happy hour (or two) once you’re done dealing with… everything. We’ll be here for you either way. Happy Hour at Hopsmith Chicago Monday – Friday from 4:30PM – 6:30PM Cash Price $5 You call it call drinks $6 Mini Martinis (Classic, Dirty, Lemon Drop, or Espresso) $15 Pitchers (Miller Lite, Bud Light, Michelob Ultra) $20 Appetizer Platters Reserve A Table\n15 w division st Chicago, IL Phone 312.600.9816 Join Our Newsletter Proud Part of Big Onion Hospitality Contact Us Careers Privacy Policy Copyright ©2026 Big Onion Hospitality, LLC. All Rights Reserved. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\n15 w division st",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "16:30",
+      "endTime": "18:30",
+      "foodOffers": [],
+      "drinkOffers": [
+        "$5 You call it call drinks",
+        "$6 Mini Martinis"
+      ],
+      "terms": [
+        "Monday–Friday 4:30–6:30 pm. All listed deals are cash prices."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$6 Mini Martinis",
+          "price": 6.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "north-kapitan",
+      "venue": "Kapitan",
+      "address": "2142 N Clybourn Ave",
+      "sourceURL": "https://www.kapitanchicago.com/menu/",
+      "neighborhood": "Lincoln Park",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:14.937114+00:00",
+      "validUntil": "2026-12-07T05:40:14.937114+00:00",
+      "sourceText": "https://www.kapitanchicago.com/menu/\nHAPPY HOUR MENU Tue—Fri 2pm—6pm Half price drinks Beer + Shot Combos $9 Beers Bells Two Hearted, Maplewood Son of Juice, Moody Tongue Lemon Saison, Moody Tongue Toasted Rice, Buckledown Belt & Suspenders, Sapporo Shots Titos, Elevate, Cihuatán, Barbancourt, Cruzan\n2142 N Clybourn Ave",
+      "days": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "14:00",
+      "endTime": "18:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "Half price drinks"
+      ],
+      "terms": [
+        "Available during the stated happy-hour schedule."
+      ],
+      "budgetDrinks": [],
+      "savings": {
+        "Half price drinks": "Half off the regular price"
+      }
+    },
+    {
+      "id": "north-uvae-weekdays",
+      "venue": "Uvae Kitchen & Wine Bar",
+      "address": "5553 North Clark Street",
+      "sourceURL": "https://uvaechicago.com/chicago-andersonville-uvae-kitchen-and-wine-bar-specials",
+      "neighborhood": "Andersonville",
+      "regularPrices": {
+        "$2 shrimp": 5.0
+      },
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:11.063190+00:00",
+      "validUntil": "2026-12-07T05:40:11.063190+00:00",
+      "sourceText": "https://uvaechicago.com/chicago-andersonville-uvae-kitchen-and-wine-bar-specials\nHappy Hour! $2.00 Oysters | $2.00 Shrimp | $5.00 Glasses of Cava • Limit 4 glasses per customer at Happy Hour Prices! 05:00 PM - 06:30 PM\nhttps://www.uvaechicago.com/\nLocation Uvae Kitchen & Wine Bar 5553 North Clark Street Chicago, IL 60640 Get Directions\n5553 North Clark Street",
+      "days": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "17:00",
+      "endTime": "18:30",
+      "foodOffers": [
+        "$2.00 Oysters",
+        "$2.00 Shrimp"
+      ],
+      "drinkOffers": [
+        "$5.00 Glasses of Cava"
+      ],
+      "terms": [
+        "Limit four glasses per customer at happy-hour prices."
+      ],
+      "budgetDrinks": [],
+      "savings": {}
+    },
+    {
+      "id": "north-uvae-weekend",
+      "venue": "Uvae Kitchen & Wine Bar",
+      "address": "5553 North Clark Street",
+      "sourceURL": "https://uvaechicago.com/chicago-andersonville-uvae-kitchen-and-wine-bar-specials",
+      "neighborhood": "Andersonville",
+      "regularPrices": {
+        "$2 shrimp": 5.0
+      },
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:11.063190+00:00",
+      "validUntil": "2026-12-07T05:40:11.063190+00:00",
+      "sourceText": "https://uvaechicago.com/chicago-andersonville-uvae-kitchen-and-wine-bar-specials\nHappy Hour! $2.00 Oysters | $2.00 Shrimp | $5.00 Glasses of Cava • Limit 4 glasses per customer at Happy Hour Prices! 03:00 PM - 06:30 PM\nhttps://www.uvaechicago.com/\nLocation Uvae Kitchen & Wine Bar 5553 North Clark Street Chicago, IL 60640 Get Directions\n5553 North Clark Street",
+      "days": [
+        6,
+        7
+      ],
+      "startTime": "15:00",
+      "endTime": "18:30",
+      "foodOffers": [
+        "$2.00 Oysters",
+        "$2.00 Shrimp"
+      ],
+      "drinkOffers": [
+        "$5.00 Glasses of Cava"
+      ],
+      "terms": [
+        "Limit four glasses per customer at happy-hour prices."
+      ],
+      "budgetDrinks": [],
+      "savings": {}
+    },
+    {
+      "id": "chicago-recess",
+      "venue": "Recess",
+      "address": "838 W Kinzie St",
+      "sourceURL": "https://recesschicago.com/",
+      "neighborhood": "West Loop",
+      "regularPrices": {
+        "Craft cocktails · $10": 15.0
+      },
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:15.489651+00:00",
+      "validUntil": "2026-12-07T05:40:15.489651+00:00",
+      "sourceText": "https://recesschicago.com/\nHAPPY HOUR TUESDAY-THURSDAY | 4PM - 6PM $10 APPS | $10 CRAFT COCKTAILS\n838 W Kinzie St",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "$10 APPS"
+      ],
+      "drinkOffers": [
+        "$10 CRAFT COCKTAILS"
+      ],
+      "terms": [
+        "Happy hour runs Tuesday through Thursday, 4pm to 6pm."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$10 CRAFT COCKTAILS",
+          "price": 10.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "north-community-tavern",
+      "venue": "Community Tavern",
+      "address": "4038 North Milwaukee Avenue, Chicago, IL, 60641",
+      "sourceURL": "https://www.communitytavern.com/",
+      "neighborhood": "Portage Park",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:18.200799+00:00",
+      "validUntil": "2026-12-07T05:40:18.200799+00:00",
+      "sourceText": "https://www.communitytavern.com/\nHAPPY HOUR These specials are for dine-in only. EVERY DAY FROM 5-6PM $10 Select Appetizers $10 Select Classic Cocktails $25 Bottles of Wine $5 Draft Beer / Cider KIDS EAT FREE TUESDAY - THURSDAY & SUNDAY Receive 1 free kids meal for each adult meal purchase of $16 or more (before taxes/fees). Intended for kids 12yrs and younger.\n4038 North Milwaukee Avenue, Chicago, IL, 60641",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "$10 Select Appetizers"
+      ],
+      "drinkOffers": [
+        "$10 Select Classic Cocktails",
+        "$5 Draft Beer / Cider"
+      ],
+      "terms": [
+        "Dine-in only."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$10 Select Classic Cocktails",
+          "price": 10.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "$5 Draft Beer / Cider",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "north-old-irving",
+      "venue": "Old Irving Brewing",
+      "address": "4419 W Montrose Ave Chicago IL 60641",
+      "sourceURL": "https://oldirvingbrewing.com/brewpub/menus/",
+      "neighborhood": "Old Irving Park",
+      "regularPrices": {
+        "Montrose Mule · $9": 12.0,
+        "Rye Manhattan · $10": 13.0,
+        "Spicy Bloody Mary · $10": 13.0
+      },
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:27.428477+00:00",
+      "validUntil": "2026-12-07T05:40:27.428477+00:00",
+      "sourceText": "https://oldirvingbrewing.com/brewpub/menus/\nHappy Hour Menu\nMonday-Thursday, 2pm-5pm.\nHappy Hour Beer & Wine\nBeer – 5 (under 10% ABV) Wine – 10 (select wines by the glass)\nHappy Hour Cocktails\nMontrose Mule – 9 Judson & Moore vodka, lime, housemade ginger beer G&T – 10 Fords gin, housemade tonic Rye Manhattan – 10 Rittenhouse Rye, Bonal Apértif, Angostura Bitters Spicy Bloody Mary – 10 Judson & Moore vodka, house spicy Bloody Mary mix, 5oz side car of Della Kölsch Rotating Cocktail – 10 ask your server for details\n4419 W Montrose Ave Chicago IL 60641",
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "Montrose Mule · $9",
+        "G&T · $10",
+        "Rye Manhattan · $10",
+        "Spicy Bloody Mary · $10",
+        "Rotating Cocktail · $10"
+      ],
+      "terms": [
+        "Happy hour runs Monday through Thursday, 2pm to 5pm."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Montrose Mule · $9",
+          "price": 9.0,
+          "kind": "wine"
+        },
+        {
+          "label": "Rotating Cocktail · $10",
+          "price": 10.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {
+        "Montrose Mule · $9": "Saves $3.00 off the regular $12.00",
+        "Rye Manhattan · $10": "Saves $3.00 off the regular $13.00",
+        "Spicy Bloody Mary · $10": "Saves $3.00 off the regular $13.00"
+      }
+    },
+    {
+      "id": "chicago-scofflaw",
+      "venue": "Scofflaw",
+      "address": "3201 W Armitage Ave, Chicago 60647",
+      "sourceURL": "https://www.scofflawchicago.com/happy-hour",
+      "neighborhood": "Logan Square",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:20.500821+00:00",
+      "validUntil": "2026-12-07T05:40:20.500821+00:00",
+      "sourceText": "https://www.scofflawchicago.com/happy-hour\nAll happy hour cocktails $8 {5p-7p Monday - Thursday, 3p-5p Friday - Sunday}\n3201 W Armitage Ave, Chicago 60647",
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "All happy hour cocktails $8"
+      ],
+      "terms": [
+        "Happy hour cocktails are $8 from 5pm to 7pm Monday through Thursday, and from 3pm to 5pm Friday through Sunday."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "All happy hour cocktails $8",
+          "price": 8.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-scofflaw-weekend",
+      "venue": "Scofflaw",
+      "address": "3201 W Armitage Ave, Chicago 60647",
+      "sourceURL": "https://www.scofflawchicago.com/happy-hour",
+      "neighborhood": "Logan Square",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-11-30T05:40:20.500821+00:00",
+      "validUntil": "2026-12-07T05:40:20.500821+00:00",
+      "sourceText": "https://www.scofflawchicago.com/happy-hour\nAll happy hour cocktails $8 {5p-7p Monday - Thursday, 3p-5p Friday - Sunday}\n3201 W Armitage Ave, Chicago 60647",
+      "days": [
+        5,
+        6,
+        7
+      ],
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "All happy hour cocktails $8"
+      ],
+      "terms": [
+        "Happy hour cocktails are $8 from 3pm to 5pm Friday through Sunday, and from 5pm to 7pm Monday through Thursday."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "All happy hour cocktails $8",
+          "price": 8.0,
+          "kind": "cocktail"
+        }
+      ],
       "savings": {}
     }
   ],

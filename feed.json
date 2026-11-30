@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T05:49:54.902712+00:00",
+  "generatedAt": "2026-11-30T22:40:31.062142+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -3938,21 +3938,19 @@
       "subtitle": "",
       "category": "drink",
       "tier": "unrated",
-      "status": "conditional",
+      "status": "active",
       "timezone": "America/Chicago",
       "requirements": [
         "App required — access this offer in the app.",
         "Only for Dunkin’ Rewards members",
         "Limit one per Rewards member",
         "While supplies last",
-        "Limit one per Rewards member."
+        "Limit one per Rewards member.",
+        "Promo code SHARETHEJOY, released 2026-11-30 by @thefreebieguy"
       ],
       "redemptionSteps": [
-        "Enter the code in the Dunkin’ app on November 30 to unlock a free coffee certificate for December 1.",
-        "Use your Dunkin’ Rewards membership to access this offer.",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+        "Open Offers & Rewards in the Dunkin’ app and enter SHARETHEJOY on November 30 while supplies last.",
+        "Redeem the free-coffee certificate on December 1. Limit one per Dunkin’ Rewards member."
       ],
       "purchaseRequired": false,
       "requiresApp": true,
@@ -3961,8 +3959,8 @@
       "lastCheckedAt": "2026-11-30T02:09:48+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Free coffee for Dunkin’ Rewards members. Dunkin’ will reveal the promo code on the evening of November 30, 2026. Enter the code in the Dunkin’ app on November 30 to unlock a free coffee certificate for December 1. Limit one per Rewards member. One million total, while supplies last. Additional terms and exclusions may apply.",
-      "offerDetails": "Code drops Monday evening, Nov. 30. Redeem Tuesday, Dec. 1.",
+      "fullTerms": "Free coffee for Dunkin’ Rewards members. Dunkin’ will reveal the promo code on the evening of November 30, 2026. Enter the code in the Dunkin’ app on November 30 to unlock a free coffee certificate for December 1. Limit one per Rewards member. One million total, while supplies last. Additional terms and exclusions may apply.\n\nReleased code captured 2026-11-30T22:34:12Z from the publisher page https://thefreebieguy.com/best-dunkin-deals-freebies/.\nUse promo code SHARETHEJOY in the Dunkin’ Rewards app. Follow the claiming steps below.\nPosted caption: \"11/30/26\nThe Best Dunkin Deals & Freebies!\nHURRY FREE COFFEE FOR FIRST 1 MILLION! Use code:\nSHARETHEJOY\nGet ready! On November 30, 2026, they will be giving away\n1 MILLION free coffee\ns to Dunkin’ Rewards members! The code will be dropped that night and I’ll be sure to share as soon as it is live!\"\nSupporting claiming terms from https://news.dunkindonuts.com/news/dunkin-joy-in-childhood-foundation-celebrates-20-years-of-support-2026: As the Foundation marks 20 years, Dunkin’ is giving some of that joy back. Ahead of Giving Tuesday, Dunkin’ will reveal a special promo code on the evening of Nov. 30 , unlocking one million free coffees for Dunkin’ Rewards members to enjoy through the Dunkin’ app on Dec. 1, while supplies last*. Follow Dunkin’s social channels for details on how to claim the offer.\nPromo Code valid on 11/30. Free Coffee Certificate valid for 1 day after promo code entry. Limit 1 per Dunkin' Rewards member. One million codes available. Additional terms and exclusions may apply.",
+      "offerDetails": "Enter the code November 30. Use the free-coffee certificate December 1.",
       "reportedDates": "Code drop Nov. 30 evening. Redeem Dec. 1.",
       "membershipRequirement": "Only for Dunkin’ Rewards members",
       "reportedStartsOn": "2026-11-30",
@@ -3972,12 +3970,10 @@
         "Dunkin’ will reveal the promo code on the evening of November 30, 2026.",
         "One million total, while supplies last.",
         "Additional terms and exclusions may apply.",
-        "Source: https://news.dunkindonuts.com/news/dunkin-joy-in-childhood-foundation-celebrates-20-years-of-support-2026. Announced code window: 2026-11-30 to 2026-11-30."
+        "Source: https://news.dunkindonuts.com/news/dunkin-joy-in-childhood-foundation-celebrates-20-years-of-support-2026. Announced code window: 2026-11-30 to 2026-11-30.",
+        "Code captured from @thefreebieguy on 2026-11-30T22:34:12Z. Source post: https://thefreebieguy.com/best-dunkin-deals-freebies/"
       ],
-      "redemptionReady": false,
-      "pendingCode": true,
-      "eventLabel": "Promo code not released yet",
-      "eventCondition": "Dunkin’ says it will share the code on its social channels Monday evening, Nov. 30. Enter it in the Dunkin’ app that day and redeem the free coffee Tuesday, Dec. 1. Limit one per Dunkin’ Rewards member. Check availability for your selected store.",
+      "redemptionReady": true,
       "codeLimit": "One million coffees total, while supplies last.",
       "endsAt": "2026-12-01T00:00:00-06:00",
       "requirementStates": {
@@ -3985,7 +3981,8 @@
         "account": "required",
         "purchase": "unknown"
       },
-      "newCustomer": false
+      "newCustomer": false,
+      "code": "SHARETHEJOY"
     }
   ],
   "happyHours": [

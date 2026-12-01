@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:28:29.291831+00:00",
+  "generatedAt": "2026-12-01T07:43:07.400668+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -11059,6 +11059,42 @@
           "kind": "beer"
         }
       ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-alulu-pilsen-happy-hour",
+      "venue": "ALULU Brewery and Pub",
+      "address": "2011 S. Laflin St. Chicago, IL 60608",
+      "sourceURL": "https://www.alulubrew.com/",
+      "neighborhood": "Pilsen",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:40:48.068445+00:00",
+      "validUntil": "2026-12-08T06:40:48.068445+00:00",
+      "sourceText": "https://www.alulubrew.com/\nRead our menu!\nOur menu\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nVIEW OUR CURRENT BEERS\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nVIEW OUR CURRENT MENU\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nVIEW SOME SPECIALTY COCKTAILS & BEERTAILS\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\n2011 S. LAFLIN ST CHICAGO IL 60608 OPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nOPEN MON-THU 3PM-11pm; FRI 3PM-12AM; SAT 12pm-12am; SUN 12pm-11pm (312) 600-9865\nhttps://www.alulubrew.com/public/files/aluluFoodMenu.pdf\nHappy Hour! Mondays-Fridays 3pm-5pm HAPPY HOUR MENU SPECIALS Happy Hour Beer Cheese Curds Lightly fried with herbs, our beer, smoked habanero aioli dip 14 Happy Hour Zucchini Frites with curry spice 12 Shishito Peppers charred, with Lola’s marinade and served with ranch dip 11 VEGAN WITH NO DIP / CONTAINS GLUTEN Happy Hour Frites Hand cut fresh made in our scratch kitchen, simply the best 5 HAPPY HOUR BEER SPECIALS Ghostly Liso MEXICAN LAGER ABV 4.8% | IBU 14 | 16oz / 5 unﬁltered neighborhood Mexican-style lager. Salud! Motueka hops Pivo Liso PILSEN PILSNER ABV 5% | IBU 38 | 16oz / 5 unﬁltered Czech-style pils, saaz & sladek saturated lager. Na zdravi! Uni Viktor NEW ZEALAND IPA ABV 6.3% | IBU 22 | 16oz / 6 West Coast IPA brewed with New Zealand hops. Clean & hoppy HAPPY HOUR DRAFT COCKTAILS Rosa Fatal (Hibiscus Margarita) Hibiscus Tea, Libelula Tequila, Orange Combier, Citrus, Agave 12 Frozen Cocktails Now available! Ask your server for today’s ﬂavors 8oz 10 While supplies last!\n2011 S. Laflin St. Chicago, IL 60608",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "foodOffers": [
+        "Beer cheese curds, lightly fried with herbs, our beer, smoked habanero aioli dip · $14",
+        "Zucchini frites with curry spice · $12",
+        "Shishito peppers charred with Lola’s marinade and served with ranch dip · $11",
+        "Frites, hand cut fresh made in our scratch kitchen, simply the best · $5"
+      ],
+      "drinkOffers": [],
+      "terms": [
+        "Monday–Friday, 3–5 p.m.",
+        "The shishito peppers contain gluten and are vegan without the ranch dip."
+      ],
+      "budgetDrinks": [],
       "savings": {}
     }
   ],

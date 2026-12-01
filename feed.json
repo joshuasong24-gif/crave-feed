@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:37:44.421972+00:00",
+  "generatedAt": "2026-12-01T16:40:04.919989+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -3634,7 +3634,7 @@
       ],
       "redemptionSteps": [
         "Choose a package of cut pineapple chunks.",
-        "Identify yourself as a Prime member at checkout."
+        "Identify yourself as a Prime member."
       ],
       "purchaseRequired": false,
       "requiresApp": false,
@@ -3643,8 +3643,8 @@
       "lastCheckedAt": "2026-12-01T06:57:39.158363+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Get 20% off Whole Foods Market cut pineapple chunks, including the small size. Amazon Prime membership required for the Prime price. Scan your Prime in-store code at checkout. In store only, November 27 through December 1, 2026. The discount without Prime is 11%. While supplies last. No rain checks.",
-      "offerDetails": "Get 20% off Whole Foods Market cut pineapple chunks, including the small size.",
+      "fullTerms": "Get 20% off cut pineapple chunks in small, medium and value packs. Amazon Prime membership required for the Prime price. In store only, November 27 through December 1, 2026. The discount without Prime is 11%. While supplies last. Quantity limits apply. No rain checks except where required by law.",
+      "offerDetails": "Get 20% off cut pineapple chunks in small, medium and value packs.",
       "eligibleItems": [
         "Fresh-cut pineapple chunks"
       ],
@@ -3652,7 +3652,7 @@
       "reportedEndsOn": "2026-12-01",
       "detailNotes": [
         "The discount without Prime is 11%.",
-        "No rain checks."
+        "Quantity limits apply. No rain checks except where required by law."
       ],
       "membershipRequirement": "Amazon Prime membership required",
       "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",
@@ -3677,12 +3677,11 @@
       "requirements": [
         "Amazon Prime membership required",
         "In store only",
-        "Buy two eligible 15.5 fl oz teas",
         "While supplies last"
       ],
       "redemptionSteps": [
-        "Choose two eligible 15.5 fl oz Yerba Madre ready-to-drink teas.",
-        "Identify yourself as a Prime member at checkout."
+        "Choose eligible 15.5 fl oz Yerba Madre ready-to-drink teas.",
+        "Identify yourself as a Prime member."
       ],
       "purchaseRequired": true,
       "requiresApp": false,
@@ -3691,13 +3690,13 @@
       "lastCheckedAt": "2026-12-01T06:57:36.722654+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Buy two eligible 15.5 fl oz Yerba Madre ready-to-drink teas for $5. Amazon Prime membership required for the Prime price. Scan your Prime in-store code at checkout. In store only, November 27 through December 1, 2026. The price without Prime is two for $5.56. While supplies last. No rain checks.",
-      "offerDetails": "Buy two eligible 15.5 fl oz Yerba Madre ready-to-drink teas for $5.",
+      "fullTerms": "Eligible 15.5 fl oz Yerba Madre ready-to-drink teas are two for $5. Amazon Prime membership required for the Prime price. In store only, November 27 through December 1, 2026. The price without Prime is two for $5.56. While supplies last. Quantity limits apply. No rain checks except where required by law.",
+      "offerDetails": "Eligible 15.5 fl oz Yerba Madre teas are two for $5.",
       "reportedStartsOn": "2026-11-27",
       "reportedEndsOn": "2026-12-01",
       "detailNotes": [
         "The price without Prime is two for $5.56.",
-        "No rain checks."
+        "Quantity limits apply. No rain checks except where required by law."
       ],
       "membershipRequirement": "Amazon Prime membership required",
       "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",

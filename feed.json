@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:15:00.536305+00:00",
+  "generatedAt": "2026-12-01T07:28:29.291831+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -3484,99 +3484,6 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-d84eeb27b03c422bf29a",
-      "restaurant": "Whole Foods Market",
-      "title": "$2 off a rotisserie chicken",
-      "subtitle": "Amazon Prime · Lincoln Park",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Amazon Prime membership required",
-        "In store only",
-        "While supplies last"
-      ],
-      "redemptionSteps": [
-        "Visit the Lincoln Park Whole Foods Market on Tuesday.",
-        "Choose a Whole Foods Market rotisserie chicken.",
-        "Identify yourself as a Prime member at checkout to receive the discount."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://www.wholefoodsmarket.com/days-of-deals",
-      "lastCheckedAt": "2026-12-01T07:02:06.138862+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "$2 off Whole Foods Market Rotisserie Chicken. Every Tuesday. Valid 10/7/26 – 3/30/27 only on the specific day of the week stated for the applicable product unless otherwise stated. U.S. and in store only. Excludes Hawaii stores. Offer varies based on location and store type. While supplies last. Quantity limits apply. Quantities limited. No rain checks except where required by law. Must identify as a Prime member to receive Prime member discount. Whole Foods Market Rotisserie Chicken excludes half chickens, chicken meals, fried chicken, smoked whole chickens and pulled chicken. Availability varies by store.",
-      "offerDetails": "$2 off a rotisserie chicken.",
-      "reportedDates": "Every Tuesday",
-      "recurrenceLabel": "Every Tuesday",
-      "reportedStartsOn": "2026-10-07",
-      "reportedEndsOn": "2027-03-30",
-      "detailNotes": [
-        "Confirmed in the Lincoln Park weekly flyer."
-      ],
-      "membershipRequirement": "Amazon Prime membership required",
-      "locationDetails": "1550 N Kingsbury St, Chicago, IL 60642",
-      "savings": "$2 off",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-c20debb89f4b3e73c8e9",
-      "restaurant": "Whole Foods Market",
-      "title": "Buy two sushi rolls, get the lower-priced roll half off",
-      "subtitle": "Amazon Prime · Lincoln Park",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Amazon Prime membership required",
-        "In store only",
-        "While supplies last",
-        "Buy packaged sushi rolls in multiples of two"
-      ],
-      "redemptionSteps": [
-        "Visit the Lincoln Park Whole Foods Market on Friday.",
-        "Choose two eligible packaged sushi rolls.",
-        "Identify yourself as a Prime member at checkout to receive the discount."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://www.wholefoodsmarket.com/days-of-deals",
-      "lastCheckedAt": "2026-12-01T07:02:06.139383+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Buy 1, Get 1 50% Off Packaged Sushi Rolls. Every Friday. Valid 10/7/26 – 3/30/27 only on the specific day of the week stated for the applicable product unless otherwise stated. U.S. and in store only. Excludes Hawaii stores. Offer varies based on location and store type. While supplies last. Quantity limits apply. Quantities limited. No rain checks except where required by law. Must identify as a Prime member to receive Prime member discount. Packaged Sushi Rolls valid for prepackaged sushi only. Excludes salad rolls, catering trays, made-to-order rolls, appetizers, spring rolls, sashimi, nigiri, combos, venues and restaurants. Must purchase in multiples of 2 to receive discount. Discount applied on lower-priced item.",
-      "offerDetails": "Buy two sushi rolls, get the lower-priced roll half off.",
-      "reportedDates": "Every Friday",
-      "recurrenceLabel": "Every Friday",
-      "reportedStartsOn": "2026-10-07",
-      "reportedEndsOn": "2027-03-30",
-      "detailNotes": [
-        "Confirmed in the Lincoln Park weekly flyer."
-      ],
-      "membershipRequirement": "Amazon Prime membership required",
-      "locationDetails": "1550 N Kingsbury St, Chicago, IL 60642",
-      "savings": "50% off the lower-priced roll",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
-        "purchase": "required"
-      },
-      "newCustomer": false
-    },
-    {
       "id": "scraped-ecb15992f41149724fe2",
       "restaurant": "McDonald's",
       "title": "Free medium fries",
@@ -3615,6 +3522,229 @@
         "app": "required",
         "account": "required",
         "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-d84eeb27b03c422bf29a",
+      "restaurant": "Whole Foods Market",
+      "title": "$2 off a rotisserie chicken",
+      "subtitle": "Amazon Prime · In store",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "America/Chicago",
+      "requirements": [
+        "Amazon Prime membership required",
+        "In store only",
+        "While supplies last"
+      ],
+      "redemptionSteps": [
+        "Visit a listed Whole Foods Market on Tuesday.",
+        "Choose a Whole Foods Market rotisserie chicken.",
+        "Identify yourself as a Prime member at checkout to receive the discount."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.wholefoodsmarket.com/days-of-deals",
+      "lastCheckedAt": "2026-12-01T06:52:12.426548+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "$2 off Whole Foods Market Rotisserie Chicken. Every Tuesday. Valid 10/7/26 – 3/30/27 only on the specific day of the week stated for the applicable product unless otherwise stated. U.S. and in store only. Excludes Hawaii stores. Offer varies based on location and store type. While supplies last. Quantity limits apply. Quantities limited. No rain checks except where required by law. Must identify as a Prime member to receive Prime member discount. Whole Foods Market Rotisserie Chicken excludes half chickens, chicken meals, fried chicken, smoked whole chickens and pulled chicken. Availability varies by store.",
+      "offerDetails": "$2 off a rotisserie chicken.",
+      "reportedDates": "Every Tuesday",
+      "recurrenceLabel": "Every Tuesday",
+      "reportedStartsOn": "2026-10-07",
+      "reportedEndsOn": "2027-03-30",
+      "detailNotes": [
+        "Participating Chicago stores are listed under locations."
+      ],
+      "membershipRequirement": "Amazon Prime membership required",
+      "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",
+      "savings": "$2 off",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-c20debb89f4b3e73c8e9",
+      "restaurant": "Whole Foods Market",
+      "title": "Buy two sushi rolls, get the lower-priced roll half off",
+      "subtitle": "Amazon Prime · In store",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "America/Chicago",
+      "requirements": [
+        "Amazon Prime membership required",
+        "In store only",
+        "While supplies last",
+        "Buy packaged sushi rolls in multiples of two"
+      ],
+      "redemptionSteps": [
+        "Visit a listed Whole Foods Market on Friday.",
+        "Choose two eligible packaged sushi rolls.",
+        "Identify yourself as a Prime member at checkout to receive the discount."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.wholefoodsmarket.com/days-of-deals",
+      "lastCheckedAt": "2026-12-01T06:52:12.426548+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Buy 1, Get 1 50% Off Packaged Sushi Rolls. Every Friday. Valid 10/7/26 – 3/30/27 only on the specific day of the week stated for the applicable product unless otherwise stated. U.S. and in store only. Excludes Hawaii stores. Offer varies based on location and store type. While supplies last. Quantity limits apply. Quantities limited. No rain checks except where required by law. Must identify as a Prime member to receive Prime member discount. Packaged Sushi Rolls valid for prepackaged sushi only. Excludes salad rolls, catering trays, made-to-order rolls, appetizers, spring rolls, sashimi, nigiri, combos, venues and restaurants. Must purchase in multiples of 2 to receive discount. Discount applied on lower-priced item.",
+      "offerDetails": "Buy two sushi rolls, get the lower-priced roll half off.",
+      "reportedDates": "Every Friday",
+      "recurrenceLabel": "Every Friday",
+      "reportedStartsOn": "2026-10-07",
+      "reportedEndsOn": "2027-03-30",
+      "detailNotes": [
+        "Participating Chicago stores are listed under locations."
+      ],
+      "membershipRequirement": "Amazon Prime membership required",
+      "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",
+      "savings": "50% off the lower-priced roll",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-c082d398206fd344cf82",
+      "restaurant": "Whole Foods Market",
+      "title": "20% off fresh-cut pineapple",
+      "subtitle": "Amazon Prime · In store",
+      "category": "side",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "America/Chicago",
+      "requirements": [
+        "Amazon Prime membership required",
+        "In store only",
+        "While supplies last"
+      ],
+      "redemptionSteps": [
+        "Choose a package of cut pineapple chunks.",
+        "Identify yourself as a Prime member at checkout."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.wholefoodsmarket.com/promotion/9be834a9-0ba6-4a67-b739-948e493f075a?store-id=10252",
+      "lastCheckedAt": "2026-12-01T06:57:39.158363+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Get 20% off Whole Foods Market cut pineapple chunks, including the small size. Amazon Prime membership required for the Prime price. Scan your Prime in-store code at checkout. In store only, November 27 through December 1, 2026. The discount without Prime is 11%. While supplies last. No rain checks.",
+      "offerDetails": "Get 20% off Whole Foods Market cut pineapple chunks, including the small size.",
+      "eligibleItems": [
+        "Fresh-cut pineapple chunks"
+      ],
+      "reportedStartsOn": "2026-11-27",
+      "reportedEndsOn": "2026-12-01",
+      "detailNotes": [
+        "The discount without Prime is 11%.",
+        "No rain checks."
+      ],
+      "membershipRequirement": "Amazon Prime membership required",
+      "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",
+      "savings": "20% off",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-e416e9e93c7a6658de0f",
+      "restaurant": "Whole Foods Market",
+      "title": "Two Yerba Madre teas for $5",
+      "subtitle": "Amazon Prime · In store",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "America/Chicago",
+      "requirements": [
+        "Amazon Prime membership required",
+        "In store only",
+        "Buy two eligible 15.5 fl oz teas",
+        "While supplies last"
+      ],
+      "redemptionSteps": [
+        "Choose two eligible 15.5 fl oz Yerba Madre ready-to-drink teas.",
+        "Identify yourself as a Prime member at checkout."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.wholefoodsmarket.com/promotion/03e7356a-5293-421e-b8ba-80d30acd4a0d?store-id=10252",
+      "lastCheckedAt": "2026-12-01T06:57:36.722654+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Buy two eligible 15.5 fl oz Yerba Madre ready-to-drink teas for $5. Amazon Prime membership required for the Prime price. Scan your Prime in-store code at checkout. In store only, November 27 through December 1, 2026. The price without Prime is two for $5.56. While supplies last. No rain checks.",
+      "offerDetails": "Buy two eligible 15.5 fl oz Yerba Madre ready-to-drink teas for $5.",
+      "reportedStartsOn": "2026-11-27",
+      "reportedEndsOn": "2026-12-01",
+      "detailNotes": [
+        "The price without Prime is two for $5.56.",
+        "No rain checks."
+      ],
+      "membershipRequirement": "Amazon Prime membership required",
+      "locationDetails": "1550 N. Kingsbury Street, Chicago, IL 60642-2532; 3 W Chicago Ave Floors 1-2, Chicago, IL 60654; 1101 S Canal Street, Chicago, IL 60607-4901; 1 N Halsted St, Chicago, IL 60661-2176; 3201 N. Ashland Avenue, Chicago, IL 60657-2156; 6009 N Broadway St, Chicago, IL 60660-2500; 5118 S. Lake Park Avenue, Chicago, IL 60615-4115; 255 E Grand Avenue, Chicago, IL 60611-3315; 6020 N Cicero Ave, Chicago, IL 60646-4302; 3640 N Halsted St, Chicago, IL 60613-4316",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-6a44f5231bbc8008bf0a",
+      "restaurant": "Mr. G’s South Loop",
+      "title": "Free wings and fries with a $15 order",
+      "subtitle": "DoorDash · Restaurant link required",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "America/Chicago",
+      "requirements": [
+        "Use the restaurant’s DoorDash Storefront link",
+        "Spend $15 or more",
+        "One serving per qualifying order, while supplies last"
+      ],
+      "redemptionSteps": [
+        "Open the restaurant’s offer page and tap Order on DoorDash.",
+        "Choose delivery or pickup and place a qualifying $15 or more order. The kitchen adds the wings and fries automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://mrgsouthloop.com/doordash/",
+      "lastCheckedAt": "2026-12-01T07:02:51.570445+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Get two free whole wings and fries with a $15 or more order through the official Mr. G’s South Loop DoorDash Storefront. Start at the restaurant’s DoorDash button or its QR code. Order online for delivery or pickup. No coupon is required. The kitchen adds one serving per qualifying order while supplies last and chooses the wing flavor. Standard taxes and fees apply. Ordinary marketplace orders do not qualify. Limited time.",
+      "offerDetails": "Get two whole wings and fries free with a $15 or more order through the restaurant’s DoorDash link.",
+      "detailNotes": [
+        "The kitchen chooses the wing flavor. Standard taxes and fees apply."
+      ],
+      "locationDetails": "2537 S Wabash Ave, Chicago, IL 60616",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "required"
       },
       "newCustomer": false
     }
@@ -11595,6 +11725,94 @@
       "latitude": 41.885700767664,
       "longitude": -87.65176311854695,
       "checkedAt": "2026-11-30T02:30:52Z",
+      "match": "exact"
+    },
+    {
+      "address": "1 N Halsted St, Chicago, IL 60661",
+      "sourceAddress": "1 N Halsted St",
+      "latitude": 41.88218,
+      "longitude": -87.646976,
+      "checkedAt": "2026-12-01T06:57:26.515006+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "1101 S Canal Street, Chicago, IL 60607",
+      "sourceAddress": "1101 S Canal Street",
+      "latitude": 41.868632,
+      "longitude": -87.638531,
+      "checkedAt": "2026-12-01T06:57:24.033004+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "1550 N. Kingsbury Street, Chicago, IL 60642",
+      "sourceAddress": "1550 N. Kingsbury Street",
+      "latitude": 41.9087,
+      "longitude": -87.652641,
+      "checkedAt": "2026-12-01T06:52:15.112383+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "2537 S Wabash Ave, Chicago, IL 60616",
+      "sourceAddress": "2537 S Wabash Ave",
+      "latitude": 41.846593168607,
+      "longitude": -87.625273987755,
+      "checkedAt": "2026-12-01T07:02:51.570445+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "255 E Grand Avenue, Chicago, IL 60611",
+      "sourceAddress": "255 E Grand Avenue",
+      "latitude": 41.891243,
+      "longitude": -87.62064,
+      "checkedAt": "2026-12-01T06:59:58.973346+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "3 W Chicago Ave Floors 1-2, Chicago, IL 60654",
+      "sourceAddress": "3 W Chicago Ave Floors 1-2",
+      "latitude": 41.896599,
+      "longitude": -87.62827,
+      "checkedAt": "2026-12-01T06:52:21.866983+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "3201 N. Ashland Avenue, Chicago, IL 60657",
+      "sourceAddress": "3201 N. Ashland Avenue",
+      "latitude": 41.939998,
+      "longitude": -87.668204,
+      "checkedAt": "2026-12-01T06:57:21.545752+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "3640 N Halsted St, Chicago, IL 60613",
+      "sourceAddress": "3640 N Halsted St",
+      "latitude": 41.94861893863623,
+      "longitude": -87.6499503850937,
+      "checkedAt": "2026-12-01T07:01:09.439609+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "5118 S. Lake Park Avenue, Chicago, IL 60615",
+      "sourceAddress": "5118 S. Lake Park Avenue",
+      "latitude": 41.801936,
+      "longitude": -87.588009,
+      "checkedAt": "2026-12-01T06:59:56.468966+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "6009 N Broadway St, Chicago, IL 60660",
+      "sourceAddress": "6009 N Broadway St",
+      "latitude": 41.991164,
+      "longitude": -87.659813,
+      "checkedAt": "2026-12-01T06:59:53.964460+00:00",
+      "match": "exact"
+    },
+    {
+      "address": "6020 N Cicero Ave, Chicago, IL 60646",
+      "sourceAddress": "6020 N Cicero Ave",
+      "latitude": 41.990463,
+      "longitude": -87.748705,
+      "checkedAt": "2026-12-01T07:00:01.460507+00:00",
       "match": "exact"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:43:07.400668+00:00",
+  "generatedAt": "2026-12-01T16:37:44.421972+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -8878,51 +8878,6 @@
       "savings": {}
     },
     {
-      "id": "chicago-ramenrn",
-      "venue": "RAMEN-SAN River North",
-      "address": "59 W. HUBBARD ST",
-      "sourceURL": "https://www.ramensan.com/river-north-menus/",
-      "neighborhood": "River North",
-      "promotionName": "Lucky Hour",
-      "regularPrices": {
-        "$6 karaage chicken nuggets": 13.0,
-        "$6 chili crunch cucumbers": 8.0,
-        "$5 Asahi Cold Draft": 9.0
-      },
-      "city": "Chicago",
-      "timezone": "America/Chicago",
-      "status": "unconfirmed",
-      "checkedAt": "2026-12-01T00:19:48.838703+00:00",
-      "validUntil": "2026-12-08T00:19:48.838703+00:00",
-      "sourceText": "https://www.ramensan.com/river-north-menus/\nLucky Hour Monday through Friday from 3-6pm Food Fried Chicken Bun 4 fried chicken, spicy mustard, japanese bbq sauce and kewpie mayo on a steamed bun Karaage Chicken Nuggets 6 with a nod to japanese karaage, we take juicy, marinated chicken thighs and toss in a breading seasoned by our signature S+P. homemade lime kosho aioli served on the side Chili Crunch Cucumbers 6 Drink Asahi Cold Draft 5 imported japanese lager, poured through our hoshizaki blast-chiller, served ice cold in a frosted mug Cold Dry Sake 6 Penicillin #2 7 GF items can be made gluten free with slight modifications. Please advise the restaurant of any dietary restrictions and allergies when dining in or placing a carry out order. *Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness. | As a way to offset rising costs, we have added a 3.5% surcharge to all checks. You may request to have this taken off your check should you choose.\n59 W. HUBBARD ST CHICAGO IL, 60654\nhttps://www.lettuce.com/blog/happy-hour-deals-near-you/\nRamen-san – River North WHEN: Monday – Friday: 3:00 PM – 6:00 PM HAPPY HOUR DEAL: $5 Asahi Cold Draft beer, $6 Cold Dry Sake, $7 Penicillin #2, $4 Fried Chicken Bun , $5 Roasted Shishitos , and $6 Karaage Chicken Nuggets. View the Ramen-san – River North Lucky Hour Menu Make a Happy Hour reservation at Ramen-san – River North RPM Italian WHEN: Monday – Friday: 4:00 PM – 6:00 PM HAPPY HOUR DEAL: $5 beer, $8 cicchetti, signature cocktails and wine by the glass starting at $8. Available only in the bar area . View RPM Italian’s Happy Hour menu Make a Happy Hour reservation at RPM Italian RPM Seafood WHEN: Monday – Friday: 4:00 PM – 5:30 PM HAPPY HOUR DEAL: Select $10 cocktails and wines by the glass, select $5 beers and zero-proof drinks, signature bites such as Yellowfin Tuna Crispy Rice, Prime Steakburger , and more. Available only at the bar, first come, first served. View RPM Seafood’s Happy Hour menu RPM Steak WHEN: Monday – Friday: 4:00 PM – 5:30 PM HAPPY HOUR DEAL: Select $10 cocktails and wines by the glass and $5 beers and mini cocktails. Select bar snacks starting at $12, $25 Westholme Wagyu Cheesesteak , $38 RPM Steak Frites , and more. Available only in the bar area. View RPM Steak’s Happy Hour menu Make a Happy Hour reservation at RPM Steak Shaw’s Crab House – Chicago WHEN: Monday – Friday: 3:00 PM – 5:00 PM HAPPY HOUR DEAL: Half-priced select Oysters on the Half Shell , $5-10 select beers, wines, and cocktails, $11 Buffalo Shrimp, $15 Mini Lobster Rolls , and more. Available only in the Oyster Bar. View Shaw’s Crab House – Chicago Happy Hour menu Make a Happy Hour reservation at Shaw’s Crab House – Chicago Sushi-san – River North WHEN: Monday – Thursday: 4:00 PM – 6:00 PM, Friday – Sunday: 3:00 PM – 5:00 PM HAPPY HOUR DEAL: $6 Asahi cold drafts, $6 sake and wine, $10 cocktails and $6 snacks . View the Sushi-san – River North Happy Hour Menu Make a Happy Hour reservation at Sushi-san – River North Wildfire – Chicago WHEN: Monday – Friday: 5:00 PM – 6:00 PM HAPPY HOUR DEAL: $6 draught beers, $8 glasses of Wildfire Chardonnay and Cabernet Sauvignon, and $10 flatbreads. Available only in the Martini Lounge. View Wildfire – Chicago’s Happy Hour Menu Make a Happy Hour reservation at Wildfire – Chicago\n59 W. HUBBARD ST",
-      "days": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "foodOffers": [],
-      "drinkOffers": [
-        "Asahi Cold Draft beer · $5"
-      ],
-      "terms": [
-        "Monday–Friday 3–6 pm.",
-        "3.5% surcharge; may be removed on request.",
-        "Consuming raw or undercooked animal foods may increase your risk of foodborne illness."
-      ],
-      "budgetDrinks": [
-        {
-          "label": "Asahi Cold Draft beer · $5",
-          "price": 5.0,
-          "kind": "beer"
-        }
-      ],
-      "savings": {}
-    },
-    {
       "id": "chicago-ramenst",
       "venue": "RAMEN-SAN Deluxe Streeterville",
       "address": "165 E. Huron Street",
@@ -10993,8 +10948,8 @@
       "city": "Chicago",
       "timezone": "America/Chicago",
       "status": "unconfirmed",
-      "checkedAt": "2026-12-01T06:40:47.822286+00:00",
-      "validUntil": "2026-12-08T06:40:47.822286+00:00",
+      "checkedAt": "2026-12-01T16:35:58.115545+00:00",
+      "validUntil": "2026-12-08T16:35:58.115545+00:00",
       "sourceText": "https://www.androstaverna.com/happenings/\nHappy Hour\nMonday - Thursday\n4pm - 6pm\nSip, savor, and celebrate—happy hour at Andros Taverna means $8 cocktails that taste like a million bucks.\nAn exciting deal for martini lovers, receive a complimentary mini Olive Oil Martini with any order from our RAW seafood section.\nhttps://www.androstaverna.com/location/andros-taverna/\nHours & Location 2542 N Milwaukee Ave, Chicago, IL 60647, Chicago, IL 60647 (773) 365-1900 MON - FRIDAY : Lunch 11am-4pm MON - THURS : 4pm-10pm FRI : 4pm-11pm SAT - SUN : Brunch 10am-2pm SAT : 2pm-11pm SUN : 2pm-10pm\n2542 N Milwaukee Ave, Chicago, IL 60647",
       "days": [
         1,
@@ -11010,7 +10965,7 @@
       ],
       "terms": [
         "The $8 cocktails are offered Monday–Thursday, 4–6 p.m.",
-        "The separate complimentary mini Olive Oil Martini requires an order from the raw seafood section."
+        "During happy hour, a complimentary mini Olive Oil Martini comes with any order from the raw seafood section."
       ],
       "budgetDrinks": [
         {
@@ -11095,6 +11050,478 @@
         "The shishito peppers contain gluten and are vegan without the ranch dip."
       ],
       "budgetDrinks": [],
+      "savings": {}
+    },
+    {
+      "id": "chicago-grant-park-bistro-happy-hour",
+      "venue": "Grant Park Bistro",
+      "address": "800 South Michigan Ave Chicago, IL 60605",
+      "sourceURL": "https://www.grantparkbistro.com/happy-hour",
+      "neighborhood": "South Loop",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T07:02:01.214894+00:00",
+      "validUntil": "2026-12-08T07:02:01.214894+00:00",
+      "sourceText": "https://www.grantparkbistro.com/happy-hour\n— happy hour / Petit Plates — Sunday–Thursday, 4:00–6:00 p.m. Dine-in only. Please note it cannot be combined with other offers. We are unable to accept hotel vouchers for happy hour.\n$ 6 Corn & Cheddar Fritters cilantro-lime crema (veg) $ 6\n$ 8 Margarita tequila, orange liqueur, lime, salt $ 8\n$ 5 Miller Lite (Draft) light lager, 4.2% (Milwaukee, WI) $ 5\nPlease note that a 3% convenience fee will apply. We are only able to accept 2 credit cards per table. Menus and prices are subject to change without notice. For the courtesy of others, please refrain from the use of cell phones on the speaker setting *Consuming raw or under cooked meat, poultry, seafood, shellfish or eggs may increase risk of foodborne illness\n800 South Michigan Ave Chicago, IL 60605 312-753-3420\n800 South Michigan Ave Chicago, IL 60605",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "Corn & cheddar fritters · $6"
+      ],
+      "drinkOffers": [
+        "Margarita · $8",
+        "Miller Lite (draft) · $5"
+      ],
+      "terms": [
+        "Dine-in only. Cannot be combined with other offers. Hotel vouchers are not accepted for happy hour. A 3% convenience fee applies. Limit of two credit cards per table. The restaurant may change menu items or prices.",
+        "The restaurant asks guests to refrain from using speakerphone.",
+        "The restaurant warns that consuming raw or undercooked meat, poultry, seafood, shellfish or eggs may increase the risk of foodborne illness."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Margarita · $8",
+          "price": 8.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "Miller Lite (draft) · $5",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-all-together-now-tue-thu-happy-hour",
+      "venue": "All Together Now",
+      "address": "2119 W Chicago Ave, Chicago, IL 60622",
+      "sourceURL": "https://www.alltogethernow.fun/menu-chicago",
+      "neighborhood": "West Town",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:26.149103+00:00",
+      "validUntil": "2026-12-08T06:36:26.149103+00:00",
+      "sourceText": "https://www.alltogethernow.fun/menu-chicago\nHappy Hour\n3pm to 6pm Tuesday through Thursday + 2pm to 5pm on Sundays LIBATIONS $ 10 gl GLASSES O' WINE Two options. Always changing, always awesome. Ask us for the particulars. $ 10 gl BOTTLES O' WINE No corkage on 'em! $ 4 A CAN O' BEER Hopewell ‘Lil Buddy' Lager $ 4 SNACKS $ 12 CHEESE BOARD Two Tasty Cheeses, Jam, Honey, Mustard, Cornichons, Crostini {Add Cured Meat / +2.50} $ 12 $ 3 CASTELVETRANO OLIVES Lemon Powder, Aleppo Pepper $ 3 $ 5 CRUNCH PARTY Candied Nuts, Quicos, Crispy Favas, Aleppo Pepper, Rosemary $ 5\nAll Together Now 2119 W Chicago Ave, Chicago, IL 60622 773-661-1599\n2119 W Chicago Ave, Chicago, IL 60622",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "startTime": "15:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "Castelvetrano olives · $3"
+      ],
+      "drinkOffers": [
+        "Hopewell ‘Lil Buddy’ lager · $4"
+      ],
+      "terms": [
+        "The drink price is for one can of Hopewell Lil Buddy lager."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Hopewell ‘Lil Buddy’ lager · $4",
+          "price": 4.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-all-together-now-sunday-happy-hour",
+      "venue": "All Together Now",
+      "address": "2119 W Chicago Ave, Chicago, IL 60622",
+      "sourceURL": "https://www.alltogethernow.fun/menu-chicago",
+      "neighborhood": "West Town",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:26.149103+00:00",
+      "validUntil": "2026-12-08T06:36:26.149103+00:00",
+      "sourceText": "https://www.alltogethernow.fun/menu-chicago\nHappy Hour\n3pm to 6pm Tuesday through Thursday + 2pm to 5pm on Sundays LIBATIONS $ 10 gl GLASSES O' WINE Two options. Always changing, always awesome. Ask us for the particulars. $ 10 gl BOTTLES O' WINE No corkage on 'em! $ 4 A CAN O' BEER Hopewell ‘Lil Buddy' Lager $ 4 SNACKS $ 12 CHEESE BOARD Two Tasty Cheeses, Jam, Honey, Mustard, Cornichons, Crostini {Add Cured Meat / +2.50} $ 12 $ 3 CASTELVETRANO OLIVES Lemon Powder, Aleppo Pepper $ 3 $ 5 CRUNCH PARTY Candied Nuts, Quicos, Crispy Favas, Aleppo Pepper, Rosemary $ 5\nAll Together Now 2119 W Chicago Ave, Chicago, IL 60622 773-661-1599\n2119 W Chicago Ave, Chicago, IL 60622",
+      "days": [
+        7
+      ],
+      "startTime": "14:00",
+      "endTime": "17:00",
+      "foodOffers": [
+        "Castelvetrano olives · $3"
+      ],
+      "drinkOffers": [
+        "Hopewell ‘Lil Buddy’ lager · $4"
+      ],
+      "terms": [
+        "The drink price is for one can of Hopewell Lil Buddy lager."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Hopewell ‘Lil Buddy’ lager · $4",
+          "price": 4.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-sifr-river-north-happy-hour",
+      "venue": "Sifr",
+      "address": "660 N Orleans St, Chicago, IL 60654",
+      "sourceURL": "https://www.sifrchicago.com/happy-hour",
+      "neighborhood": "River North",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T07:02:07.872541+00:00",
+      "validUntil": "2026-12-08T07:02:07.872541+00:00",
+      "sourceText": "https://www.sifrchicago.com/happy-hour\nMonday-Friday 5-6PM. At the bar.\nHERB FALAFEL meyer lemon, yogurt tahini (gf). 6 HUMMUS & PITA zaatar, evoo (vegan). 6\nHOUSE BEER Hopewell “Going Places” IPA, Hopewell “Tank Beer” Lager, Hopewell 'Pils' Pilsner, Stella Artois N/A 5\n660 N ORLEANS St.\nHAPPY HOUR\nwe welcome children aged 4 and above only.\nNo-shows or cancellations less than 24 hours in advance will be subject to a fee.\n660 N Orleans St, Chicago, IL 60654",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "Herb falafel with Meyer lemon and yogurt tahini (GF) · $6"
+      ],
+      "drinkOffers": [
+        "House beer (Hopewell Going Places IPA, Tank Beer lager, Hopewell Pils pilsner or Stella Artois N/A) · $5"
+      ],
+      "terms": [
+        "At the bar only. Children must be at least 4 years old. Reservations incur a fee for no-shows or cancellation less than 24 hours ahead."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "House beer (Hopewell Going Places IPA, Tank Beer lager, Hopewell Pils pilsner or Stella Artois N/A) · $5",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-tao-asian-bistro-chicago-happy-hour",
+      "venue": "TAO Asian Bistro – Chicago",
+      "address": "632 N Dearborn St, Chicago, IL 60654",
+      "sourceURL": "https://taogroup.com/venues/tao-asian-bistro-chicago/menu/",
+      "neighborhood": "River North",
+      "promotionName": "Lucky Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:50.950431+00:00",
+      "validUntil": "2026-12-08T06:36:50.950431+00:00",
+      "sourceText": "https://taogroup.com/venues/tao-asian-bistro-chicago/menu/\nTuesdays - Thursdays & Sundays, 5pm - 8pm Lucky Hour Indulge in a curated menu of chef-driven bites & cocktails Learn More\nLucky Hour Sunday - Thursday 5pm - 8pm available at the bar and lounge signature cocktails 12 taotini, lychee martini, sin and tonic, tao old fashion wine 10 White, Red, Sparkling sake bombs 15 tiny tinis 15 (Choose Three) Lychee, Buddha Brew, Sake Tini, Dirty, TaoTini zero proof cocktails 10 zen mule, lotus colada beer & seltzer 6 Michelob, Bud Light, Sapporo White Claw Hard Seltzer zero proof 6 Heineken 0.0 NA, White Claw NA\nsignature cocktails 12 taotini, lychee martini, sin and tonic, tao old fashion\nChili Edamame 9 Chili Garlic Crisp\nhttps://taogroup.com/venues/tao-asian-bistro-chicago/\nTuesdays - Thursdays & Sundays, 5pm - 8pm Lucky Hour Indulge in a curated menu of chef-driven bites & cocktails Learn More\nSip & Snack Happy Hour\nAvailable Every Tuesday - Thursday from 5pm to 8pm\nRestaurant Closed Mondays Tuesday, Wednesday, Thursday & Sunday 5PM-10PM Friday – Saturday 5PM-11PM Endless Brunch: Every Sunday 10:30am-4pm Endless Sunday Dinner 4pm – 8:30pm Dress Code Please note, at TAO we encourage smart, casual–elegant attire. We do not allow shorts, baseball caps, athletic apparel, tank tops or flip flops.\nDress Code Please note, at TAO we encourage smart, casual–elegant attire. We do not allow shorts, baseball caps, athletic apparel, tank tops or flip flops.\n632 N Dearborn St Chicago, IL 60654 Get Directions Nightclub: 224.888.0387 Restaurant: 224.888.0388\n632 N Dearborn St, Chicago, IL 60654",
+      "days": [
+        2,
+        3,
+        4
+      ],
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "foodOffers": [
+        "Chili edamame · $9"
+      ],
+      "drinkOffers": [
+        "Signature cocktails · $12"
+      ],
+      "terms": [
+        "Bar and lounge only. Smart casual-elegant attire is encouraged. Shorts, baseball caps, athletic apparel, tank tops and flip-flops are not permitted."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Signature cocktails · $12",
+          "price": 12.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-surge-billiards-albany-park-happy-hour",
+      "venue": "Surge Billiards – Albany Park",
+      "address": "3241 W Montrose Ave, Chicago, IL 60618",
+      "neighborhood": "Albany Park",
+      "sourceURL": "https://surgebilliards.com/locations",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T07:02:01.162940+00:00",
+      "validUntil": "2026-12-08T07:02:01.162940+00:00",
+      "sourceText": "https://surgebilliards.com/locations\n3241 W Montrose Ave Chicago, IL 60618\nHappy Hour\nWeekdays, 4–7pm\n$10 house cocktails\n$6 drafts\n$5 bottled beers\nHours Mon Closed Tues - Thu 4pm - 1am Fri 4pm - 2am Sat 11am - 2am Sun 11am - 1am\n3241 W Montrose Ave, Chicago, IL 60618",
+      "days": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "$10 house cocktails",
+        "$6 drafts",
+        "$5 bottled beers"
+      ],
+      "terms": [
+        "Tuesday–Friday, 4–7 p.m. The Albany Park branch is closed Monday."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$10 house cocktails",
+          "price": 10.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "$6 drafts",
+          "price": 6.0,
+          "kind": "beer"
+        },
+        {
+          "label": "$5 bottled beers",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-surge-billiards-logan-square-happy-hour",
+      "venue": "Surge Billiards – Logan Square",
+      "address": "3716 W Fullerton Ave, Chicago, IL 60647",
+      "neighborhood": "Logan Square",
+      "sourceURL": "https://surgebilliards.com/locations",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T07:02:01.162940+00:00",
+      "validUntil": "2026-12-08T07:02:01.162940+00:00",
+      "sourceText": "https://surgebilliards.com/locations\n3716 W Fullerton Ave Chicago, IL 60647\nHappy Hour\nWeekdays, 4–7pm\n$10 house cocktails\n$6 drafts\n$5 bottled beers\nHours Mon - Thu 4pm - 1am Fri-Sat 4pm - 2am Sun 12pm - 1am\n3716 W Fullerton Ave, Chicago, IL 60647",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "$10 house cocktails",
+        "$6 drafts",
+        "$5 bottled beers"
+      ],
+      "terms": [
+        "Monday–Friday, 4–7 p.m."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$10 house cocktails",
+          "price": 10.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "$6 drafts",
+          "price": 6.0,
+          "kind": "beer"
+        },
+        {
+          "label": "$5 bottled beers",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-surge-billiards-west-town-happy-hour",
+      "venue": "Surge Billiards – West Town",
+      "address": "1734 W Chicago Ave, Chicago, IL 60622",
+      "neighborhood": "West Town",
+      "sourceURL": "https://surgebilliards.com/locations",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T07:02:01.162940+00:00",
+      "validUntil": "2026-12-08T07:02:01.162940+00:00",
+      "sourceText": "https://surgebilliards.com/locations\n1734 W. Chicago Ave. Chicago, IL 60622\nHappy Hour\nWeekdays, 4–7pm\n$10 house cocktails\n$6 drafts\n$5 bottled beers\nHours Mon - Thu 9am - 1am Fri 9am - 2am Sat 6am - 2am Sun 6am - 1am\n1734 W Chicago Ave, Chicago, IL 60622",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "$10 house cocktails",
+        "$6 drafts",
+        "$5 bottled beers"
+      ],
+      "terms": [
+        "Monday–Friday, 4–7 p.m."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "$10 house cocktails",
+          "price": 10.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "$6 drafts",
+          "price": 6.0,
+          "kind": "beer"
+        },
+        {
+          "label": "$5 bottled beers",
+          "price": 5.0,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-rebel-and-rye-friday-happy-hour",
+      "venue": "Rebel & Rye",
+      "address": "726 W Grand Ave, Chicago, IL 60654",
+      "neighborhood": "River West",
+      "sourceURL": "https://rebelandrye.com/friday-happy-hour-50-off/",
+      "promotionName": "Friday Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:49.081059+00:00",
+      "validUntil": "2026-12-08T06:36:49.081059+00:00",
+      "sourceText": "https://rebelandrye.com/friday-happy-hour-50-off/\nWhy wait for the weekend when you can start it with a bang—and half-price booze? Rebel & Rye’s Friday Happy Hour runs from 3 to 7 PM and takes 50% off beer, select call drinks, wine, and signature cocktails. Whether you’re toasting the end of the workweek or just feeling a little rebellious in River West, our rustic whiskey bar is the perfect place to get a head start on the fun. Whiskey wisdom says: don’t be late.\nhttps://rebelandrye.com/\n726 W Grand Ave Chicago, IL 60654 | (312) 766-4146 | rebelandrye@lastcalltaverngroup.com\nMonday – Thursday: 4pm – 2am Friday: 1pm – 2am Saturday: 11am – 3am Sunday: 11am-2am\n726 W Grand Ave, Chicago, IL 60654",
+      "days": [
+        5
+      ],
+      "startTime": "15:00",
+      "endTime": "19:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "50% off beer, select call drinks, wine, and signature cocktails"
+      ],
+      "terms": [
+        "Friday, 3–7 p.m. Only select call drinks qualify for the discount."
+      ],
+      "budgetDrinks": [],
+      "savings": {
+        "50% off beer, select call drinks, wine, and signature cocktails": "Half off the regular price"
+      }
+    },
+    {
+      "id": "chicago-bar-siena-west-loop-happy-hour",
+      "venue": "Bar Siena – West Loop",
+      "address": "832 W Randolph St, Chicago, IL 60607",
+      "neighborhood": "West Loop",
+      "sourceURL": "https://www.barsienawestloop.com/menus/",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:39.248751+00:00",
+      "validUntil": "2026-12-08T06:36:39.248751+00:00",
+      "sourceText": "https://www.barsienawestloop.com/menus/\n832 West Randolph Street, Chicago, IL 60607\nAn 18% service charge is added to parties of 6 or more A 3.95% surcharge is added to all checks to offset rising costs. This is added in lieu of menu price increases and can be removed upon request\nHappy Hour monday - friday • 3:30 - 5:30pm Download PDF Cocktails $9 Classic Martini vodka or gin Espresso Martini vanilla vodka, kahlua, espresso Old Fashioned bourbon, demerara, bitters Sicilian Lemon Drop Martini vodka, house-made limoncello Siena Smash (Non-Alcoholic) cherry lavender, lemon, luxardo cherries Wine $10 Red Montepulciano d’ Abruzzo, Masciarelli, Abruzzo, Ita White Cortese, La Scolca, Gavi, Ita Rosé Sangiovese, Barnard Griffin, Columbia Valley, Wa Antipasti Arancini scamorza cheese, arrabbiata, fried prosciutto Priced Per Piece $ 3 BOLOGNESE FRIES french fries, beef & pork bolognese, calabrian chili, smoked mozzarella, parmesan $ 11 Housemade Sliders $4 Each BAR SIENA BURGER sharp american cheese, pickles, charred red onion, dijonnaise CHICKEN PARMESAN pomodoro, smoked mozzarella WAGYU MEATBALL ricotta, pomodoro sauce Pizza Bufala Margherita mozzarella, tomato sauce $ 12 Burnt Pepperoni tomato sauce, mozzarella $ 12\n832 W Randolph St, Chicago, IL 60607",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "15:30",
+      "endTime": "17:30",
+      "foodOffers": [
+        "Bar Siena Burger slider · $4 each"
+      ],
+      "drinkOffers": [
+        "Classic Martini · $9",
+        "Old Fashioned · $9"
+      ],
+      "terms": [
+        "A 3.95% surcharge is added to all checks and may be removed on request. An 18% service charge applies to parties of six or more."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Classic Martini · $9",
+          "price": 9.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "Old Fashioned · $9",
+          "price": 9.0,
+          "kind": "cocktail"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-kinzie-chophouse-happy-hour",
+      "venue": "Kinzie Chophouse",
+      "address": "400 N Wells St, Chicago, IL 60654",
+      "neighborhood": "River North",
+      "sourceURL": "https://kinziechophouse.com/menus/",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T06:36:45.049000+00:00",
+      "validUntil": "2026-12-08T06:36:45.049000+00:00",
+      "sourceText": "https://kinziechophouse.com/menus/\nMonday-Friday 2pm-6pm\n$6 BEERS $10 MARTINIS $10 SELECT WINES BY THE GLASS BITES\nPARMESAN FRIES $7\nFRIED CAMEMBERT $7\n400 N Wells St. Chicago, IL 60654\nhttps://kinziechophouse.com/reservations/\nBook your table for lunch, happy hour, or dinner in our dining room, bar-lounge, or patio (weather dependent).\nHappy Hour: Monday–Friday, 2–6pm (bar-lounge and patio)\n400 N Wells St. Chicago, IL 60654\n400 N Wells St, Chicago, IL 60654",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "14:00",
+      "endTime": "18:00",
+      "foodOffers": [
+        "Parmesan fries · $7",
+        "Fried Camembert · $7"
+      ],
+      "drinkOffers": [
+        "Martinis · $10",
+        "Beers · $6"
+      ],
+      "terms": [
+        "Available in the bar-lounge and on the patio, weather permitting."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Martinis · $10",
+          "price": 10.0,
+          "kind": "cocktail"
+        },
+        {
+          "label": "Beers · $6",
+          "price": 6.0,
+          "kind": "beer"
+        }
+      ],
       "savings": {}
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:40:04.919989+00:00",
+  "generatedAt": "2026-12-02T06:31:32.857422+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -11519,6 +11519,84 @@
           "label": "Beers · $6",
           "price": 6.0,
           "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-bacchanalia-four-day-bar-happy-hour",
+      "venue": "Bacchanalia",
+      "address": "2413 S Oakley Ave, Chicago, IL 60608",
+      "neighborhood": "Heart of Chicago",
+      "sourceURL": "https://bacchanaliainchicago.com/food-menu?menu_id=3889",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T16:35:58.220812+00:00",
+      "validUntil": "2026-12-08T16:35:58.220812+00:00",
+      "sourceText": "https://bacchanaliainchicago.com/food-menu?menu_id=3889\nMonday - Friday 4- 6 pm at the bar\nSips You Call It Martinis $10.00 Mixed Drinks $7.00 Domestic Beer $3.50 Premium Beer $4.50 House Wine $6.00\nhttps://bacchanaliainchicago.com/\nLocation Bacchanalia Restaurant 2413 S Oakley Ave Chicago, IL 60608 Get Directions\nHours Mon 4:00 PM - 9:00 PM Tue Closed Wed, Thu 4:00 PM - 9:00 PM Fri, Sat 3:30 PM - 10:00 PM Sun 2:30 PM - 8:30 PM\nhttps://bacchanaliainchicago.com/specials\nWednesday Happy Hour 04:00 PM - 06:00 PM Weeknight Special 04:00 PM - 08:30 PM\nThursday Happy Hour 04:00 PM - 06:00 PM Weeknight Special 04:00 PM - 08:30 PM\nFriday Happy Hour 04:00 PM - 06:00 PM\nMonday Happy Hour 04:00 PM - 06:00 PM Weeknight Special 04:00 PM - 08:30 PM\n2413 S Oakley Ave, Chicago, IL 60608",
+      "days": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "foodOffers": [],
+      "drinkOffers": [
+        "Domestic Beer · $3.50"
+      ],
+      "terms": [
+        "At the bar. Monday, Wednesday, Thursday and Friday. Closed Tuesday."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Domestic Beer · $3.50",
+          "price": 3.5,
+          "kind": "beer"
+        }
+      ],
+      "savings": {}
+    },
+    {
+      "id": "chicago-cruz-blanca-west-loop-happy-hour",
+      "venue": "Cruz Blanca Brewery & Taquería",
+      "address": "904 WEST RANDOLPH ST CHICAGO",
+      "neighborhood": "West Loop",
+      "sourceURL": "https://cruzblancachi.com/brewpub/food-drink-menus/",
+      "promotionName": "Happy Hour",
+      "city": "Chicago",
+      "timezone": "America/Chicago",
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-01T16:41:23.678474+00:00",
+      "validUntil": "2026-12-08T16:41:23.678474+00:00",
+      "sourceText": "https://cruzblancachi.com/brewpub/food-drink-menus/\nHappy Hour\nhttps://cruzblancachi.com/\nMENUS\nFood & Drink Menus\nFood & Drink Menus\n904 WEST RANDOLPH ST CHICAGO ( MAP )\nMENUS\nhttps://cruzblancachi.com/pdfs/happy-hour/\n* * BREWERY + MEXICAN KI TCHEN H APPY HOUR Mon-Fri 3pm-5pm MEXICO CALLING | LAGER ESPECIAL 4.7% | Glass 5 | Pitcher 20 CHELAGAVE HANDSHAKE | LIME+SEA SALT CHELADA + AGAVE SHOT | 10 BREWER’S DRAFT | chose any half pour | 3 MARGARITA | Tequila or Mezcal grand marnier, agave, lime Single 10 | Pitcher 40 OAXACAN OLD FASHIONED | Del Maguey Puebla mezcal, Ancho Reyes, agave, chocolate bitters | 12 AGAVE SHOT | rotating agave | 8 CHILLED OYSTERS | house michelada sauce | 2 CARNITAS TACO | Slow cooked pork, onion, cilantro, salsa, lime | 3 FRENCH FRIES | sea salt, chipotle aioli | 5 BURGER | grilled patties, caramelized onions, Swiss cheese, salsa macha aioli, brioche bun | 10 CRUZ NACHOS | queso Chihuahua, black beans, queso añejo, crema, onions, warm tomatillo salsa | 10 COMIDA CHELA + AGAVE * These items are cooked to order. Consuming raw or undercooked meats, shellfish, seafood, poultry, or eggs may increase your risk of foodborne illness. Please advise your server of any dietary restrictions or food allergies. Not all ingredients are listed. CRUZBLANCACHI.COM | @CRUZBLANCACHI\n904 WEST RANDOLPH ST CHICAGO",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "foodOffers": [
+        "French fries, sea salt and chipotle aioli · $5"
+      ],
+      "drinkOffers": [
+        "Single Margarita, tequila or mezcal, Grand Marnier, agave, lime · $10"
+      ],
+      "terms": [
+        "Monday–Friday 3–5 p.m. The margarita price is for a single serving. Advise the server of dietary restrictions or food allergies; not all ingredients are listed.",
+        "The menu warns that consuming raw or undercooked meat, shellfish, seafood, poultry or eggs can increase the risk of foodborne illness."
+      ],
+      "budgetDrinks": [
+        {
+          "label": "Single Margarita, tequila or mezcal, Grand Marnier, agave, lime · $10",
+          "price": 10.0,
+          "kind": "cocktail"
         }
       ],
       "savings": {}

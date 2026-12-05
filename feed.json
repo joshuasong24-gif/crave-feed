@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:43:54.790223+00:00",
+  "generatedAt": "2026-12-05T22:29:08.581496+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -27,7 +27,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.602857+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.020266+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Royal Perks members can get a $3.99 Whopper every Wednesday online or through the BK app.",
@@ -66,7 +66,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.603918+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.021774+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get BOGO 50% off large pizzas every Tuesday at Chuck E. Cheese. Offer is for dine-in and carryout orders. Just be sure to mention \"Topping Tuesday\" to get this deal.",
@@ -152,7 +152,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.623753+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.050239+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every day from 2 - 5 p.m., you can enjoy BOGO cookies, regular tots, and chips at Quiznos when you use the promo code SHBOGO at checkout.",
@@ -235,7 +235,7 @@
       "requiresApp": true,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.614345+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.036579+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Score a free 6-piece Nuggs at Wendy's every Wednesday when you make an in-app purchase of $5 or more.",
@@ -249,52 +249,6 @@
         "app": "required",
         "account": "unknown",
         "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-71a64eda77db828ee2cb",
-      "restaurant": "Wendy's",
-      "title": "50% off a Dave's Single",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Available online or in the app.",
-        "Rewards membership required",
-        "With purchase when you enter promo code foxbignoon online or in app",
-        "Offer valid once per week."
-      ],
-      "redemptionSteps": [
-        "Through Dec. 4: Rewards members can get 50% off a Dave's Single with purchase when you enter promo code FOXBIGNOON online or in app.",
-        "Source instructions: Through Dec. 4: Rewards members can get 50% off a Dave's Single with purchase when you enter promo code FOXBIGNOON online or in app. Offer valid once per week.",
-        "Use your rewards membership to access this offer.",
-        "Available online or in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
-        "Use promo code FOXBIGNOON as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-03T17:25:47.749474+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Through Dec. 4: Rewards members can get 50% off a Dave's Single with purchase when you enter promo code FOXBIGNOON online or in app. Offer valid once per week.",
-      "offerDetails": "50% off a Dave's Single.",
-      "reportedDates": "Through Dec. 4",
-      "membershipRequirement": "Rewards membership required",
-      "reportedEndsOn": "2026-12-04",
-      "code": "FOXBIGNOON",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
-        "purchase": "required"
       },
       "newCustomer": false
     },
@@ -2715,7 +2669,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.605252+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.023647+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Monday, get a Build Your Own Smoke Stack for $8.85 when you order online or in the Dickey's Barbecue Pit app. Find the offer under the Deals section; limit one per person per transaction.",
@@ -2756,7 +2710,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.491649+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.860343+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Wednesday, you can get 10 bone-in classic wings for $10 at Dickey's Barbecue Pit when you order online or in app. Offer valid while supplies last.",
@@ -2800,7 +2754,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.620857+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:15.046062+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "From 2 - 5 p.m. daily, My Rewards members can get 25% off up to four select sips, shakes, and sides at Hardee's when you order in the app or online at order.hardees.com. Eligible items include any size fountain drinks, Hand-Crafted Lemonades, Hand-Scooped Ice Cream Shakes, fries, and Apple Turnovers. Limit one redemption per registered user per day.",
@@ -3175,45 +3129,6 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-204601597a77e8caf367",
-      "restaurant": "Jimmy John's",
-      "title": "Free Holiday Magic Cookie",
-      "subtitle": "",
-      "category": "dessert",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Available online or in the app.",
-        "With any $5 or more purchase made in the Jimmy John's app or online"
-      ],
-      "redemptionSteps": [
-        "Source instructions: Jimmy John's Guests at Jimmy John's on December 4th can enjoy a free Holiday Magic Cookie with any $5 or more purchase made in the Jimmy John's app or online..",
-        "Available online or in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.freestufffinder.com/national-cookie-day/",
-      "lastCheckedAt": "2026-10-23T18:33:39.479708+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Jimmy John's Guests at Jimmy John's on December 4th can enjoy a free Holiday Magic Cookie with any $5 or more purchase made in the Jimmy John's app or online..",
-      "offerDetails": "Free Holiday Magic Cookie.",
-      "reportedDates": "December 4th",
-      "reportedStartsOn": "2026-12-04",
-      "reportedEndsOn": "2026-12-04",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "unknown",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
       "id": "scraped-b4cc03c74698f1c85fb2",
       "restaurant": "Long John Silver's",
       "title": "$12.99 Two meals",
@@ -3256,52 +3171,9 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-da258be3ceff9c5570c7",
-      "restaurant": "Taco Bell",
-      "title": "$1 Chalupa Supreme",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — access this offer in the app.",
-        "Only for Taco Bell Rewards members",
-        "With an in-app purchase of $15 or more at Taco Bell through Dec",
-        "While supplies last",
-        "Offer valid once per member, while supplies last."
-      ],
-      "redemptionSteps": [
-        "Source instructions: Taco Bell Rewards members can get a Chalupa Supreme for $1 with an in-app purchase of $15 or more at Taco Bell through Dec. 4. Offer valid once per member, while supplies last.",
-        "Use your Taco Bell Rewards membership to access this offer.",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": true,
-      "requiresRewards": true,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-11-19T22:45:00.821943+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Taco Bell Rewards members can get a Chalupa Supreme for $1 with an in-app purchase of $15 or more at Taco Bell through Dec. 4. Offer valid once per member, while supplies last.",
-      "offerDetails": "$1 Chalupa Supreme.",
-      "reportedDates": "through Dec. 4",
-      "membershipRequirement": "Only for Taco Bell Rewards members",
-      "reportedEndsOn": "2026-12-04",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "required",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
       "id": "scraped-03c131752d423003f6dd",
       "restaurant": "Miller's Ale House",
-      "title": "$11.99 12-piece wings",
+      "title": "$11.99 12 pc. wings",
       "subtitle": "",
       "category": "meal",
       "tier": "unrated",
@@ -3312,8 +3184,8 @@
         "When you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app"
       ],
       "redemptionSteps": [
-        "Get 12-piece wings for $11.99 or 24pc wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
-        "Source instructions: Get 12-piece wings for $11.99 or 24pc wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
+        "Get 12 pc. wings for $11.99 or 24 pc. wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
+        "Source instructions: Get 12 pc. wings for $11.99 or 24 pc. wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
         "Available online or in the app.",
         "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
         "Use promo code WINGWED as directed in the source terms.",
@@ -3323,11 +3195,11 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.532502+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.919589+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Get 12-piece wings for $11.99 or 24pc wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
-      "offerDetails": "$11.99 12-piece wings.",
+      "fullTerms": "Get 12 pc. wings for $11.99 or 24 pc. wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
+      "offerDetails": "$11.99 12 pc. wings.",
       "recurrenceLabel": "Every Wednesday",
       "code": "WINGWED",
       "redemptionReady": true,
@@ -3415,7 +3287,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.551231+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.946116+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Dec. 31, Potbelly Perks members can get 50% off shakes (includes the returning Eggnog Shake) with a $5+ purchase. Offer valid weekdays after 3 p.m. and all day on weekends. Apply your perk at checkout. Limit one shake per transaction.",
@@ -3509,7 +3381,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.529280+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.915001+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "McDonald's is offering rewards members free medium fries with a $1 minimum in-app purchase (excludes delivery). Offer valid once per week through Dec. 31.",
@@ -3658,47 +3530,6 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-80fe38232cd964bd9e24",
-      "restaurant": "Dairy Queen",
-      "title": "Food & drink specials",
-      "subtitle": "",
-      "category": "drink",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — access this offer in the app."
-      ],
-      "redemptionSteps": [
-        "Source instructions: Dec. 2 - 4: Get $3 off a $10 order in the DQ app.",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": true,
-      "requiresRewards": false,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-02T13:16:33.577784+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Dec. 2 - 4: Get $3 off a $10 order in the DQ app.",
-      "offerDetails": "Food & drink specials.",
-      "reportedDates": "Dec. 2–4",
-      "reportedStartsOn": "2026-12-02",
-      "reportedEndsOn": "2026-12-04",
-      "detailNotes": [
-        "Dec. 2 - 4: Get $3 off a $10 order in the DQ app."
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "unknown",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
       "id": "scraped-1bf5af92c358a663f656",
       "restaurant": "Domino's",
       "title": "50% off all menu-priced pizzas",
@@ -3721,7 +3552,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.492266+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.861209+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get 50% off all menu-priced pizzas at Domino's, including the new Sweet Heat Smokehouse Specialty Pizza. Offer valid online or in app through Dec. 9.",
@@ -3765,7 +3596,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.532659+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.919830+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Dec. 6, MOD Rewards members can get 20% off one regular-size pizza or salad per day at MOD Pizza. Redeem in store, online, or in app.",
@@ -3811,7 +3642,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.587274+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.998057+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Dec. 9: BOGO free on any Slider (in restaurant).",
@@ -3857,7 +3688,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.587353+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.998186+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Dec. 16: Free small side (in restaurant).",
@@ -3903,7 +3734,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.587428+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.998325+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Dec. 23: 20% off an order in app.",
@@ -3950,7 +3781,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.520643+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.903026+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "JS Rewards members can get a $9.99 Market Plate at Just Salad. Each plate includes Lundberg Basmati Rice, sides, and a protein. Offer valid in-store, online, and in app, limited to one per person through Dec. 31.",
@@ -3998,7 +3829,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-04T22:42:01.491466+00:00",
+      "lastCheckedAt": "2026-12-05T22:27:14.860068+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Dec. 15, Dickey's Barbecue Pit is offering 10% off orders of $100 or more with promo code CATER85. Offer valid in-store, online, or in app.",
@@ -4018,53 +3849,89 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-71e5fb6fc969e54f4eed",
-      "restaurant": "Jimmy John's",
-      "title": "Free COOKIE",
+      "id": "scraped-3fa4bdc3c94c67eee18d",
+      "restaurant": "Dunkin'",
+      "title": "Free drinks",
       "subtitle": "",
-      "category": "dessert",
+      "category": "drink",
       "tier": "unrated",
       "status": "unconfirmed",
       "timezone": "UTC",
       "requirements": [
-        "Available online or in the app.",
-        "With a FREE cookie when you purchase ANY sandwich @jimmyjohns! Triple Chip Cookie made with Ghirardelli Griswold Family Chaos Cookie HOW TO CLAIM: ▪️ Log in to your",
-        "Rewards membership required"
+        "Available in the app or in store.",
+        "With any purchase, in-store or in the dunkin' app"
       ],
       "redemptionSteps": [
-        "Triple Chip Cookie made with Ghirardelli Griswold Family Chaos Cookie HOW TO CLAIM: ▪️ Log in to your JJ Rewards account ▪️ Order any sandwich through the app or website ▪️ Enter code FREECOOKIE at checkout Valid December 4th only!",
-        "Source instructions: Comment COOKIE for the link! FREE COOKIE AT JIMMY JOHN'S TOMORROW! Celebrate National Cookie Day on Friday, December 4th, with a FREE cookie when you purchase ANY sandwich @jimmyjohns! Triple Chip Cookie made with Ghirardelli Griswold Family Chaos Cookie HOW TO CLAIM: ▪️ Log in to your JJ Rewards account ▪️ Order any sandwich through the app or website ▪️ Enter code FREECOOKIE at checkout Valid December 4th only! Tag a cookie lover who needs to know about this deal! Images belong to their respective brands. Not sponsored by or affiliated with Jimmy John's. The chaos cookie looks fun, but nothing is better than Ghirardelli chocolate",
-        "Use your rewards membership to access this offer.",
-        "Available online or in the app.",
+        "Source instructions: Free Dunkin' lattes this Monday, Dec 14! From 2–6pm you can grab a free medium Peppermint Mocha or Toasted White Chocolate Signature Latte with any purchase, in-store or in the Dunkin' app. Found this one on the new MenuDeals feature on @menufit.app It shows you the deals at every restaurant so you never miss a freebie",
+        "Available in the app or in store.",
         "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Use promo code FREECOOKIE as directed in the source terms.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://www.instagram.com/p/DgiGaeZKz4i/",
+      "lastCheckedAt": "2026-12-05T14:00:02.556000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Free Dunkin' lattes this Monday, Dec 14! From 2–6pm you can grab a free medium Peppermint Mocha or Toasted White Chocolate Signature Latte with any purchase, in-store or in the Dunkin' app. Found this one on the new MenuDeals feature on @menufit.app It shows you the deals at every restaurant so you never miss a freebie",
+      "offerDetails": "Free drinks.",
+      "reportedDates": "Dec 14",
+      "timeWindow": "2–6 PM",
+      "reportedStartsOn": "2026-12-14",
+      "reportedEndsOn": "2026-12-14",
+      "detailNotes": [
+        "Free Dunkin' lattes this Monday, Dec 14!",
+        "Found this one on the new MenuDeals feature on @menufit.app It shows you the deals at every restaurant so you never miss a freebie"
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-5bf3a541d1d07e7acf9a",
+      "restaurant": "Dunkin'",
+      "title": "Free medium Signature Latte",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available in the app or in store.",
+        "With a qualifying purchase when you order in-store or through the Dunkin' app"
+      ],
+      "redemptionSteps": [
+        "Source instructions: e December 14th — From 2-6 PM local time, grab a FREE medium Signature Latte with a qualifying purchase when you order in-store or through the Dunkin' app. VA",
+        "Available in the app or in store.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
         "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
       ],
       "purchaseRequired": false,
       "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://www.instagram.com/p/Dgghk9GJ6kC/",
-      "lastCheckedAt": "2026-12-04T14:00:16.241000+00:00",
+      "requiresRewards": false,
+      "sourceURL": "https://www.instagram.com/p/DgiGaeZKz4i/",
+      "lastCheckedAt": "2026-12-05T14:00:02.556000+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Comment COOKIE for the link! FREE COOKIE AT JIMMY JOHN'S TOMORROW! Celebrate National Cookie Day on Friday, December 4th, with a FREE cookie when you purchase ANY sandwich @jimmyjohns! Triple Chip Cookie made with Ghirardelli Griswold Family Chaos Cookie HOW TO CLAIM: ▪️ Log in to your JJ Rewards account ▪️ Order any sandwich through the app or website ▪️ Enter code FREECOOKIE at checkout Valid December 4th only! Tag a cookie lover who needs to know about this deal! Images belong to their respective brands. Not sponsored by or affiliated with Jimmy John's. The chaos cookie looks fun, but nothing is better than Ghirardelli chocolate",
-      "offerDetails": "Free COOKIE.",
-      "reportedDates": "December 4th",
-      "reportedStartsOn": "2026-12-04",
-      "reportedEndsOn": "2026-12-04",
+      "fullTerms": "e December 14th — From 2-6 PM local time, grab a FREE medium Signature Latte with a qualifying purchase when you order in-store or through the Dunkin' app. VA",
+      "offerDetails": "Free medium Signature Latte.",
+      "reportedDates": "December 14th",
+      "timeWindow": "2–6 PM",
+      "reportedStartsOn": "2026-12-14",
+      "reportedEndsOn": "2026-12-14",
       "detailNotes": [
-        "Comment COOKIE for the link!",
-        "FREE COOKIE AT JIMMY JOHN'S TOMORROW!",
-        "Tag a cookie lover who needs to know about this deal!",
-        "Images belong to their respective brands.",
-        "Not sponsored by or affiliated with Jimmy John's.",
-        "The chaos cookie looks fun, but nothing is better than Ghirardelli chocolate"
+        "VA"
       ],
-      "code": "FREECOOKIE",
       "redemptionReady": true,
       "requirementStates": {
         "app": "unknown",
-        "account": "required",
+        "account": "unknown",
         "purchase": "unknown"
       },
       "newCustomer": false
@@ -6430,58 +6297,6 @@
       "savings": {}
     },
     {
-      "id": "chicago-macellomenu",
-      "venue": "Macello Cucina Di Puglia",
-      "address": "1235 W Lake St Chicago, IL 60607",
-      "sourceURL": "https://macellochicago.com/food-menu",
-      "neighborhood": "West Loop",
-      "regularPrices": {
-        "Fried calamari · $9.50": 21.0,
-        "Stuffed mussels · $8.50": 22.0,
-        "Cerignola olives · $5.50": 12.0
-      },
-      "city": "Chicago",
-      "timezone": "America/Chicago",
-      "status": "unconfirmed",
-      "checkedAt": "2026-11-30T05:40:16.781990+00:00",
-      "validUntil": "2026-12-05T00:00:00+00:00",
-      "sourceText": "https://macellochicago.com/food-menu\nCocktails Old Fashioned $6.50 Margarita $6.50 Manhattan $6.50 Espresso Martini $8.00 Vodka Martini $6.00 Aperol Spritz $7.00 Negroni $6.50 Wine Coast Ridge Cab Gls $7.00 Coast Ridge Cab Bottle $25.00 Brugnano Grillo Bottle $25.00 Brugnano Grillo Gls $7.00 Proseco Bottle $22.00 Proseco Gls $6.00 Veneto Rosso Gls $7.00 Veneto Rosso Bottle $25.00 Vinho Verde Gls $6.00 Vinho Verde Bottle $22.00 Beer & Seltzer Peroni $4.50 High Noon $4.00 Heineken $4.50 Semedorato DoppelBock $5.00 Assagini/Hot Appetizers Fried Calamari $9.50 Stuffed Calamari $9.00 Stuffed Mussels $8.50 Stuffed Eggplant $8.00 Speck& Mozzarella $8.00 Stuffed Artichoke $9.00 Barese Sausage $10.50 Prosciutto Melone $12.00 Grigliata di Vegetali $6.00 Vegetali Sotto' Olio $6.00 Cerignola Olives $5.50 Pizza Margherita $10.50 Macello $12.00 Pugliese $11.50 Americana $11.50 Barese $11.50 Bianca $11.00 Molese $11.50 Vegetariana $10.00 Panzerotto $8.50\nhttps://macellochicago.com/specials\nTuesday December 1st\nHappy Hour! 1/2 Price Appetizers |Pizzas| wine| Cocktails and Beer 03:00 PM - 06:00 PM\nWednesday December 2nd\nHappy Hour! 1/2 Price Appetizers| Pizzas| Wine| Cocktails and Beer 03:00 PM - 06:00 PM\nThursday December 3rd\nHappy Hour! 1/2 Price Appetizers| Pizzas| wine| Cocktails and Beer 03:00 PM - 06:00 PM\nFriday December 4th\nHappy Hour! 1/2 Price Appetizers| Pizzas| Wine| Cocktails and Beer 03:00 PM - 06:00 PM\nhttps://macellochicago.com/\nLocation Macello Cucina Di Puglia 1235 W Lake St Chicago, IL 60607 Get Directions Hours Tue, Wed, Thur 3:00 PM - 10:00 PM Fri, Sat 3:00 PM - 11:00 PM Sun 3:00 PM - 8:00 PM Find us on... Facebook page Instagram page Google page Contact us Call us at (877)-861-8237 Write us at info@macellochicago.com\n1235 W Lake St Chicago, IL 60607",
-      "days": [
-        2,
-        3,
-        4,
-        5
-      ],
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "foodOffers": [
-        "Fried Calamari $9.50",
-        "Stuffed Artichoke $9.00",
-        "Cerignola Olives $5.50"
-      ],
-      "drinkOffers": [
-        "Old Fashioned $6.50",
-        "Espresso Martini $8.00",
-        "Peroni $4.50"
-      ],
-      "terms": [
-        "December 1–4, 3–6 PM, as posted on the branch specials calendar at https://macellochicago.com/specials. Prices shown are from the Happy Hour menu."
-      ],
-      "budgetDrinks": [
-        {
-          "label": "Old Fashioned $6.50",
-          "price": 6.5,
-          "kind": "cocktail"
-        },
-        {
-          "label": "Espresso Martini $8.00",
-          "price": 8.0,
-          "kind": "cocktail"
-        }
-      ],
-      "savings": {}
-    },
-    {
       "id": "chicago-bandit",
       "venue": "Bandit",
       "address": "841 W Randolph Street, Chicago, IL 60607",
@@ -6909,61 +6724,6 @@
           "label": "$10 espresso martinis",
           "price": 10.0,
           "kind": "cocktail"
-        }
-      ],
-      "savings": {}
-    },
-    {
-      "id": "chicago-newlinemenu",
-      "venue": "New Line Tavern",
-      "address": "201 North Clinton Street Chicago, IL 60661",
-      "sourceURL": "https://newlinetavern.com/food-menu",
-      "neighborhood": "West Loop",
-      "city": "Chicago",
-      "timezone": "America/Chicago",
-      "status": "unconfirmed",
-      "checkedAt": "2026-11-30T05:40:16.326619+00:00",
-      "validUntil": "2026-12-05T00:00:00+00:00",
-      "sourceText": "https://newlinetavern.com/food-menu\nMonday - Friday 3:00 PM - 6:00 PM An 18% Service Charge is applied to all checks. Food Mini Pizzas $8.00 8\" Cheese | Add pepperoni or sausage for $2.00 Mini Burgers with American Cheese $8.00 Chipotle Mayo and Fries Fried Chicken Sliders $8.00 Sriracha Slaw and Fries Drink Teeling Shot $4.00 Outlaw Draft $4.00 Solid Gold $4.00 New Amsertdam Vodka Mixers $5.00 Original, Lemon or Raspberry Jameson Shots $7.00 Caposaldo $9.00 Pinot Grigio Mark West $9.00 Pinot Noir Elouan $9.00 Rose' Broadside $9.00 Cabernet Sauvignon\nhttps://newlinetavern.com/chicago-fulton-river-district-new-line-tavern-happy-hours-specials\nMonday November 30th $6 Modelos 11:00 AM - 01:00 AM $6 MILAGRO MIRACLE MARGARITAS Choose from OG, Strawberry Reàl or Peach Reàl 11:00 AM - 01:00 AM Check our \"Happy Hour\" menu! 03:00 PM - 06:00 PM\nTuesday December 1st $6 High Noons (Vodka and Tequila) $6 Sun Cruiser (All Flavors) 11:00 AM - 01:00 AM Check our \"Happy Hour\" menu! 03:00 PM - 06:00 PM\nWednesday December 2nd 50% OFF WINE BY THE GLASS & BOTTLES Because midweek deserves a little magic. Bring a friend, bring a date, or treat yourself! Excludes Veuve Clicquot 11:00 AM - 12:00 AM $5 Happy Hour Wines Enjoy your favorites without breaking the bank. 03:00 PM - 06:00 PM\nThursday December 3rd $9 Flavor Margaritas 11:00 AM - 01:00 AM $6 New Amsterdam Vodka Mixed Drinks: choose from Original, Raspberry or Lemon 11:00 AM - 01:00 AM Check our \"Happy Hour\" menu! 03:00 PM - 06:00 PM\nFriday December 4th Start your weekend off right with our $4 Domestic Bottles ALL DAY this Friday! 🍺✨ 11:00 AM - 01:00 AM Check our \"Happy Hour\" menu! 03:00 PM - 06:00 PM\nhttps://newlinetavern.com/food-menu\n*These items are cooked to order. Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk for foodborne illness. If you use a credit card, we will charge an additional 3% to help offset processing costs. This amount is not more than what we pay in fees. We do not surcharge debit cards. An 18% Service Charge is applied to all checks.\n*These items are cooked to order. Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk for foodborne illness. If you use a credit card, we will charge an additional 3% to help offset processing costs. This amount is not more than what we pay in fees. We do not surcharge debit cards. Special Events and Parties of 6 or more are subject to 18% Service Charge.\nhttps://newlinetavern.com/\nLocation New Line Tavern 201 North Clinton Street Chicago, IL 60661 Get Directions\n201 North Clinton Street Chicago, IL 60661",
-      "days": [
-        1,
-        2,
-        4,
-        5
-      ],
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "foodOffers": [
-        "Fried Chicken Sliders $8.00 Sriracha Slaw and Fries",
-        "Mini Pizzas $8.00 8\" Cheese | Add pepperoni or sausage for $2.00",
-        "Mini Burgers with American Cheese $8.00 Chipotle Mayo and Fries"
-      ],
-      "drinkOffers": [
-        "Teeling Shot $4.00",
-        "Outlaw Draft $4.00",
-        "Solid Gold $4.00",
-        "Jameson Shots $7.00"
-      ],
-      "terms": [
-        "November 30 and December 1, 3 and 4, 3–6 PM. The restaurant lists separate Wednesday wine specials.",
-        "18% service charge applies to all checks. Other New Line Tavern menus disclose a 3% credit-card surcharge, with debit cards exempt.",
-        "Other menus warn that consuming raw or undercooked items can increase foodborne illness risk."
-      ],
-      "budgetDrinks": [
-        {
-          "label": "Teeling Shot $4.00",
-          "price": 4.0,
-          "kind": "shot"
-        },
-        {
-          "label": "Outlaw Draft $4.00",
-          "price": 4.0,
-          "kind": "beer"
-        },
-        {
-          "label": "Jameson Shots $7.00",
-          "price": 7.0,
-          "kind": "shot"
         }
       ],
       "savings": {}
@@ -9212,41 +8972,6 @@
       "savings": {}
     },
     {
-      "id": "chicago-theory-december-week-happy-hour",
-      "venue": "Theory",
-      "address": "9 W Hubbard (First Floor), Chicago, IL, United States",
-      "sourceURL": "https://www.theorychicago.com/specials/",
-      "neighborhood": "River North",
-      "promotionName": "Happy Hour",
-      "city": "Chicago",
-      "timezone": "America/Chicago",
-      "status": "unconfirmed",
-      "checkedAt": "2026-12-01T06:36:01.741423+00:00",
-      "validUntil": "2026-12-05T00:00:00-06:00",
-      "sourceText": "https://www.theorychicago.com/specials/\nDaily Specials Check out our Daily Specials Monday 11/30 - Open at 4pm MNF – AUDIO ON Happy Hour (4-7pm) $5 Domestic Bottles $3 Off Apps $35 Sun Cruiser Buckets Tuesday 12/1 Happy Hour (4-7pm) $5 Domestic Bottles $3 Off Apps $35 Sun Cruiser Buckets Wednesday 12/2 Happy Hour (4-7pm) $5 Domestic Bottles $3 Off Apps $35 Sun Cruiser Buckets Thursday 12/3 Happy Hour (4-7pm) $5 Domestic Bottles $3 Off Apps $35 Sun Cruiser Buckets Friday 12/4 Happy Hour (4-7pm) $5 Domestic Bottles $3 Off Apps $35 Sun Cruiser Buckets Saturday 12/5 - Open at 8am Sunday 12/6 - Open at 9am\n9 W Hubbard (First Floor) Chicago, IL, United States\n9 W Hubbard (First Floor), Chicago, IL, United States",
-      "days": [
-        2,
-        3,
-        4,
-        5
-      ],
-      "startTime": "16:00",
-      "endTime": "19:00",
-      "foodOffers": [
-        "$3 Off Apps"
-      ],
-      "drinkOffers": [
-        "$5 Domestic Bottles"
-      ],
-      "terms": [
-        "The dated menu confirms December 1 through December 4, 2026 only."
-      ],
-      "budgetDrinks": [],
-      "savings": {
-        "$3 Off Apps": "Saves $3"
-      }
-    },
-    {
       "id": "chicago-corcorans-old-town-happy-hour",
       "venue": "Corcoran’s Grill & Pub",
       "address": "1615 N Wells St, Chicago, IL 60614",
@@ -9891,38 +9616,6 @@
           "kind": "beer"
         }
       ],
-      "savings": {}
-    },
-    {
-      "id": "chicago-senoritas-printers-row-december-happy-hour",
-      "venue": "Señoritas Cantina – Dearborn",
-      "address": "610 South Dearborn Street, Chicago, IL 60605",
-      "sourceURL": "https://senoritasdearborn.com/chicago-printers-row-senoritas-dearborn-happy-hours-specials",
-      "neighborhood": "Printers Row",
-      "promotionName": "Happy Hour",
-      "city": "Chicago",
-      "timezone": "America/Chicago",
-      "status": "unconfirmed",
-      "checkedAt": "2026-12-01T06:36:36.362143+00:00",
-      "validUntil": "2026-12-05T00:00:00-06:00",
-      "sourceText": "https://senoritasdearborn.com/chicago-printers-row-senoritas-dearborn-happy-hours-specials\nSpecials Monday November 30th Monday Margarita $10 All Day! 11:00 AM - 11:00 PM Happy Hour! 20% Off Appetizers and All Beer! 03:00 PM - 06:00 PM Tuesday December 1st Tuesday Cantaritos $10 All Day! 11:00 AM - 11:00 PM Happy Hour! 20% Off Appetizers and All Beer! 03:00 PM - 06:00 PM Wednesday December 2nd Wednesday Mules $10 All Day! 11:00 AM - 11:00 PM Happy Hour! 20% Off Appetizers and All Beer! 03:00 PM - 06:00 PM Thursday December 3rd Thursday Mojitos $10 All Day! 11:00 AM - 11:00 PM Happy Hour! 20% Off Appetizers and All Beer! 03:00 PM - 06:00 PM Friday December 4th Friday Palomas $10 All Day! 11:00 AM - 12:00 AM Happy Hour! 20% Off Appetizers and All Beer! 03:00 PM - 06:00 PM $6 Well Drinks and Shots! 05:00 PM - 12:00 AM Saturday December 5th Saturday Margarita Pitchers $30! 11:00 AM - 12:00 AM $6 Well Drinks and Shots! 05:00 PM - 12:00 AM Sunday December 6th $10 Red Sangria All Day 11:00 AM - 10:00 PM $6 Well Drinks and Shots! 05:00 PM - 10:00 PM\nhttps://senoritasdearborn.com/\nLocation Senoritas Dearborn 610 South Dearborn Street Chicago, IL 60605 Get Directions\n610 South Dearborn Street, Chicago, IL 60605",
-      "days": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "foodOffers": [
-        "20% off appetizers and all beer"
-      ],
-      "drinkOffers": [],
-      "terms": [
-        "Confirmed for November 30 through December 4, 2026."
-      ],
-      "budgetDrinks": [],
       "savings": {}
     },
     {
@@ -10856,14 +10549,6 @@
       "match": "nearest"
     },
     {
-      "address": "1235 W Lake St Chicago, IL 60607",
-      "sourceAddress": "1235 W LAKE ST",
-      "latitude": 41.88537249282454,
-      "longitude": -87.65821234045592,
-      "checkedAt": "2026-12-02T13:21:17Z",
-      "match": "exact"
-    },
-    {
       "address": "1235 W Lake St, Chicago, IL 60607",
       "sourceAddress": "1235 W LAKE ST",
       "latitude": 41.88537249282454,
@@ -11101,14 +10786,6 @@
       "latitude": 41.95427990254856,
       "longitude": -87.67773216663062,
       "checkedAt": "2026-11-30T02:30:52Z",
-      "match": "exact"
-    },
-    {
-      "address": "201 North Clinton Street Chicago, IL 60661",
-      "sourceAddress": "201 N CLINTON ST",
-      "latitude": 41.885752607166296,
-      "longitude": -87.64116457925334,
-      "checkedAt": "2026-12-02T13:21:17Z",
       "match": "exact"
     },
     {
@@ -11896,14 +11573,6 @@
       "match": "exact"
     },
     {
-      "address": "610 South Dearborn Street, Chicago, IL 60605",
-      "sourceAddress": "610 S DEARBORN ST",
-      "latitude": 41.8743270495379,
-      "longitude": -87.62935647953225,
-      "checkedAt": "2026-12-02T13:21:17Z",
-      "match": "exact"
-    },
-    {
       "address": "620 N State St, Chicago, IL 60654",
       "sourceAddress": "620 N STATE ST",
       "latitude": 41.89306252445921,
@@ -12169,17 +11838,11 @@
     }
   ],
   "mapUnmatched": [
-    "1134 W. Washington Blvd. Lower Level, Chicago, IL 60607",
-    "9 W Hubbard (First Floor), Chicago, IL, United States"
+    "1134 W. Washington Blvd. Lower Level, Chicago, IL 60607"
   ],
   "mapNonMatches": [
     {
       "address": "1134 W. Washington Blvd. Lower Level, Chicago, IL 60607",
-      "checkedAt": "2026-12-02T13:21:17Z",
-      "reason": "No valid Chicago street point in city inspections or address geocoder"
-    },
-    {
-      "address": "9 W Hubbard (First Floor), Chicago, IL, United States",
       "checkedAt": "2026-12-02T13:21:17Z",
       "reason": "No valid Chicago street point in city inspections or address geocoder"
     }

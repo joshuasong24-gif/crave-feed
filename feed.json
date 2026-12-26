@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:46:35.788708+00:00",
+  "generatedAt": "2026-12-26T19:34:02.340818+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -27,7 +27,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.152002+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.229972+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Royal Perks members can get a $3.99 Whopper every Wednesday online or through the BK app.",
@@ -66,7 +66,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.153362+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.231471+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get BOGO 50% off large pizzas every Tuesday at Chuck E. Cheese. Offer is for dine-in and carryout orders. Just be sure to mention \"Topping Tuesday\" to get this deal.",
@@ -152,7 +152,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.178418+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.257796+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every day from 2 - 5 p.m., you can enjoy BOGO cookies, regular tots, and chips at Quiznos when you use the promo code SHBOGO at checkout.",
@@ -235,7 +235,7 @@
       "requiresApp": true,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.165988+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.244388+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Score a free 6-piece Nuggs at Wendy's every Wednesday when you make an in-app purchase of $5 or more.",
@@ -2669,7 +2669,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.155148+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.233319+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Monday, get a Build Your Own Smoke Stack for $8.85 when you order online or in the Dickey's Barbecue Pit app. Find the offer under the Deals section; limit one per person per transaction.",
@@ -2710,7 +2710,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.031370+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.106483+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Wednesday, you can get 10 bone-in classic wings for $10 at Dickey's Barbecue Pit when you order online or in app. Offer valid while supplies last.",
@@ -2754,7 +2754,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.174586+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.253703+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "From 2 - 5 p.m. daily, My Rewards members can get 25% off up to four select sips, shakes, and sides at Hardee's when you order in the app or online at order.hardees.com. Eligible items include any size fountain drinks, Hand-Crafted Lemonades, Hand-Scooped Ice Cream Shakes, fries, and Apple Turnovers. Limit one redemption per registered user per day.",
@@ -2947,54 +2947,6 @@
         "app": "required",
         "account": "required",
         "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-17d87b8da62c01e7f23d",
-      "restaurant": "KFC",
-      "title": "BOGO sandwiches",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Available online or in the app.",
-        "Rewards membership required",
-        "Participating locations only",
-        "Purchase required for BOGO offer"
-      ],
-      "redemptionSteps": [
-        "BOGO Spicy Chicken Sandwich Combo Through Dec. 25, Rewards Members can redeem the offer in the KFC app or online.",
-        "Source instructions: BOGO Spicy Chicken Sandwich Combo Through Dec. 25, Rewards Members can redeem the offer in the KFC app or online. Just log in and apply the coupon before ordering. Participating locations only.",
-        "Use your rewards membership to access this offer.",
-        "Available online or in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Buy one sandwiches; the second is free under this offer. Check the source for quantity and item restrictions.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://www.instagram.com/p/DeM2DHrxSjZ/",
-      "lastCheckedAt": "2026-10-09T13:00:10.676000+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "BOGO Spicy Chicken Sandwich Combo Through Dec. 25, Rewards Members can redeem the offer in the KFC app or online. Just log in and apply the coupon before ordering. Participating locations only.",
-      "offerDetails": "BOGO sandwiches.",
-      "reportedDates": "Through Dec. 25",
-      "membershipRequirement": "Rewards membership required",
-      "reportedStartsOn": "2026-10-07",
-      "reportedEndsOn": "2026-12-25",
-      "detailNotes": [
-        "Just log in and apply the coupon before ordering."
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
-        "purchase": "required"
       },
       "newCustomer": false
     },
@@ -3195,7 +3147,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.076592+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.152269+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get 12 pc. wings for $11.99 or 24 pc. wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
@@ -3238,7 +3190,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.100731+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.175489+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Potbelly Perks members can get 50% off shakes (includes the returning Eggnog Shake) with a $5+ purchase. Offer valid weekdays after 3 p.m. and all day on weekends through Dec. 31. Apply your perk at checkout. Limit one shake per transaction.",
@@ -3330,7 +3282,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.058551+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.136783+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "JS Rewards members can get a $9.99 Market Plate at Just Salad. Each plate includes Lundberg Basmati Rice, sides, and a protein. Offer valid in-store, online, and in app, limited to one per person through Dec. 31.",
@@ -3554,7 +3506,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-25T20:44:53.066347+00:00",
+      "lastCheckedAt": "2026-12-26T19:32:15.142429+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Feb. 14, 2027, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN. Order online or in app. Maximum discount of $5. Limit one redemption per person per day.",
@@ -3567,48 +3519,6 @@
         "Maximum discount of $5."
       ],
       "code": "TOUCHDOWN",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "unknown",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-c2c368c220e22e73f210",
-      "restaurant": "Peet's Coffee",
-      "title": "25% off drinks",
-      "subtitle": "",
-      "category": "drink",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "While supplies last",
-        "Offer valid on one-time online purchases only, while supplies last."
-      ],
-      "redemptionSteps": [
-        "Source instructions: Through Dec. 25, save 25% on regular or decaf Holiday Blend coffee at Peet's Coffee with promo code HOLIDAY. Choose whole bean coffee, ground coffee, or K-Cup pods. Offer valid on one-time online purchases only, while supplies last.",
-        "Use promo code HOLIDAY as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-24T20:46:42.993887+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Through Dec. 25, save 25% on regular or decaf Holiday Blend coffee at Peet's Coffee with promo code HOLIDAY. Choose whole bean coffee, ground coffee, or K-Cup pods. Offer valid on one-time online purchases only, while supplies last.",
-      "offerDetails": "25% off drinks.",
-      "reportedDates": "Through Dec. 25",
-      "reportedEndsOn": "2026-12-25",
-      "detailNotes": [
-        "Through Dec. 25, save 25% on regular or decaf Holiday Blend coffee at Peet's Coffee with promo code HOLIDAY.",
-        "Choose whole bean coffee, ground coffee, or K-Cup pods."
-      ],
-      "code": "HOLIDAY",
       "redemptionReady": true,
       "requirementStates": {
         "app": "unknown",
@@ -3744,6 +3654,142 @@
         "app": "unknown",
         "account": "unknown",
         "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-be7debfb365e6f21ec96",
+      "restaurant": "Arby's",
+      "title": "BOGO Free qualifying sandwiches",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Rewards membership required",
+        "Purchase required for BOGO offer",
+        "Arby's Loaded Rewards members"
+      ],
+      "redemptionSteps": [
+        "Source instructions: Arby's: BOGO free qualifying sandwiches through 12/27 for Arby's Loaded Rewards members via app/online",
+        "Use your rewards membership to access this offer.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Buy one qualifying sandwiches; the second is free under this offer. Check the source for quantity and item restrictions.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://www.instagram.com/p/DhYzOx4ApiW/",
+      "lastCheckedAt": "2026-12-26T14:00:09.449000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Arby's: BOGO free qualifying sandwiches through 12/27 for Arby's Loaded Rewards members via app/online",
+      "offerDetails": "BOGO Free qualifying sandwiches.",
+      "reportedDates": "12/27",
+      "membershipRequirement": "Rewards membership required",
+      "reportedStartsOn": "2026-12-25",
+      "reportedEndsOn": "2026-12-27",
+      "detailNotes": [
+        "Arby's: BOGO free qualifying sandwiches through 12/27 for Arby's Loaded Rewards members via app/online"
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-d76fef84727f9f757951",
+      "restaurant": "Sonic",
+      "title": "BOGO Free à la carte entrées",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online or in the app.",
+        "Rewards membership required",
+        "Purchase required for BOGO offer",
+        "Sonic Rewards members"
+      ],
+      "redemptionSteps": [
+        "Source instructions: Sonic: BOGO free à la carte entrées through 12/27 for Sonic Rewards members via the app or online",
+        "Use your rewards membership to access this offer.",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Buy one à la carte entrées; the second is free under this offer. Check the source for quantity and item restrictions.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.instagram.com/p/DhYzOx4ApiW/",
+      "lastCheckedAt": "2026-12-26T14:00:09.449000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Sonic: BOGO free à la carte entrées through 12/27 for Sonic Rewards members via the app or online",
+      "offerDetails": "BOGO Free à la carte entrées.",
+      "reportedDates": "12/27",
+      "membershipRequirement": "Rewards membership required",
+      "reportedStartsOn": "2026-12-25",
+      "reportedEndsOn": "2026-12-27",
+      "detailNotes": [
+        "Sonic: BOGO free à la carte entrées through 12/27 for Sonic Rewards members via the app or online"
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-96062c4bd8c636a4662c",
+      "restaurant": "White Castle",
+      "title": "BOGO Free Cheese Sliders",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Purchase required for BOGO offer"
+      ],
+      "redemptionSteps": [
+        "Source instructions: White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders",
+        "Buy one Cheese Sliders; the second is free under this offer. Check the source for quantity and item restrictions.",
+        "Use promo code BOGOCHEESE as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://www.instagram.com/p/DhYzOx4ApiW/",
+      "lastCheckedAt": "2026-12-26T14:00:09.449000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders",
+      "offerDetails": "BOGO Free Cheese Sliders.",
+      "reportedDates": "12/31",
+      "reportedStartsOn": "2026-12-25",
+      "reportedEndsOn": "2026-12-31",
+      "detailNotes": [
+        "White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders"
+      ],
+      "code": "BOGOCHEESE",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "required"
       },
       "newCustomer": false
     }

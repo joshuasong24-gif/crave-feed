@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:56:06.114841+00:00",
+  "generatedAt": "2026-12-30T17:42:06.863198+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -2793,7 +2793,7 @@
         "Limit one per order."
       ],
       "redemptionSteps": [
-        "Source instructions: Get free 6 pc. wings with a Popeyes online or in-app purchase of $10 or more every Monday, through Jan. 4, 2027. Choose Classic, Honey BBQ, Ghost Pepper, or Sweet 'N Spicy. Limit one per order.",
+        "Source instructions: Get free 6 pc. wings with a Popeyes online or in-app purchase of $10 or more every Monday, through Jan. 4. Choose Classic, Honey BBQ, Ghost Pepper, or Sweet 'N Spicy. Limit one per order.",
         "Available online or in the app.",
         "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
         "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
@@ -2802,12 +2802,12 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-01T07:01:24.586510+00:00",
+      "lastCheckedAt": "2026-12-29T21:54:23.708584+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Get free 6 pc. wings with a Popeyes online or in-app purchase of $10 or more every Monday, through Jan. 4, 2027. Choose Classic, Honey BBQ, Ghost Pepper, or Sweet 'N Spicy. Limit one per order.",
+      "fullTerms": "Get free 6 pc. wings with a Popeyes online or in-app purchase of $10 or more every Monday, through Jan. 4. Choose Classic, Honey BBQ, Ghost Pepper, or Sweet 'N Spicy. Limit one per order.",
       "offerDetails": "Free 6 pc. wings.",
-      "reportedDates": "Jan. 4, 2027",
+      "reportedDates": "through Jan. 4",
       "recurrenceLabel": "Every Monday",
       "reportedEndsOn": "2027-01-04",
       "detailNotes": [
@@ -3564,6 +3564,403 @@
       "redemptionReady": true,
       "requirementStates": {
         "app": "required",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-9901fed7af32d9314751",
+      "restaurant": "Dave's Hot Chicken",
+      "title": "Free small shake",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Qualifying purchase required",
+        "With an in-app purchase of $15 or more",
+        "Limit one per account, while supplies last",
+        "Limit one per account, while supplies last.",
+        "Frequent Fryer account required"
+      ],
+      "redemptionSteps": [
+        "Source instructions: Through Jan. 3, get a free small shake at Dave's Hot Chicken with an in-app purchase of $15 or more. Sign in to your Frequent Fryer account and apply the offer at checkout. Limit one per account, while supplies last.",
+        "Use your rewards membership to access this offer.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2026-12-29T21:54:23.644908+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through Jan. 3, get a free small shake at Dave's Hot Chicken with an in-app purchase of $15 or more. Sign in to your Frequent Fryer account and apply the offer at checkout. Limit one per account, while supplies last.",
+      "offerDetails": "Free small shake.",
+      "reportedDates": "Through Jan. 3",
+      "membershipRequirement": "Frequent Fryer account required",
+      "reportedEndsOn": "2027-01-03",
+      "detailNotes": [
+        "Sign in to your Frequent Fryer account and apply the offer at checkout."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-0dd9c2f54e508a41aeaf",
+      "restaurant": "Fazoli's",
+      "title": "BOGO Free Fettuccine Alfredo",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Purchase required for BOGO offer"
+      ],
+      "redemptionSteps": [
+        "Redeem online or in store through the Fazoli's app.",
+        "Source instructions: Through Jan. 3, get BOGO free Fettuccine Alfredo at Fazoli's with promo code NewYear26. Redeem online or in store through the Fazoli's app.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Buy one Fettuccine Alfredo; the second is free under this offer. Check the source for quantity and item restrictions.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": false,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2026-12-29T21:54:23.652774+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through Jan. 3, get BOGO free Fettuccine Alfredo at Fazoli's with promo code NewYear26. Redeem online or in store through the Fazoli's app.",
+      "offerDetails": "BOGO Free Fettuccine Alfredo.",
+      "reportedDates": "Through Jan. 3",
+      "reportedEndsOn": "2027-01-03",
+      "detailNotes": [
+        "Through Jan. 3, get BOGO free Fettuccine Alfredo at Fazoli's with promo code NewYear26."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-7b44c483d73a852ae07d",
+      "restaurant": "Taco Bell",
+      "title": "Free Quesarito",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Only for Taco Bell Rewards members",
+        "Qualifying purchase required",
+        "With your next $5+ in-app order when you tap \"Start\" on the challenge in the Rewards tab, then select Venmo during checkout"
+      ],
+      "redemptionSteps": [
+        "Redeem the reward in app within 14 days of earning it.",
+        "Source instructions: Through Jan. 6, Taco Bell Rewards members can earn a free Quesarito with your next $5+ in-app order when you tap \"Start\" on the challenge in the Rewards tab, then select Venmo during checkout. Redeem the reward in app within 14 days of earning it.",
+        "Use your Taco Bell Rewards membership to access this offer.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2026-12-29T21:54:23.733146+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through Jan. 6, Taco Bell Rewards members can earn a free Quesarito with your next $5+ in-app order when you tap \"Start\" on the challenge in the Rewards tab, then select Venmo during checkout. Redeem the reward in app within 14 days of earning it.",
+      "offerDetails": "Free Quesarito.",
+      "reportedDates": "Through Jan. 6",
+      "membershipRequirement": "Only for Taco Bell Rewards members",
+      "reportedEndsOn": "2027-01-06",
+      "detailNotes": [
+        "Through Jan. 6, Taco Bell Rewards members can earn a free Quesarito with your next $5+ in-app order when you tap \"Start\" on the challenge in the Rewards tab, then select Venmo during checkout."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-8a646bb856a7e808d6fb",
+      "restaurant": "Tropical Smoothie Cafe",
+      "title": "$2 24 oz. smoothie",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online or in the app.",
+        "Qualifying purchase required",
+        "When you purchase a regular-price food item or Tropic Bowl and enter promo code SCORE during online or in-app checkout at Tropical Smoothie Cafe"
+      ],
+      "redemptionSteps": [
+        "Every Sunday and Monday through Jan. 11, get a 24 oz. smoothie for $2 when you purchase a regular-price food item or Tropic Bowl and enter promo code SCORE during online or in-app checkout at Tropical Smoothie Cafe.",
+        "Source instructions: Every Sunday and Monday through Jan. 11, get a 24 oz. smoothie for $2 when you purchase a regular-price food item or Tropic Bowl and enter promo code SCORE during online or in-app checkout at Tropical Smoothie Cafe.",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Use promo code SCORE as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2026-12-29T21:54:23.746993+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Every Sunday and Monday through Jan. 11, get a 24 oz. smoothie for $2 when you purchase a regular-price food item or Tropic Bowl and enter promo code SCORE during online or in-app checkout at Tropical Smoothie Cafe.",
+      "offerDetails": "$2 24 oz. smoothie.",
+      "reportedDates": "through Jan. 11",
+      "recurrenceLabel": "Every Sunday and Monday",
+      "reportedEndsOn": "2027-01-11",
+      "code": "SCORE",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-ae5d366859a77ef2891b",
+      "restaurant": "McDonald's",
+      "title": "$2 McGRIDDLES & McMUFFINS",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Participating locations only",
+        "Excludes tax and McDelivery",
+        "Must opt in to McDonald's Rewards.",
+        "Excludes tax and McDelivery.",
+        "Rewards membership required"
+      ],
+      "redemptionSteps": [
+        "Choose from FIVE breakfast favorites for just $2: Egg McMuffin Sausage McMuffin with Egg Bacon, Egg & Cheese Biscuit Bacon, Egg & Cheese McGriddles Sausage, Egg & Cheese McGriddles Just $2 McDonald's app required Redeem once EVERY WEEK Valid through March 31, 2027 No additional purchase required We've personally confirmed all five sandwich choices and the extended expiration date directly in the McDonald's app!",
+        "Source instructions: McDONALD'S $2 McGRIDDLES & McMUFFINS EVERY WEEK THROUGH MARCH! McDonald's has extended its $2 breakfast sandwich deal through March 31, 2027! That's three more months of delicious breakfast savings! Choose from FIVE breakfast favorites for just $2: Egg McMuffin Sausage McMuffin with Egg Bacon, Egg & Cheese Biscuit Bacon, Egg & Cheese McGriddles Sausage, Egg & Cheese McGriddles Just $2 McDonald's app required Redeem once EVERY WEEK Valid through March 31, 2027 No additional purchase required We've personally confirmed all five sandwich choices and the extended expiration date directly in the McDonald's app! Must opt in to McDonald's Rewards. Available at participating locations. Excludes tax and McDelivery. SAVE THIS POST so you can take advantage of this deal every week! Which breakfast sandwich are you choosing? Follow The Frugal Foodie for daily deals, freebies and money-saving tips! EAT MORE. SPEND LESS. WE NEVER PAY FULL PRICE.",
+        "Use your rewards membership to access this offer.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://www.instagram.com/p/DhftrkEByRx/",
+      "lastCheckedAt": "2026-12-29T14:00:17.945000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "McDONALD'S $2 McGRIDDLES & McMUFFINS EVERY WEEK THROUGH MARCH! McDonald's has extended its $2 breakfast sandwich deal through March 31, 2027! That's three more months of delicious breakfast savings! Choose from FIVE breakfast favorites for just $2: Egg McMuffin Sausage McMuffin with Egg Bacon, Egg & Cheese Biscuit Bacon, Egg & Cheese McGriddles Sausage, Egg & Cheese McGriddles Just $2 McDonald's app required Redeem once EVERY WEEK Valid through March 31, 2027 No additional purchase required We've personally confirmed all five sandwich choices and the extended expiration date directly in the McDonald's app! Must opt in to McDonald's Rewards. Available at participating locations. Excludes tax and McDelivery. SAVE THIS POST so you can take advantage of this deal every week! Which breakfast sandwich are you choosing? Follow The Frugal Foodie for daily deals, freebies and money-saving tips! EAT MORE. SPEND LESS. WE NEVER PAY FULL PRICE.",
+      "offerDetails": "$2 McGRIDDLES & McMUFFINS.",
+      "reportedDates": "March 31, 2027",
+      "recurrenceLabel": "Once per week",
+      "reportedStartsOn": "2026-12-28",
+      "reportedEndsOn": "2027-03-31",
+      "detailNotes": [
+        "McDONALD'S $2 McGRIDDLES & McMUFFINS EVERY WEEK THROUGH MARCH!",
+        "McDonald's has extended its $2 breakfast sandwich deal through March 31, 2027!",
+        "That's three more months of delicious breakfast savings!",
+        "Available at participating locations.",
+        "SAVE THIS POST so you can take advantage of this deal every week!",
+        "Which breakfast sandwich are you choosing?",
+        "Follow The Frugal Foodie for daily deals, freebies and money-saving tips!",
+        "EAT MORE.",
+        "SPEND LESS.",
+        "WE NEVER PAY FULL PRICE."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "not_required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-e59198443b2b249e9c2f",
+      "restaurant": "Cicis",
+      "title": "$5.99 unlimited adult buffet",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Rewards membership required",
+        "Participating locations only",
+        "Cicis Rewards members"
+      ],
+      "redemptionSteps": [
+        "Unlimited pizza Salad Pasta Desserts HOW TO GET IT: • Open the Cicis app. • Check your Rewards for the $5.99 adult buffet offer. • Redeem at a participating location.",
+        "Source instructions: ALL-YOU-CAN-EAT PIZZA FOR JUST $5.99! Cicis Rewards members can enjoy an unlimited adult buffet for just $5.99 on Mondays and Tuesdays at participating locations! Unlimited pizza Salad Pasta Desserts HOW TO GET IT: • Open the Cicis app. • Check your Rewards for the $5.99 adult buffet offer. • Redeem at a participating location. That's a whole lot of pizza for less than six bucks! Check your app before heading out. Participation may vary. Drinks are extra. Tag someone who could put this unlimited buffet to the test! Follow The Frugal Foodie for daily deals, freebies and money-saving offers nationwide! WE NEVER PAY FULL PRICE.",
+        "Use your rewards membership to access this offer.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://www.instagram.com/p/Dhf-JyBhjSt/",
+      "lastCheckedAt": "2026-12-29T14:00:17.945000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "ALL-YOU-CAN-EAT PIZZA FOR JUST $5.99! Cicis Rewards members can enjoy an unlimited adult buffet for just $5.99 on Mondays and Tuesdays at participating locations! Unlimited pizza Salad Pasta Desserts HOW TO GET IT: • Open the Cicis app. • Check your Rewards for the $5.99 adult buffet offer. • Redeem at a participating location. That's a whole lot of pizza for less than six bucks! Check your app before heading out. Participation may vary. Drinks are extra. Tag someone who could put this unlimited buffet to the test! Follow The Frugal Foodie for daily deals, freebies and money-saving offers nationwide! WE NEVER PAY FULL PRICE.",
+      "offerDetails": "$5.99 unlimited adult buffet.",
+      "membershipRequirement": "Rewards membership required",
+      "recurrenceLabel": "Every Monday and Tuesday",
+      "detailNotes": [
+        "ALL-YOU-CAN-EAT PIZZA FOR JUST $5.99!",
+        "Cicis Rewards members can enjoy an unlimited adult buffet for just $5.99 on Mondays and Tuesdays at participating locations!",
+        "That's a whole lot of pizza for less than six bucks!",
+        "Check your app before heading out.",
+        "Participation may vary.",
+        "Drinks are extra.",
+        "Tag someone who could put this unlimited buffet to the test!",
+        "Follow The Frugal Foodie for daily deals, freebies and money-saving offers nationwide!",
+        "WE NEVER PAY FULL PRICE."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-032a8b0a14fbb9877cba",
+      "restaurant": "Wendy's",
+      "title": "1¢ Jr. Bacon Cheeseburger",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Qualifying purchases include chili, French fries, a fountain drink or a Frosty"
+      ],
+      "redemptionSteps": [
+        "Redeem the digital offer in the Wendy's app.",
+        "Source instructions: 1¢ BACON CHEESEBURGERS AT WENDY'S! Mark your calendars! Wendy's is celebrating National Bacon Day on Wednesday, December 30, with a Jr. Bacon Cheeseburger for just ONE PENNY with a qualifying purchase! Wednesday, December 30 ONLY 1¢ Jr. Bacon Cheeseburger Qualifying purchases include chili, French fries, a fountain drink or a Frosty. Redeem the digital offer in the Wendy's app. Available at participating U.S. locations. Terms apply. Tag someone who loves bacon and save this post so you don't miss out! Follow The Frugal Foodie for the latest food deals, freebies and money-saving offers nationwide! WE NEVER PAY FULL PRICE.",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": false,
+      "sourceURL": "https://www.instagram.com/p/DhgaIYkBDWW/",
+      "lastCheckedAt": "2026-12-29T14:00:17.945000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "1¢ BACON CHEESEBURGERS AT WENDY'S! Mark your calendars! Wendy's is celebrating National Bacon Day on Wednesday, December 30, with a Jr. Bacon Cheeseburger for just ONE PENNY with a qualifying purchase! Wednesday, December 30 ONLY 1¢ Jr. Bacon Cheeseburger Qualifying purchases include chili, French fries, a fountain drink or a Frosty. Redeem the digital offer in the Wendy's app. Available at participating U.S. locations. Terms apply. Tag someone who loves bacon and save this post so you don't miss out! Follow The Frugal Foodie for the latest food deals, freebies and money-saving offers nationwide! WE NEVER PAY FULL PRICE.",
+      "offerDetails": "1¢ Jr. Bacon Cheeseburger.",
+      "reportedDates": "December 30",
+      "reportedStartsOn": "2026-12-30",
+      "reportedEndsOn": "2026-12-30",
+      "detailNotes": [
+        "1¢ BACON CHEESEBURGERS AT WENDY'S!",
+        "Mark your calendars!",
+        "Available at participating U.S. locations.",
+        "Terms apply.",
+        "Tag someone who loves bacon and save this post so you don't miss out!",
+        "Follow The Frugal Foodie for the latest food deals, freebies and money-saving offers nationwide!",
+        "WE NEVER PAY FULL PRICE."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-ed83805c8f4dc6fe7ab4",
+      "restaurant": "Tropical Smoothie Cafe",
+      "title": "Free TROPICAL SMOOTHIE ALL WEEK!",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online or in the app.",
+        "Participating locations only",
+        "Qualifying purchase required",
+        "With the purchase of any food item or Tropic Bowl! December 28 – January 3 Promo code: CHEER26 Order online or through the app",
+        "Valid at participating locations."
+      ],
+      "redemptionSteps": [
+        "Source instructions: Comment SMOOTHIE for the link! FREE TROPICAL SMOOTHIE ALL WEEK! Get a FREE 24 oz. smoothie at Tropical Smoothie Cafe with the purchase of any food item or Tropic Bowl! December 28 – January 3 Promo code: CHEER26 Order online or through the app. Valid at participating locations. Terms apply. ️ Tag someone who loves Tropical Smoothie! Promotional news alert. This post is not sponsored, endorsed by, or affiliated with any brand mentioned. All trademarks, images, and logos belong to their respective owners.",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Use promo code CHEER26 as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://www.instagram.com/p/Dhf7IHQJQkP/",
+      "lastCheckedAt": "2026-12-29T14:00:17.945000+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Comment SMOOTHIE for the link! FREE TROPICAL SMOOTHIE ALL WEEK! Get a FREE 24 oz. smoothie at Tropical Smoothie Cafe with the purchase of any food item or Tropic Bowl! December 28 – January 3 Promo code: CHEER26 Order online or through the app. Valid at participating locations. Terms apply. ️ Tag someone who loves Tropical Smoothie! Promotional news alert. This post is not sponsored, endorsed by, or affiliated with any brand mentioned. All trademarks, images, and logos belong to their respective owners.",
+      "offerDetails": "Free TROPICAL SMOOTHIE ALL WEEK!.",
+      "reportedDates": "December 28 – January 3",
+      "reportedStartsOn": "2026-12-28",
+      "reportedEndsOn": "2027-01-03",
+      "detailNotes": [
+        "Comment SMOOTHIE for the link!",
+        "FREE TROPICAL SMOOTHIE ALL WEEK!",
+        "December 28 – January 3 Promo code: CHEER26 Order online or through the app.",
+        "Terms apply. ️ Tag someone who loves Tropical Smoothie!",
+        "Promotional news alert.",
+        "This post is not sponsored, endorsed by, or affiliated with any brand mentioned.",
+        "All trademarks, images, and logos belong to their respective owners."
+      ],
+      "code": "CHEER26",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
         "account": "unknown",
         "purchase": "required"
       },

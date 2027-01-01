@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:31:12.108572+00:00",
+  "generatedAt": "2027-01-01T21:56:41.031464+00:00",
   "mode": "scraped",
   "offers": [
     {
@@ -27,7 +27,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.644556+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.764794+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Royal Perks members can get a $3.99 Whopper every Wednesday online or through the BK app.",
@@ -66,7 +66,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.645614+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.765844+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get BOGO 50% off large pizzas every Tuesday at Chuck E. Cheese. Offer is for dine-in and carryout orders. Just be sure to mention \"Topping Tuesday\" to get this deal.",
@@ -152,7 +152,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.663898+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.783004+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every day from 2 - 5 p.m., you can enjoy BOGO cookies, regular tots, and chips at Quiznos when you use the promo code SHBOGO at checkout.",
@@ -191,7 +191,7 @@
       "requiresApp": true,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.654470+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.774233+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Score a free 6-piece Nuggs at Wendy's every Wednesday when you make an in-app purchase of $5 or more.",
@@ -1032,226 +1032,6 @@
       ],
       "locationDetails": "218 W Cermak Rd, Chicago, IL 60616",
       "savings": "Half off the regular price",
-      "redemptionReady": true
-    },
-    {
-      "id": "scraped-15ed0dcd0ba5abda84c9",
-      "restaurant": "Panino's Pizzeria Chicago",
-      "title": "$2 off pizza or $10 order",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Any 12-inch pizza or Grandma pizza, or minimum $10 order",
-        "Carry-out or delivery only",
-        "Mention coupon when ordering",
-        "One coupon per order",
-        "Purchase thresholds apply before tax and delivery",
-        "Not valid for catering or third-party ordering",
-        "Cannot combine with daily specials",
-        "3% hospitality fee added to all orders",
-        "Delivery minimum $10; delivery fees apply"
-      ],
-      "redemptionSteps": [
-        "Order carry-out or delivery directly from Panino’s Chicago; call 773-472-6200.",
-        "Mention this coupon when ordering and select the qualifying purchase."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf",
-      "lastCheckedAt": "2026-09-12T17:15:45.406893+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "$2 off pizza or $10 order; $2 off any 12-inch pizza or Grandma pizza, or any order of $10 or more. Expires December 31, 2026. Carry-out and delivery only. Must mention coupon when ordering. One coupon per order. Before tax and delivery. Not valid for catering orders or secondary online ordering services. Daily specials cannot be combined with coupons or offers. A 3% hospitality fee is added to all orders. For delivery: $10 minimum, delivery fee applies, and an extra delivery charge may apply by distance or order size. Panino’s Chicago, 3702 N Broadway, Chicago, IL 60613.",
-      "offerDetails": "$2 off pizza or $10 order.",
-      "reportedDates": "Expires December 31, 2026",
-      "detailNotes": [
-        "Coupon expires December 31, 2026.",
-        "Source PDF pages 1 and 2 visually inspected, including individual coupon fine print and Chicago location.",
-        "Savings are the source-stated discount; all coupon, membership and purchase requirements still apply."
-      ],
-      "locationDetails": "3702 N Broadway, Chicago, IL 60613",
-      "reportedEndsOn": "2026-12-31",
-      "savings": "Save $2",
-      "redemptionReady": true
-    },
-    {
-      "id": "scraped-0b64334b734585283fba",
-      "restaurant": "Panino's Pizzeria Chicago",
-      "title": "$3 off pizza or $20 order",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Any 14-inch, 16-inch or 18-inch pizza, or minimum $20 order",
-        "Carry-out or delivery only",
-        "Mention coupon when ordering",
-        "One coupon per order",
-        "Purchase thresholds apply before tax and delivery",
-        "Not valid for catering or third-party ordering",
-        "Cannot combine with daily specials",
-        "3% hospitality fee added to all orders",
-        "Delivery minimum $10; delivery fees apply"
-      ],
-      "redemptionSteps": [
-        "Order carry-out or delivery directly from Panino’s Chicago; call 773-472-6200.",
-        "Mention this coupon when ordering and select the qualifying purchase."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf",
-      "lastCheckedAt": "2026-09-12T17:15:45.406893+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "$3 off pizza or $20 order; $3 off any 14-inch, 16-inch or 18-inch pizza, or any order of $20 or more. Expires December 31, 2026. Carry-out and delivery only. Must mention coupon when ordering. One coupon per order. Before tax and delivery. Not valid for catering orders or secondary online ordering services. Daily specials cannot be combined with coupons or offers. A 3% hospitality fee is added to all orders. For delivery: $10 minimum, delivery fee applies, and an extra delivery charge may apply by distance or order size. Panino’s Chicago, 3702 N Broadway, Chicago, IL 60613.",
-      "offerDetails": "$3 off pizza or $20 order.",
-      "reportedDates": "Expires December 31, 2026",
-      "detailNotes": [
-        "Coupon expires December 31, 2026.",
-        "Source PDF pages 1 and 2 visually inspected, including individual coupon fine print and Chicago location.",
-        "Savings are the source-stated discount; all coupon, membership and purchase requirements still apply."
-      ],
-      "locationDetails": "3702 N Broadway, Chicago, IL 60613",
-      "reportedEndsOn": "2026-12-31",
-      "savings": "Save $3",
-      "redemptionReady": true
-    },
-    {
-      "id": "scraped-f975dcb4d1b9b385a192",
-      "restaurant": "Panino's Pizzeria Chicago",
-      "title": "$4 off pizza or $30 order",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Any Grid Iron pizza, or minimum $30 order",
-        "Carry-out or delivery only",
-        "Mention coupon when ordering",
-        "One coupon per order",
-        "Purchase thresholds apply before tax and delivery",
-        "Not valid for catering or third-party ordering",
-        "Cannot combine with daily specials",
-        "3% hospitality fee added to all orders",
-        "Delivery minimum $10; delivery fees apply"
-      ],
-      "redemptionSteps": [
-        "Order carry-out or delivery directly from Panino’s Chicago; call 773-472-6200.",
-        "Mention this coupon when ordering and select the qualifying purchase."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf",
-      "lastCheckedAt": "2026-09-12T17:15:45.406893+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "$4 off pizza or $30 order; $4 off any Grid Iron pizza, or any order of $30 or more. Expires December 31, 2026. Carry-out and delivery only. Must mention coupon when ordering. One coupon per order. Before tax and delivery. Not valid for catering orders or secondary online ordering services. Daily specials cannot be combined with coupons or offers. A 3% hospitality fee is added to all orders. For delivery: $10 minimum, delivery fee applies, and an extra delivery charge may apply by distance or order size. Panino’s Chicago, 3702 N Broadway, Chicago, IL 60613.",
-      "offerDetails": "$4 off pizza or $30 order.",
-      "reportedDates": "Expires December 31, 2026",
-      "detailNotes": [
-        "Coupon expires December 31, 2026.",
-        "Source PDF pages 1 and 2 visually inspected, including individual coupon fine print and Chicago location.",
-        "Savings are the source-stated discount; all coupon, membership and purchase requirements still apply."
-      ],
-      "locationDetails": "3702 N Broadway, Chicago, IL 60613",
-      "reportedEndsOn": "2026-12-31",
-      "savings": "Save $4",
-      "redemptionReady": true
-    },
-    {
-      "id": "scraped-50b63040f96d9cb8dafe",
-      "restaurant": "Panino's Pizzeria Chicago",
-      "title": "$10 off $100 purchase",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Minimum $100 purchase",
-        "Carry-out or delivery only",
-        "Mention coupon when ordering",
-        "One coupon per order",
-        "Purchase thresholds apply before tax and delivery",
-        "Not valid for catering or third-party ordering",
-        "Cannot combine with daily specials",
-        "3% hospitality fee added to all orders",
-        "Delivery minimum $10; delivery fees apply"
-      ],
-      "redemptionSteps": [
-        "Order carry-out or delivery directly from Panino’s Chicago; call 773-472-6200.",
-        "Mention this coupon when ordering and select the qualifying purchase."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf",
-      "lastCheckedAt": "2026-09-12T17:15:45.406893+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "$10 off $100 purchase; $10 off any purchase of $100 or more. Expires December 31, 2026. Carry-out and delivery only. Must mention coupon when ordering. One coupon per order. Before tax and delivery. Not valid for catering orders or secondary online ordering services. Daily specials cannot be combined with coupons or offers. A 3% hospitality fee is added to all orders. For delivery: $10 minimum, delivery fee applies, and an extra delivery charge may apply by distance or order size. Panino’s Chicago, 3702 N Broadway, Chicago, IL 60613.",
-      "offerDetails": "$10 off $100 purchase.",
-      "reportedDates": "Expires December 31, 2026",
-      "detailNotes": [
-        "Coupon expires December 31, 2026.",
-        "Source PDF pages 1 and 2 visually inspected, including individual coupon fine print and Chicago location.",
-        "Savings are the source-stated discount; all coupon, membership and purchase requirements still apply."
-      ],
-      "locationDetails": "3702 N Broadway, Chicago, IL 60613",
-      "reportedEndsOn": "2026-12-31",
-      "savings": "Save $10",
-      "redemptionReady": true
-    },
-    {
-      "id": "scraped-bd171c941d39f1a8a779",
-      "restaurant": "Panino's Pizzeria Chicago",
-      "title": "Free garlic knots with pizza",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "America/Chicago",
-      "requirements": [
-        "Purchase a New Haven Apizza; free order contains five garlic knots",
-        "Carry-out or delivery only",
-        "Mention coupon when ordering",
-        "One coupon per order",
-        "Purchase thresholds apply before tax and delivery",
-        "Not valid for catering or third-party ordering",
-        "Cannot combine with daily specials",
-        "3% hospitality fee added to all orders",
-        "Delivery minimum $10; delivery fees apply"
-      ],
-      "redemptionSteps": [
-        "Order carry-out or delivery directly from Panino’s Chicago; call 773-472-6200.",
-        "Mention this coupon when ordering and select the qualifying purchase."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf",
-      "lastCheckedAt": "2026-09-12T17:15:45.406893+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Free garlic knots with pizza; Free order of five garlic knots with a purchase of a New Haven Apizza. Expires December 31, 2026. Carry-out and delivery only. Must mention coupon when ordering. One coupon per order. Before tax and delivery. Not valid for catering orders or secondary online ordering services. Daily specials cannot be combined with coupons or offers. A 3% hospitality fee is added to all orders. For delivery: $10 minimum, delivery fee applies, and an extra delivery charge may apply by distance or order size. Panino’s Chicago, 3702 N Broadway, Chicago, IL 60613.",
-      "offerDetails": "Free garlic knots.",
-      "reportedDates": "Expires December 31, 2026",
-      "detailNotes": [
-        "Coupon expires December 31, 2026.",
-        "Source PDF pages 1 and 2 visually inspected, including individual coupon fine print and Chicago location.",
-        "Menu price checked September 15, 2026: five garlic knots, regular $7.50, special $0.00. Qualifying purchases and extras remain additional. Source: https://www.paninospizza.com/wp-content/uploads/2026/06/chicago_delivery_menu_043026.pdf"
-      ],
-      "locationDetails": "3702 N Broadway, Chicago, IL 60613",
-      "reportedEndsOn": "2026-12-31",
-      "savings": "Saves $7.50 off the regular $7.50",
       "redemptionReady": true
     },
     {
@@ -2565,44 +2345,6 @@
       "redemptionReady": true
     },
     {
-      "id": "scraped-8b408f284f5dbbbb77a8",
-      "restaurant": "McDonald's",
-      "title": "Free Friday medium fries",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — access this offer in the app.",
-        "Qualifying purchase required",
-        "With a $1+ purchase through the McDonald’s app"
-      ],
-      "redemptionSteps": [
-        "Source instructions: Every Friday through December 31, 2026, get free medium fries with a $1+ purchase through the McDonald’s app. Find the Friday offer in the app for your selected restaurant and confirm the discount before paying. Offers may vary by location or account.",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": true,
-      "requiresRewards": false,
-      "sourceURL": "https://www.instagram.com/p/DdZIjcaR6w0/",
-      "lastCheckedAt": "2026-09-19T03:38:56.386463+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Every Friday through December 31, 2026, get free medium fries with a $1+ purchase through the McDonald’s app. Find the Friday offer in the app for your selected restaurant and confirm the discount before paying. Offers may vary by location or account.",
-      "offerDetails": "Free Friday medium fries.",
-      "recurrenceLabel": "Every Friday",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "Find the Friday offer in the app for your selected restaurant and confirm the discount before paying.",
-        "Offers may vary by location or account."
-      ],
-      "redemptionReady": true
-    },
-    {
       "id": "scraped-811a35ecfddea44daeb3",
       "restaurant": "Dickey's Barbecue Pit",
       "title": "$8.85 Build Your Own Smoke Stack",
@@ -2625,7 +2367,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.646938+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.767176+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Monday, get a Build Your Own Smoke Stack for $8.85 when you order online or in the Dickey's Barbecue Pit app. Find the offer under the Deals section; limit one per person per transaction.",
@@ -2666,7 +2408,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.555530+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.674256+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Wednesday, you can get 10 bone-in classic wings for $10 at Dickey's Barbecue Pit when you order online or in app. Offer valid while supplies last.",
@@ -2710,7 +2452,7 @@
       "requiresApp": false,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.660992+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.780333+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "From 2 - 5 p.m. daily, My Rewards members can get 25% off up to four select sips, shakes, and sides at Hardee's when you order in the app or online at order.hardees.com. Eligible items include any size fountain drinks, Hand-Crafted Lemonades, Hand-Scooped Ice Cream Shakes, fries, and Apple Turnovers. Limit one redemption per registered user per day.",
@@ -2802,7 +2544,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.604492+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.721897+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get free 6 pc. wings with a Popeyes online or in-app purchase of $10 or more every Monday, through Jan. 4. Choose Classic, Honey BBQ, Ghost Pepper, or Sweet 'N Spicy. Limit one per order.",
@@ -3018,7 +2760,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.589646+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.709107+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Get 12 pc. wings for $11.99 or 24 pc. wings for $23.99 on Wednesdays at Miller's Ale House when you make a purchase of $15 or more and use promo code WINGWED for 12 wings or WINGWED24 for the 24-wings deal during checkout online or in app.",
@@ -3029,150 +2771,6 @@
       "requirementStates": {
         "app": "unknown",
         "account": "unknown",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-5053799a35ebb6deaae6",
-      "restaurant": "Potbelly",
-      "title": "50% off shakes",
-      "subtitle": "",
-      "category": "drink",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Qualifying purchase required",
-        "With a $5+ purchase",
-        "Limit one shake per transaction",
-        "Potbelly Perks members",
-        "Offer valid weekdays after 3 p.m. and all day on weekends through Dec. 31.",
-        "Limit one shake per transaction.",
-        "Rewards membership required"
-      ],
-      "redemptionSteps": [
-        "Source instructions: Potbelly Perks members can get 50% off shakes (includes the returning Eggnog Shake) with a $5+ purchase. Offer valid weekdays after 3 p.m. and all day on weekends through Dec. 31. Apply your perk at checkout. Limit one shake per transaction.",
-        "Use your rewards membership to access this offer.",
-        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-30T21:32:10.295283+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Potbelly Perks members can get 50% off shakes (includes the returning Eggnog Shake) with a $5+ purchase. Offer valid weekdays after 3 p.m. and all day on weekends through Dec. 31. Apply your perk at checkout. Limit one shake per transaction.",
-      "offerDetails": "50% off shakes.",
-      "eligibleItems": [
-        "the returning Eggnog Shake) with a $5+ purchase"
-      ],
-      "reportedDates": "through Dec. 31",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "Apply your perk at checkout."
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
-        "purchase": "required"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-ecb15992f41149724fe2",
-      "restaurant": "McDonald's",
-      "title": "Free medium fries",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — access this offer in the app.",
-        "Rewards membership required",
-        "With a $1 minimum in-app purchase (excludes delivery)",
-        "Offer valid once per week through Dec. 31."
-      ],
-      "redemptionSteps": [
-        "Source instructions: McDonald's is offering rewards members free medium fries with a $1 minimum in-app purchase (excludes delivery). Offer valid once per week through Dec. 31. You can also get a $2 breakfast sandwich, such as an Egg McMuffin, once a week in the McDonald's app.",
-        "Use your rewards membership to access this offer.",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": true,
-      "requiresRewards": true,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-30T21:32:10.270636+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "McDonald's is offering rewards members free medium fries with a $1 minimum in-app purchase (excludes delivery). Offer valid once per week through Dec. 31. You can also get a $2 breakfast sandwich, such as an Egg McMuffin, once a week in the McDonald's app.",
-      "offerDetails": "Free medium fries.",
-      "reportedDates": "through Dec. 31",
-      "membershipRequirement": "Rewards membership required",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "You can also get a $2 breakfast sandwich, such as an Egg McMuffin, once a week in the McDonald's app."
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "required",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-9cda16f5b76a56e4db9b",
-      "restaurant": "Just Salad",
-      "title": "$9.99 Market Plate",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Available online, in the app or in store.",
-        "Rewards membership required",
-        "JS Rewards members",
-        "Offer valid in-store, online, and in app, limited to one per person through Dec. 31."
-      ],
-      "redemptionSteps": [
-        "Source instructions: JS Rewards members can get a $9.99 Market Plate at Just Salad. Each plate includes Lundberg Basmati Rice, sides, and a protein. Offer valid in-store, online, and in app, limited to one per person through Dec. 31.",
-        "Use your rewards membership to access this offer.",
-        "Available online, in the app or in store.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": false,
-      "requiresRewards": true,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-30T21:32:10.257797+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "JS Rewards members can get a $9.99 Market Plate at Just Salad. Each plate includes Lundberg Basmati Rice, sides, and a protein. Offer valid in-store, online, and in app, limited to one per person through Dec. 31.",
-      "offerDetails": "$9.99 Market Plate.",
-      "eligibleItems": [
-        "Lundberg Basmati Rice",
-        "sides",
-        "a protein"
-      ],
-      "reportedDates": "through Dec. 31",
-      "membershipRequirement": "Rewards membership required",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "JS Rewards members can get a $9.99 Market Plate at Just Salad."
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "required",
         "purchase": "unknown"
       },
       "newCustomer": false
@@ -3269,49 +2867,6 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-f8af82d4f97cb9457a17",
-      "restaurant": "McDonald's",
-      "title": "$1 purchase",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — access this offer in the app.",
-        "With a minimum of $1 purchase",
-        "With order pick-up"
-      ],
-      "redemptionSteps": [
-        "Source instructions: FREE McDonald's Medium Fries In addition, through December 31st, every Friday, McDonald's is offering free medium fries with a minimum of $1 purchase. Please note that orders must be done via the McDonald's app, and this offer is valid in-store or with order pick-up. Don't miss out on your free fries !",
-        "App required — access this offer in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": false,
-      "requiresApp": true,
-      "requiresRewards": false,
-      "sourceURL": "https://www.freestufffinder.com/free-mcdonalds-happy-meal-with-purchase/",
-      "lastCheckedAt": "2026-12-12T07:48:16.669774+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "FREE McDonald's Medium Fries In addition, through December 31st, every Friday, McDonald's is offering free medium fries with a minimum of $1 purchase. Please note that orders must be done via the McDonald's app, and this offer is valid in-store or with order pick-up. Don't miss out on your free fries !",
-      "offerDetails": "$1 purchase.",
-      "reportedDates": "through December 31st",
-      "recurrenceLabel": "Every Friday",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "Don't miss out on your free fries !"
-      ],
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "unknown",
-        "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
       "id": "scraped-7955e64a5751e0f9f288",
       "restaurant": "Panera",
       "title": "Free Bagel Stacks",
@@ -3367,7 +2922,7 @@
         "Limit one redemption per person per day."
       ],
       "redemptionSteps": [
-        "Source instructions: Through Feb. 14, 2027, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN. Order online or in app. Maximum discount of $5. Limit one redemption per person per day.",
+        "Source instructions: Through Feb. 14, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN. Order online or in app. Maximum discount of $5. Limit one redemption per person per day.",
         "Available online or in the app.",
         "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
         "Use promo code TOUCHDOWN as directed in the source terms.",
@@ -3377,15 +2932,15 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.582259+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.702414+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Through Feb. 14, 2027, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN. Order online or in app. Maximum discount of $5. Limit one redemption per person per day.",
+      "fullTerms": "Through Feb. 14, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN. Order online or in app. Maximum discount of $5. Limit one redemption per person per day.",
       "offerDetails": "Food & drink specials.",
-      "reportedDates": "Through Feb. 14, 2027",
+      "reportedDates": "Through Feb. 14",
       "reportedEndsOn": "2027-02-14",
       "detailNotes": [
-        "Through Feb. 14, 2027, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN.",
+        "Through Feb. 14, get 15% off an order of $15 or more at Little Caesars with promo code TOUCHDOWN.",
         "Order online or in app.",
         "Maximum discount of $5."
       ],
@@ -3395,177 +2950,6 @@
         "app": "unknown",
         "account": "unknown",
         "purchase": "unknown"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-40168b8e2c83b43ef4e5",
-      "restaurant": "Smashburger",
-      "title": "BOGO 50% off on weekdays",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Purchase required for BOGO offer"
-      ],
-      "redemptionSteps": [
-        "Mention offer in-Restaurant OR use code SABOGO50 online.",
-        "Source instructions: Guests get an exclusive BOGO 50% off on weekdays from 2–5 p.m through 12/31. Mention offer in-Restaurant OR use code SABOGO50 online.",
-        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
-        "Use promo code SABOGO50 as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://thefreebieguy.com/smashburger-coupons/",
-      "lastCheckedAt": "2026-12-22T20:58:03.089161+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Guests get an exclusive BOGO 50% off on weekdays from 2–5 p.m through 12/31. Mention offer in-Restaurant OR use code SABOGO50 online.",
-      "offerDetails": "BOGO 50% off on weekdays.",
-      "reportedDates": "12/31",
-      "timeWindow": "2–5 PM",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "Guests get an exclusive BOGO 50% off on weekdays from 2–5 p.m through 12/31."
-      ],
-      "code": "SABOGO50",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "unknown",
-        "purchase": "required"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-45378d6922fb85e4aca1",
-      "restaurant": "Shake Shack",
-      "title": "BOGO Single ShackBurger",
-      "subtitle": "",
-      "category": "drink",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — activate or claim the reward in the app.",
-        "Qualifying purchase required"
-      ],
-      "redemptionSteps": [
-        "🍔 Shake Shack – Buy one Single ShackBurger, get one free (up to $9.99 value) at participating Shake Shack locations through December 31, 2026, when you add two Single ShackBurgers to your cart and use code OURTREAT at checkout via the app, shakeshack.com, or an in-Shack kiosk.",
-        "Source instructions: 🍔 Shake Shack – Buy one Single ShackBurger, get one free (up to $9.99 value) at participating Shake Shack locations through December 31, 2026, when you add two Single ShackBurgers to your cart and use code OURTREAT at checkout via the app, shakeshack.com, or an in-Shack kiosk.",
-        "App required — activate or claim the reward in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Buy one Single ShackBurger; the second is free under this offer. Check the source for quantity and item restrictions.",
-        "Use promo code OURTREAT as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": true,
-      "requiresRewards": false,
-      "sourceURL": "https://thefreebieguy.com/cheap-wednesday-food-deals/",
-      "lastCheckedAt": "2026-12-25T20:45:17.442365+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "🍔 Shake Shack – Buy one Single ShackBurger, get one free (up to $9.99 value) at participating Shake Shack locations through December 31, 2026, when you add two Single ShackBurgers to your cart and use code OURTREAT at checkout via the app, shakeshack.com, or an in-Shack kiosk.",
-      "offerDetails": "BOGO Single ShackBurger.",
-      "reportedDates": "December 31, 2026",
-      "reportedEndsOn": "2026-12-31",
-      "code": "OURTREAT",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "unknown",
-        "purchase": "required"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-96062c4bd8c636a4662c",
-      "restaurant": "White Castle",
-      "title": "BOGO Free Cheese Sliders",
-      "subtitle": "",
-      "category": "meal",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "Purchase required for BOGO offer"
-      ],
-      "redemptionSteps": [
-        "Source instructions: White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders",
-        "Buy one Cheese Sliders; the second is free under this offer. Check the source for quantity and item restrictions.",
-        "Use promo code BOGOCHEESE as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": false,
-      "requiresRewards": false,
-      "sourceURL": "https://www.instagram.com/p/DhYzOx4ApiW/",
-      "lastCheckedAt": "2026-12-27T14:00:10.984000+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders",
-      "offerDetails": "BOGO Free Cheese Sliders.",
-      "reportedDates": "12/31",
-      "reportedStartsOn": "2026-12-25",
-      "reportedEndsOn": "2026-12-31",
-      "detailNotes": [
-        "White Castle: BOGO free Cheese Sliders through 12/31 with promo code BOGOCHEESE on online orders"
-      ],
-      "code": "BOGOCHEESE",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "unknown",
-        "account": "unknown",
-        "purchase": "required"
-      },
-      "newCustomer": false
-    },
-    {
-      "id": "scraped-34f2ec13f352eaa8c7c7",
-      "restaurant": "Shake Shack",
-      "title": "Free side of Truffle Sauce",
-      "subtitle": "",
-      "category": "side",
-      "tier": "unrated",
-      "status": "unconfirmed",
-      "timezone": "UTC",
-      "requirements": [
-        "App required — activate or claim the reward in the app.",
-        "With any purchase at shake shack",
-        "Limit one free side per order",
-        "Limit one free side per order."
-      ],
-      "redemptionSteps": [
-        "Add the sauce to your cart and enter promo code TRUFFLE at checkout online, in app, or at an in-store kiosk.",
-        "Source instructions: Through Dec. 31, get a free side of Truffle Sauce with any purchase at Shake Shack. Add the sauce to your cart and enter promo code TRUFFLE at checkout online, in app, or at an in-store kiosk. Limit one free side per order.",
-        "App required — activate or claim the reward in the app.",
-        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
-        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
-        "Use promo code TRUFFLE as directed in the source terms.",
-        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
-      ],
-      "purchaseRequired": true,
-      "requiresApp": true,
-      "requiresRewards": false,
-      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-30T21:32:10.306732+00:00",
-      "isSample": false,
-      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Through Dec. 31, get a free side of Truffle Sauce with any purchase at Shake Shack. Add the sauce to your cart and enter promo code TRUFFLE at checkout online, in app, or at an in-store kiosk. Limit one free side per order.",
-      "offerDetails": "Free side of Truffle Sauce.",
-      "reportedDates": "Through Dec. 31",
-      "reportedEndsOn": "2026-12-31",
-      "code": "TRUFFLE",
-      "redemptionReady": true,
-      "requirementStates": {
-        "app": "required",
-        "account": "unknown",
-        "purchase": "required"
       },
       "newCustomer": false
     },
@@ -3598,7 +2982,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.552464+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.670173+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Jan. 3, get a free small shake at Dave's Hot Chicken with an in-app purchase of $15 or more. Sign in to your Frequent Fryer account and apply the offer at checkout. Limit one per account, while supplies last.",
@@ -3642,7 +3026,7 @@
       "requiresApp": true,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.559273+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.679338+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Jan. 3, get BOGO free Fettuccine Alfredo at Fazoli's with promo code NewYear26. Redeem online or in store through the Fazoli's app.",
@@ -3688,7 +3072,7 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.619526+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.736327+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Through Jan. 6, Taco Bell Rewards members can earn a free Quesarito with your next $5+ in-app order when you tap \"Start\" on the challenge in the Rewards tab, then select Venmo during checkout. Redeem the reward in app within 14 days of earning it.",
@@ -3734,7 +3118,7 @@
       "requiresApp": false,
       "requiresRewards": false,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.630516+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.746913+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
       "fullTerms": "Every Sunday and Monday through Jan. 11, get a 24 oz. smoothie for $2 when you purchase a regular-price food item or Tropic Bowl and enter promo code SCORE during online or in-app checkout at Tropical Smoothie Cafe.",
@@ -4054,21 +3438,251 @@
       "newCustomer": false
     },
     {
-      "id": "scraped-f31f7a2ce30815a980ca",
-      "restaurant": "White Castle",
-      "title": "$5 Crave & Save Meal",
+      "id": "scraped-0d92c21ca42ed7a226a4",
+      "restaurant": "Burger King",
+      "title": "Free hamburger",
       "subtitle": "",
       "category": "meal",
       "tier": "unrated",
       "status": "unconfirmed",
       "timezone": "UTC",
       "requirements": [
-        "App required — access this offer in the app.",
-        "Rewards membership required",
-        "Craver Nation Rewards members"
+        "Available online or in the app.",
+        "Only for Royal Perks Members",
+        "Participating locations only",
+        "Qualifying purchase required",
+        "With any $1 purchase made online or in the app! All you have to do is register here (free to join) or sign in to your account, activate the offer in the \"Offers\" tab",
+        "Limit of one coupon per account per day, and this offer is valid at participating locations only",
+        "Enrollment required; see redemption steps"
       ],
       "redemptionSteps": [
-        "Source instructions: Craver Nation Rewards members can get these December deals at White Castle through the app on Dec. 31 $5 Crave & Save Meal with two Cheese Sliders, small fries, three Chicken Rings and a small drink (in restaurant). 20 Chicken Rings for $5 or $5.50, depending on your location (in app). $1 for 3 pc. Mozzarella Sticks (in restaurant). One Chicken Slider and one Cheese Slider for $2 (in restaurant). Free coffee or small soft drink (in restaurant). Countdown to 2027 Spin the wheel to earn a reward.",
+        "All you have to do is register here (free to join) or sign in to your account, activate the offer in the \"Offers\" tab, place a $1 order as well as the hamburger too, and the discount will automatically apply at checkout.",
+        "Source instructions: Through May 28th, in celebration of National Hamburger Day, Burger King is offering their Royal Perks Members a free hamburger with any $1 purchase made online or in the app! All you have to do is register here (free to join) or sign in to your account, activate the offer in the \"Offers\" tab, place a $1 order as well as the hamburger too, and the discount will automatically apply at checkout. Note that there's a limit of one coupon per account per day, and this offer is valid at participating locations only. Grab your free Burger King hamburger now !",
+        "Use your Royal Perks membership to access this offer.",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://www.freestufffinder.com/free-burger-king-hamburger-with-1-purchase/",
+      "lastCheckedAt": "2026-12-02T13:16:04.502920+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through May 28th, in celebration of National Hamburger Day, Burger King is offering their Royal Perks Members a free hamburger with any $1 purchase made online or in the app! All you have to do is register here (free to join) or sign in to your account, activate the offer in the \"Offers\" tab, place a $1 order as well as the hamburger too, and the discount will automatically apply at checkout. Note that there's a limit of one coupon per account per day, and this offer is valid at participating locations only. Grab your free Burger King hamburger now !",
+      "offerDetails": "Free hamburger.",
+      "reportedDates": "Through May 28th",
+      "membershipRequirement": "Only for Royal Perks Members",
+      "reportedEndsOn": "2027-05-28",
+      "detailNotes": [
+        "Grab your free Burger King hamburger now !"
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-84b642e3da5c22700279",
+      "restaurant": "Chipotle",
+      "title": "Free queso blanco",
+      "subtitle": "",
+      "category": "side",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Qualifying purchase required",
+        "With the purchase of a full-priced entrée item at Chipotle",
+        "Limit is one per order and that it's valid on orders via Chipotle websites or mobile apps only"
+      ],
+      "redemptionSteps": [
+        "Simply place your order through the Chipotle mobile app ( iOS or Android ) or online at Chipotle, and use the promo code QUESO23 at the digital checkout.",
+        "Source instructions: Through February 12th, you can get a free queso blanco with the purchase of a full-priced entrée item at Chipotle. Simply place your order through the Chipotle mobile app ( iOS or Android ) or online at Chipotle, and use the promo code QUESO23 at the digital checkout. That's it! Please note that the limit is one per order and that it's valid on orders via Chipotle websites or mobile apps only. Enjoy your free queso blanco!",
+        "App required — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Use promo code QUESO23 as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": true,
+      "requiresRewards": false,
+      "sourceURL": "https://www.freestufffinder.com/free-chipotle-queso-blanco-with-purchase-4/",
+      "lastCheckedAt": "2026-12-11T07:44:32.753487+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through February 12th, you can get a free queso blanco with the purchase of a full-priced entrée item at Chipotle. Simply place your order through the Chipotle mobile app ( iOS or Android ) or online at Chipotle, and use the promo code QUESO23 at the digital checkout. That's it! Please note that the limit is one per order and that it's valid on orders via Chipotle websites or mobile apps only. Enjoy your free queso blanco!",
+      "offerDetails": "Free queso blanco.",
+      "reportedDates": "Through February 12th",
+      "reportedEndsOn": "2027-02-12",
+      "detailNotes": [
+        "That's it!",
+        "Enjoy your free queso blanco!"
+      ],
+      "code": "QUESO23",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-355f4f28d7fc80b43f54",
+      "restaurant": "Jimmy John's",
+      "title": "Free House-made Lemonade",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Qualifying purchase required",
+        "With the purchase of any 8-inch sandwich or wrap every Friday in July with code SUMMERFRIDAY"
+      ],
+      "redemptionSteps": [
+        "Source instructions: Jimmy John's Jimmy John's is offering free House-made Lemonade with the purchase of any 8-inch sandwich or wrap every Friday in July with code SUMMERFRIDAY. Place your order online to pick up at the drive-thru!",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Use promo code SUMMERFRIDAY as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://www.freestufffinder.com/national-drive-thru-day-freebies-deals/",
+      "lastCheckedAt": "2026-10-10T18:45:53.650924+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Jimmy John's Jimmy John's is offering free House-made Lemonade with the purchase of any 8-inch sandwich or wrap every Friday in July with code SUMMERFRIDAY. Place your order online to pick up at the drive-thru!",
+      "offerDetails": "Free House-made Lemonade.",
+      "recurrenceLabel": "Every Friday",
+      "detailNotes": [
+        "Place your order online to pick up at the drive-thru!"
+      ],
+      "code": "SUMMERFRIDAY",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-dfc286d5a3de193449e4",
+      "restaurant": "Marco's Pizza",
+      "title": "29% off pizza",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — download the app to access this offer.",
+        "Participating locations only"
+      ],
+      "redemptionSteps": [
+        "Don't miss out on this mouth-watering offer, download the Marco's Pizza app ( iOS & Android ) now!",
+        "Source instructions: Through March 3rd, Marco's Pizza is offering a delicious deal to celebrate Leap Day, a once-every-four-years occasion that gives customers one extra day to enjoy pizza. You can choose from an array of flavors, and score 29% off all menu-price pizzas by applying the promo code LEAP29 upon checkout. Note that this offer is available online or via the Marco's Pizza App, and at participating locations only. Don't miss out on this mouth-watering offer, download the Marco's Pizza app ( iOS & Android ) now! For more Leap Day deals & freebies, don't forget to check out our post here !",
+        "App required — download the app to access this offer.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Use promo code LEAP29 as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": true,
+      "requiresRewards": false,
+      "sourceURL": "https://www.freestufffinder.com/29-off-pizzas-at-marcos-pizza/",
+      "lastCheckedAt": "2026-11-09T23:51:44.470953+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through March 3rd, Marco's Pizza is offering a delicious deal to celebrate Leap Day, a once-every-four-years occasion that gives customers one extra day to enjoy pizza. You can choose from an array of flavors, and score 29% off all menu-price pizzas by applying the promo code LEAP29 upon checkout. Note that this offer is available online or via the Marco's Pizza App, and at participating locations only. Don't miss out on this mouth-watering offer, download the Marco's Pizza app ( iOS & Android ) now! For more Leap Day deals & freebies, don't forget to check out our post here !",
+      "offerDetails": "29% off pizza.",
+      "reportedDates": "Through March 3rd",
+      "reportedEndsOn": "2027-03-03",
+      "detailNotes": [
+        "Through March 3rd, Marco's Pizza is offering a delicious deal to celebrate Leap Day, a once-every-four-years occasion that gives customers one extra day to enjoy pizza.",
+        "You can choose from an array of flavors, and score 29% off all menu-price pizzas by applying the promo code LEAP29 upon checkout.",
+        "For more Leap Day deals & freebies, don't forget to check out our post here !"
+      ],
+      "code": "LEAP29",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "unknown",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-66106cd0dc9da7edfcbc",
+      "restaurant": "Schlotzsky's",
+      "title": "BOGO pizza",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Rewards membership required",
+        "Purchase required for BOGO offer",
+        "Schlotzsky's Rewards members",
+        "You must apply the reward at checkout."
+      ],
+      "redemptionSteps": [
+        "Source instructions: Every Saturday and Sunday in January, select Schlotzsky's Rewards members can take advantage of an exclusive Weekend Rewards BOGO offer on sandwiches, pizzas, salads, flatbreads, calzones, and Mix & Match entrees. You must apply the reward at checkout.",
+        "Use your rewards membership to access this offer.",
+        "Buy one pizza; the second is free under this offer. Check the source for quantity and item restrictions.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2027-01-01T21:54:56.729370+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Every Saturday and Sunday in January, select Schlotzsky's Rewards members can take advantage of an exclusive Weekend Rewards BOGO offer on sandwiches, pizzas, salads, flatbreads, calzones, and Mix & Match entrees. You must apply the reward at checkout.",
+      "offerDetails": "BOGO pizza.",
+      "membershipRequirement": "Rewards membership required",
+      "recurrenceLabel": "Every Saturday and Sunday",
+      "detailNotes": [
+        "Every Saturday and Sunday in January, select Schlotzsky's Rewards members can take advantage of an exclusive Weekend Rewards BOGO offer on sandwiches, pizzas, salads, flatbreads, calzones, and Mix & Match entrees."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-07f47fdc44b7374c9613",
+      "restaurant": "Starbucks",
+      "title": "Food & drink specials",
+      "subtitle": "",
+      "category": "drink",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — access this offer in the app.",
+        "Rewards membership required",
+        "Limit 50 redemptions per member",
+        "Starbucks Rewards members",
+        "Limit 50 redemptions per member."
+      ],
+      "redemptionSteps": [
+        "Source instructions: From Jan. 1 - 4, Starbucks Rewards members can add free protein cold foam (up to a $2.25 value) to qualifying cold beverages. Customize your drink and apply the coupon at checkout in the app, or let your barista know when ordering in store. Limit 50 redemptions per member.",
         "Use your rewards membership to access this offer.",
         "App required — access this offer in the app.",
         "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
@@ -4078,26 +3692,255 @@
       "requiresApp": true,
       "requiresRewards": true,
       "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-      "lastCheckedAt": "2026-12-31T21:29:37.635465+00:00",
+      "lastCheckedAt": "2027-01-01T21:54:56.732842+00:00",
       "isSample": false,
       "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
-      "fullTerms": "Craver Nation Rewards members can get these December deals at White Castle through the app on Dec. 31 $5 Crave & Save Meal with two Cheese Sliders, small fries, three Chicken Rings and a small drink (in restaurant). 20 Chicken Rings for $5 or $5.50, depending on your location (in app). $1 for 3 pc. Mozzarella Sticks (in restaurant). One Chicken Slider and one Cheese Slider for $2 (in restaurant). Free coffee or small soft drink (in restaurant). Countdown to 2027 Spin the wheel to earn a reward.",
-      "offerDetails": "$5 Crave & Save Meal.",
-      "reportedDates": "Dec. 31",
+      "fullTerms": "From Jan. 1 - 4, Starbucks Rewards members can add free protein cold foam (up to a $2.25 value) to qualifying cold beverages. Customize your drink and apply the coupon at checkout in the app, or let your barista know when ordering in store. Limit 50 redemptions per member.",
+      "offerDetails": "Food & drink specials.",
+      "reportedDates": "Jan. 1–4",
       "membershipRequirement": "Rewards membership required",
-      "reportedStartsOn": "2026-12-31",
-      "reportedEndsOn": "2026-12-31",
+      "reportedStartsOn": "2027-01-01",
+      "reportedEndsOn": "2027-01-04",
       "detailNotes": [
-        "Craver Nation Rewards members can get these December deals at White Castle through the app on Dec. 31 $5 Crave & Save Meal with two Cheese Sliders, small fries, three Chicken Rings and a small drink (in restaurant). 20 Chicken Rings for $5 or $5.50, depending on your location (in app). $1 for 3 pc.",
-        "Mozzarella Sticks (in restaurant).",
-        "One Chicken Slider and one Cheese Slider for $2 (in restaurant).",
-        "Free coffee or small soft drink (in restaurant).",
-        "Countdown to 2027 Spin the wheel to earn a reward."
+        "From Jan. 1 - 4, Starbucks Rewards members can add free protein cold foam (up to a $2.25 value) to qualifying cold beverages.",
+        "Customize your drink and apply the coupon at checkout in the app, or let your barista know when ordering in store."
       ],
       "redemptionReady": true,
       "requirementStates": {
         "app": "required",
         "account": "required",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-8569e3b3622ca4cdafeb",
+      "restaurant": "Subway",
+      "title": "50% Off on their footlong subs!",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online or in the app.",
+        "Participating locations only",
+        "Limit of one per order"
+      ],
+      "redemptionSteps": [
+        "Just simply add two to your cart and use promo code BOGO50 at checkout.",
+        "Source instructions: Through April 30th, Subway is currently offering a BuyOne Get One 50% Off on their footlong subs! You can claim this offer via app or online orders. Just simply add two to your cart and use promo code BOGO50 at checkout. Note that this deal is valid at participating stores only and has a limit of one per order. Check your restaurant here ! Thank you for the tip Cesia from our App Community !",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Use promo code BOGO50 as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://www.freestufffinder.com/buy-one-footlong-sub-get-one-free-at-subway-2/",
+      "lastCheckedAt": "2026-12-08T04:32:38.864278+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through April 30th, Subway is currently offering a BuyOne Get One 50% Off on their footlong subs! You can claim this offer via app or online orders. Just simply add two to your cart and use promo code BOGO50 at checkout. Note that this deal is valid at participating stores only and has a limit of one per order. Check your restaurant here ! Thank you for the tip Cesia from our App Community !",
+      "offerDetails": "50% Off on their footlong subs!.",
+      "reportedDates": "Through April 30th",
+      "reportedEndsOn": "2027-04-30",
+      "detailNotes": [
+        "Through April 30th, Subway is currently offering a BuyOne Get One 50% Off on their footlong subs!",
+        "You can claim this offer via app or online orders.",
+        "Check your restaurant here !",
+        "Thank you for the tip Cesia from our App Community !"
+      ],
+      "code": "BOGO50",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-bc094ca2b9f088b97593",
+      "restaurant": "Taco Bell",
+      "title": "Free Black Bean Crispy Melt Taco",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App only — access this offer in the app.",
+        "When you purchase at least $10 worth of food in their app",
+        "Enrollment required; see redemption steps",
+        "Rewards membership required"
+      ],
+      "redemptionSteps": [
+        "Note that this deal is only available in the app and you have to join the Taco Bell Rewards Program to redeem it.",
+        "Source instructions: Through February 15th, Taco Bell is offering a free Black Bean Crispy Melt Taco when you purchase at least $10 worth of food in their app. Note that this deal is only available in the app and you have to join the Taco Bell Rewards Program to redeem it. This taco costs $2.49 so don't miss out on this Black Bean Crispy Melt Taco freebie !",
+        "Use your rewards membership to access this offer.",
+        "App only — access this offer in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": true,
+      "requiresRewards": true,
+      "sourceURL": "https://www.freestufffinder.com/free-taco-bell-with-10-purchase/",
+      "lastCheckedAt": "2026-12-12T07:48:11.977922+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through February 15th, Taco Bell is offering a free Black Bean Crispy Melt Taco when you purchase at least $10 worth of food in their app. Note that this deal is only available in the app and you have to join the Taco Bell Rewards Program to redeem it. This taco costs $2.49 so don't miss out on this Black Bean Crispy Melt Taco freebie !",
+      "offerDetails": "Free Black Bean Crispy Melt Taco.",
+      "reportedDates": "Through February 15th",
+      "reportedEndsOn": "2027-02-15",
+      "detailNotes": [
+        "Through February 15th, Taco Bell is offering a free Black Bean Crispy Melt Taco when you purchase at least $10 worth of food in their app.",
+        "This taco costs $2.49 so don't miss out on this Black Bean Crispy Melt Taco freebie !"
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "required",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-e773db5a908aa638a2a0",
+      "restaurant": "Wendy's",
+      "title": "Free Jr. Frosty",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online or in the app.",
+        "With any purchase every single day through december 31st, 2027! the digital key tag will show as a mobile offer in your mywendy's account",
+        "With these tags, you'll score a FREE Jr",
+        "Rewards membership required"
+      ],
+      "redemptionSteps": [
+        "When ordering in-app or online, apply your Key Tag as a mobile offer, or you can scan it via your Wendy's Rewards card in-restaurant or through the drive-thru.",
+        "Source instructions: Wendy's: Key Tags Are Back = FREE Jr. Frosty Every Day! Through January 31st, head to Wendy's where you can score the fan-favorite Frosty Key Tag for only $3! You can also score a digital Key Tag or a physical tag for your keys. With these tags, you'll score a FREE Jr. Frosty with any purchase every single day through December 31st, 2027! The digital key tag will show as a mobile offer in your myWendy's account. When ordering in-app or online, apply your Key Tag as a mobile offer, or you can scan it via your Wendy's Rewards card in-restaurant or through the drive-thru.",
+        "Use your rewards membership to access this offer.",
+        "Available online or in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Make the qualifying purchase described in Terms & Conditions; check the required items and minimum spend.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": true,
+      "requiresApp": false,
+      "requiresRewards": true,
+      "sourceURL": "https://hip2save.com/deals/cheap-eats/",
+      "lastCheckedAt": "2026-12-25T20:44:04.428739+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Wendy's: Key Tags Are Back = FREE Jr. Frosty Every Day! Through January 31st, head to Wendy's where you can score the fan-favorite Frosty Key Tag for only $3! You can also score a digital Key Tag or a physical tag for your keys. With these tags, you'll score a FREE Jr. Frosty with any purchase every single day through December 31st, 2027! The digital key tag will show as a mobile offer in your myWendy's account. When ordering in-app or online, apply your Key Tag as a mobile offer, or you can scan it via your Wendy's Rewards card in-restaurant or through the drive-thru.",
+      "offerDetails": "Free Jr. Frosty.",
+      "reportedDates": "December 31st, 2027",
+      "recurrenceLabel": "Every Day",
+      "reportedEndsOn": "2027-12-31",
+      "detailNotes": [
+        "Wendy's: Key Tags Are Back = FREE Jr. Frosty Every Day!",
+        "You can also score a digital Key Tag or a physical tag for your keys.",
+        "The digital key tag will show as a mobile offer in your myWendy's account."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "required",
+        "purchase": "required"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-f9cae3d1e4484b10993e",
+      "restaurant": "Wingstop",
+      "title": "Second one for Free",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "App required — activate or claim the reward in the app."
+      ],
+      "redemptionSteps": [
+        "All you gotta do is add two to your order, either on their website or their app, and use promo code BOGOSAMMY at checkout and you'll get the second one for free.",
+        "Source instructions: Through May 21st, Wingstop is offering a sweet deal on their Chicken Sandwich. All you gotta do is add two to your order, either on their website or their app, and use promo code BOGOSAMMY at checkout and you'll get the second one for free. It's super simple, order here !",
+        "App required — activate or claim the reward in the app.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Use promo code BOGOSAMMY as directed in the source terms.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": true,
+      "requiresRewards": false,
+      "sourceURL": "https://www.freestufffinder.com/buy-1-get-1-free-chicken-sandwich/",
+      "lastCheckedAt": "2026-12-02T13:16:18.974846+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Through May 21st, Wingstop is offering a sweet deal on their Chicken Sandwich. All you gotta do is add two to your order, either on their website or their app, and use promo code BOGOSAMMY at checkout and you'll get the second one for free. It's super simple, order here !",
+      "offerDetails": "Second one for Free.",
+      "reportedDates": "Through May 21st",
+      "reportedEndsOn": "2027-05-21",
+      "detailNotes": [
+        "Through May 21st, Wingstop is offering a sweet deal on their Chicken Sandwich.",
+        "It's super simple, order here !"
+      ],
+      "code": "BOGOSAMMY",
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "required",
+        "account": "unknown",
+        "purchase": "unknown"
+      },
+      "newCustomer": false
+    },
+    {
+      "id": "scraped-bd20de0924e6f139bee6",
+      "restaurant": "Wingstop",
+      "title": "$30 30 wings",
+      "subtitle": "",
+      "category": "meal",
+      "tier": "unrated",
+      "status": "unconfirmed",
+      "timezone": "UTC",
+      "requirements": [
+        "Available online, in the app or in store.",
+        "Offer valid in store, online, and in app."
+      ],
+      "redemptionSteps": [
+        "Source instructions: Every Thursday and Sunday through Jan. 3, get 30 wings for $30 at Wingstop ($36 in Alaska and Hawaii). Choose classic or boneless wings in up to three flavors, including the new limited-time Sizzlin' Sichuan flavor. Offer valid in store, online, and in app.",
+        "Available online, in the app or in store.",
+        "Open the restaurant app and find this offer for your selected store. Follow the instructions shown there and confirm the discount before paying.",
+        "Check the offer date and confirm the saving before you pay. If the offer is missing, do not assume it applies automatically."
+      ],
+      "purchaseRequired": false,
+      "requiresApp": false,
+      "requiresRewards": false,
+      "sourceURL": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+      "lastCheckedAt": "2027-01-01T21:54:56.754312+00:00",
+      "isSample": false,
+      "ratingReason": "Unreviewed scraper discovery; verify all terms with the source.",
+      "fullTerms": "Every Thursday and Sunday through Jan. 3, get 30 wings for $30 at Wingstop ($36 in Alaska and Hawaii). Choose classic or boneless wings in up to three flavors, including the new limited-time Sizzlin' Sichuan flavor. Offer valid in store, online, and in app.",
+      "offerDetails": "$30 30 wings.",
+      "eligibleItems": [
+        "the new limited-time Sizzlin' Sichuan flavor"
+      ],
+      "reportedDates": "through Jan. 3",
+      "recurrenceLabel": "Every Thursday and Sunday",
+      "reportedEndsOn": "2027-01-03",
+      "detailNotes": [
+        "Every Thursday and Sunday through Jan. 3, get 30 wings for $30 at Wingstop ($36 in Alaska and Hawaii)."
+      ],
+      "redemptionReady": true,
+      "requirementStates": {
+        "app": "unknown",
+        "account": "unknown",
         "purchase": "unknown"
       },
       "newCustomer": false
@@ -4251,14 +4094,6 @@
       "sourceAddress": "3313 N CLARK ST",
       "latitude": 41.94216017259626,
       "longitude": -87.65228987037567,
-      "checkedAt": "2026-12-22T21:04:23Z",
-      "match": "exact"
-    },
-    {
-      "address": "3702 N Broadway, Chicago, IL 60613",
-      "sourceAddress": "3702 N BROADWAY",
-      "latitude": 41.949214874632226,
-      "longitude": -87.64856239438521,
       "checkedAt": "2026-12-22T21:04:23Z",
       "match": "exact"
     },
